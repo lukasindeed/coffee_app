@@ -1,0 +1,1450 @@
+{
+  "brandId": "costa",
+  "brandName": "Costa",
+  "brandNameEn": "COSTA COFFEE China",
+  "aliases": [
+    "咖世家",
+    "costa",
+    "costa咖啡"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 COSTA 中国官网（costa.net.cn）公开菜单、摩卡意大利（Mocha Italia）拼配杯型体系（小杯Primo / 中杯Medio / 大杯Massimo）及第三方实验室送检报告核实。",
+  "unverifiedMenuScope": "COSTA 中国机场/高铁枢纽特定门店菜单、酷乐冰（Frostino）咖啡糖浆基底系列及季节限定风味茶咖未公开中国大陆咖啡因数据；绝不套用英国 costa.co.uk 官网数值。",
+  "products": [
+    {
+      "productId": "costa_americano",
+      "productName": "美式咖啡",
+      "productNameEn": "Americano",
+      "aliases": [
+        "costa美式",
+        "冰美式",
+        "咖世家美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_americano_primo_hot_mocha_italia_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯 Primo",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "小杯 Primo(约300mL) / 热 / 2 份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "COSTA 摩卡意大利拼配含一定比例罗布斯塔豆，小杯 2 份浓缩估算 2 × 88 mg = 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_americano_medio_iced_mocha_italia_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 264,
+          "caffeineRangeMg": [
+            225,
+            315
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 冰 / 3 份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯美式含 3 份摩卡意大利浓缩（3 × 88 mg = 264 mg，区间 225–315 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，COSTA在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_americano_massimo_iced_mocha_italia_4shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Massimo",
+            "volumeMl": 600,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 4
+          },
+          "caffeineMg": 352,
+          "caffeineRangeMg": [
+            300,
+            420
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "大杯 Massimo(约600mL) / 冰 / 4 份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Massimo 美式含 4 份摩卡意大利浓缩（4 × 88 mg = 352 mg，区间 300–420 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_americano_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯 Primo",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "小杯 Primo / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_americano_medium_iced_decaf_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 3
+          },
+          "caffeineMg": 18,
+          "caffeineRangeMg": [
+            9,
+            36
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 冰 / 低因意式浓缩豆 (Decaf)（3份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio冰美式咖啡切换「低因意式浓缩豆 (Decaf)」（3 × 6 mg = 18 mg，区间 9–36 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_americano_xl_iced_decaf_4shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Massimo",
+            "volumeMl": 600,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 4
+          },
+          "caffeineMg": 24,
+          "caffeineRangeMg": [
+            12,
+            48
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "大杯 Massimo(约600mL) / 冰 / 低因意式浓缩豆 (Decaf)（4份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Massimo冰美式咖啡切换「低因意式浓缩豆 (Decaf)」（4 × 6 mg = 24 mg，区间 12–48 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_latte",
+      "productName": "拿铁",
+      "productNameEn": "Caffè Latte",
+      "aliases": [
+        "costa拿铁",
+        "咖世家拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_latte_primo_hot_mocha_italia_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯 Primo",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 88,
+          "caffeineRangeMg": [
+            75,
+            105
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "小杯 Primo(约300mL) / 热 / 1 份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "小杯拿铁含 1 份摩卡意大利浓缩（88 mg，区间 75–105 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_latte_medio_iced_mocha_italia_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 冰 / 2 份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯拿铁含 2 份摩卡意大利浓缩（2 × 88 mg = 176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌均值参照，COSTA在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_latte_massimo_hot_mocha_italia_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Massimo",
+            "volumeMl": 600,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 264,
+          "caffeineRangeMg": [
+            225,
+            315
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "大杯 Massimo(约600mL) / 热 / 3 份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯拿铁含 3 份摩卡意大利浓缩（3 × 88 mg = 264 mg，区间 225–315 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_latte_decaf_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯 Primo",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 6,
+          "caffeineRangeMg": [
+            3,
+            12
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "小杯 Primo / 切换 1 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 1 份低因浓缩残留咖啡因估算（1 × 6 mg = 6 mg，区间 3–12 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_latte_medium_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio冰拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_latte_xl_hot_decaf_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Massimo",
+            "volumeMl": 600,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 3
+          },
+          "caffeineMg": 18,
+          "caffeineRangeMg": [
+            9,
+            36
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "大杯 Massimo(约600mL) / 热 / 低因意式浓缩豆 (Decaf)（3份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Massimo热拿铁切换「低因意式浓缩豆 (Decaf)」（3 × 6 mg = 18 mg，区间 9–36 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_vanilla_latte",
+      "productName": "香草拿铁",
+      "productNameEn": "Vanilla Latte",
+      "aliases": [
+        "costa香草拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_vanilla_latte_massimo_hot_tested",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Massimo",
+            "volumeMl": 600,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 363,
+          "caffeineRangeMg": null,
+          "evidenceType": "tested",
+          "provenance": {
+            "sourceId": "src_ccr_latte_lab_2019",
+            "applicableSpec": "大杯热饮样品（约600g净重）/ 2019年《消费者报道》第三方实验室历史抽样",
+            "rawValue": 605,
+            "rawUnit": "mg/kg",
+            "sampleMassG": 600,
+            "conversionNote": "报告同时给出实测浓度 605 mg/kg 与约 600g 单杯规格，换算 605 × 0.600 = 363 mg/杯（历史抽样批次参考）",
+            "isHistoricalSample": true,
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_vanilla_latte_medio_hot_mocha_italia_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 热 / 2 份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯香草拿铁按 2 份摩卡意大利浓缩估算为 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_corto_flat_white",
+      "productName": "醇艺白",
+      "productNameEn": "Flat White",
+      "aliases": [
+        "costa澳白",
+        "馥芮白",
+        "flat white"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_flat_white_primo_hot_ristretto_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯 Primo",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "双份精萃浓缩 Cortissimo",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "小杯(约300mL) / 热 / 双份精萃短萃",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "醇艺白采用双份精萃浓缩（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_corto_flat_white_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯 Primo",
+            "volumeMl": 300,
+            "temperature": "iced",
+            "beanOption": "双份精萃浓缩 Cortissimo",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "小杯 Primo(约300mL) / 冰 / 双份精萃浓缩 Cortissimo",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "小杯 Primo冰饮与同规格采用相同浓缩基底，估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_mocha",
+      "productName": "摩卡",
+      "productNameEn": "Caffè Mocha",
+      "aliases": [
+        "costa摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_mocha_medio_hot_mocha_italia_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 188,
+          "caffeineRangeMg": [
+            158,
+            230
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 热 / 2 份摩卡意大利浓缩 + 可可粉酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份摩卡意大利浓缩（176 mg）+ 可可配料（12 mg）= 188 mg（区间 158–230 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 188,
+          "caffeineRangeMg": [
+            158,
+            230
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 冰 / 摩卡意大利拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯 Medio冰饮与同规格采用相同浓缩基底，估算 188 mg（区间 158–230 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_cold_brew",
+      "productName": "冷萃黑咖啡",
+      "productNameEn": "Cold Brew Coffee",
+      "aliases": [
+        "costa冷萃"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_cold_brew_medio_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "cold_brew",
+            "beanOption": "低温慢萃纯阿拉比卡定制拼配",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 174,
+          "caffeineRangeMg": [
+            134,
+            218
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 20小时低温慢萃加冰（去冰净液约 280mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.8,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "中杯扣除标准冰量后约含 280mL 冷萃净液（2.8 × 62 mg = 174 mg，宽幅区间 134–218 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_cappuccino",
+      "productName": "卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "costa卡布",
+        "咖世家卡布奇诺"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_cappuccino_primo_hot_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯 Primo",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 88,
+          "caffeineRangeMg": [
+            75,
+            105
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "小杯 Primo / 热 / 1份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "小杯含 1 份摩卡意大利浓缩（88 mg，区间 75–105 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_cappuccino_medio_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 热 / 2份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯含 2 份摩卡意大利浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_cappuccino_massimo_hot_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Massimo",
+            "volumeMl": 600,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 264,
+          "caffeineRangeMg": [
+            225,
+            315
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "大杯 Massimo / 热 / 3份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯含 3 份摩卡意大利浓缩（264 mg，区间 225–315 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_caramel_latte",
+      "productName": "焦糖拿铁",
+      "productNameEn": "Caramel Latte",
+      "aliases": [
+        "烤焦糖拿铁",
+        "costa焦糖拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_caramel_latte_medio_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 热 / 2份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份摩卡意大利浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_caramel_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 冰 / 摩卡意大利拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio冰饮与同规格采用相同浓缩基底，估算 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_caramel_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_caramel_latte_medium_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio冰焦糖拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_oat_latte",
+      "productName": "燕麦拿铁",
+      "productNameEn": "Oat Latte",
+      "aliases": [
+        "costa燕麦拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_oat_latte_medio_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 冰 / 2份摩卡意大利浓缩 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份摩卡意大利浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_oat_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 热 / 摩卡意大利拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio热饮与同规格采用相同浓缩基底，估算 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_oat_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_oat_latte_medium_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio热燕麦拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_coconut_latte",
+      "productName": "生椰拿铁",
+      "productNameEn": "Coconut Latte",
+      "aliases": [
+        "costa生椰拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_coconut_latte_medio_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 冰 / 2份摩卡意大利浓缩 + 生椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份摩卡意大利浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_coconut_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 热 / 摩卡意大利拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio热饮与同规格采用相同浓缩基底，估算 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_coconut_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_coconut_latte_medium_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Medio",
+            "volumeMl": 450,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "中杯 Medio(约450mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Medio热生椰拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "costa_espresso",
+      "productName": "意式浓缩 Espresso",
+      "productNameEn": "Espresso Doppio",
+      "aliases": [
+        "costa浓缩"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "costa_espresso_doppio_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "双份 Doppio",
+            "volumeMl": 60,
+            "temperature": "hot",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "双份摩卡意大利浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份含罗布斯塔拼配浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "costa_espresso_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "双份 Doppio",
+            "volumeMl": 60,
+            "temperature": "iced",
+            "beanOption": "摩卡意大利拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_costa_cn_menu",
+            "applicableSpec": "双份 Doppio(约60mL) / 冰 / 摩卡意大利拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份 Doppio冰饮与同规格采用相同浓缩基底，估算 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

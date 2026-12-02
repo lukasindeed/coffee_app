@@ -1,0 +1,995 @@
+{
+  "brandId": "luckycup",
+  "brandName": "幸运咖",
+  "brandNameEn": "Lucky Cup",
+  "aliases": [
+    "luckycup",
+    "蜜雪幸运咖"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于幸运咖官网（xingyunka.com）公开产品中心核实，涵盖经典现磨美式/拿铁、椰椰拿铁、招牌厚乳拿铁、果咖美式、摩卡及茶咖系列。",
+  "unverifiedMenuScope": "幸运咖线下门店区域测试款、幸运冰无咖系列、纯果茶系列及未公开冰萃液配比的冰萃果咖保留待补充或不计入咖啡目录。",
+  "products": [
+    {
+      "productId": "luckycup_americano",
+      "productName": "经典美式",
+      "productNameEn": "Classic Americano",
+      "aliases": [
+        "幸运咖美式",
+        "冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "幸运咖大杯经典美式采用标准双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_americano_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "幸运咖大杯热美式采用标准双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_latte",
+      "productName": "经典拿铁",
+      "productNameEn": "Classic Latte",
+      "aliases": [
+        "幸运咖拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯经典拿铁采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热拿铁采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_coconut_latte",
+      "productName": "椰椰拿铁",
+      "productNameEn": "Coconut Latte",
+      "aliases": [
+        "生椰拿铁",
+        "幸运咖椰椰"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_coconut_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "椰椰拿铁采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_coconut_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 阿拉比卡意式拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_thick_milk_latte",
+      "productName": "招牌厚乳拿铁",
+      "productNameEn": "Thick Milk Latte",
+      "aliases": [
+        "厚乳拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_thick_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 厚乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "招牌厚乳拿铁采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_thick_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 厚乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "冰招牌厚乳拿铁采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_lemon_americano",
+      "productName": "柠C美式",
+      "productNameEn": "Lemon C Americano",
+      "aliases": [
+        "柠檬美式",
+        "摇摇冰椰美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_lemon_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 柠檬汁风味基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "柠C美式采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_lemon_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 阿拉比卡意式拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_mocha",
+      "productName": "摩卡咖啡",
+      "productNameEn": "Mocha",
+      "aliases": [
+        "幸运咖摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_mocha_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 巧克力摩卡酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份浓缩（150 mg）+ 摩卡可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 阿拉比卡意式拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_green_grape_coffee",
+      "productName": "青提冰萃咖（季节果咖）",
+      "productNameEn": "Green Grape Iced Coffee",
+      "aliases": [
+        "青提美式",
+        "荔枝冰萃咖"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "seasonal",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_green_grape_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "现磨双份意式冰萃基底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 冰 / 青提风味果浆 + 双份浓缩咖啡液",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "果咖系列按标准双份意式浓缩基底计算（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_yuanyang_latte",
+      "productName": "港式鸳鸯拿铁",
+      "productNameEn": "Yuanyang Tea Coffee Latte",
+      "aliases": [
+        "鸳鸯咖啡",
+        "茶咖"
+      ],
+      "category": "tea_coffee",
+      "caffeineSources": [
+        "espresso",
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_yuanyang_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "红茶汤 + 双份意式浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 192,
+          "caffeineRangeMg": [
+            154,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 冰 / 双份意式浓缩 + 约150mL浓红茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份意式浓缩（150 mg）叠加红茶茶底（42 mg），复合咖啡因估算 192 mg（区间 154–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_yuanyang_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "红茶汤 + 双份意式浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 192,
+          "caffeineRangeMg": [
+            154,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 热 / 红茶汤 + 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 192 mg（区间 154–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_extra_americano",
+      "productName": "加浓美式",
+      "productNameEn": "Extra Americano",
+      "aliases": [
+        "幸运咖加浓美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_extra_americano_large_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡深烘拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 冰 / 3份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "加浓美式含 3 份浓缩（225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_extra_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡深烘拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 热 / 阿拉比卡深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 225 mg（区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_strawberry_latte",
+      "productName": "草莓拿铁",
+      "productNameEn": "Strawberry Flavored Latte",
+      "aliases": [
+        "幸运咖草莓拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_strawberry_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 冰 / 草莓果酱牛奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯草莓拿铁采用 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_strawberry_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 热 / 阿拉比卡深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_grapefruit_americano",
+      "productName": "红西柚美式",
+      "productNameEn": "Grapefruit Americano",
+      "aliases": [
+        "幸运咖西柚美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_grapefruit_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 冰 / 西柚果味 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckycup_grapefruit_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯(约500mL) / 热 / 阿拉比卡深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckycup_cappuccino",
+      "productName": "卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "幸运咖卡布"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckycup_cappuccino_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckycup_cn_menu",
+            "applicableSpec": "大杯 / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

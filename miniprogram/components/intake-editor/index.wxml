@@ -1,0 +1,256 @@
+<view class="editor-mask" wx:if="{{visible}}" bindtap="handleMaskClose">
+  <view class="editor-sheet" catchtap="noop">
+    <view class="sheet-header">
+      <text class="sheet-title">{{mode === 'edit' ? '编辑饮用记录' : '记录咖啡摄入'}}</text>
+      <view class="close-btn" bindtap="handleClose">✕</view>
+    </view>
+
+    <!-- 新增模式下支持「目录已选规格」与「未收录自定义」切换 -->
+    <view class="source-tabs" wx:if="{{mode !== 'edit' && product}}">
+      <view
+        class="source-tab {{!isCustomMode ? 'active' : ''}}"
+        data-custom="false"
+        bindtap="switchSourceMode"
+      >已选咖啡库饮品</view>
+      <view
+        class="source-tab {{isCustomMode ? 'active' : ''}}"
+        data-custom="true"
+        bindtap="switchSourceMode"
+      >自定义饮品</view>
+    </view>
+
+    <scroll-view scroll-y="true" class="sheet-body">
+      <!-- A. 咖啡库饮品规格选择或编辑模式快照展示 -->
+      <block wx:if="{{!isCustomMode}}">
+        <view class="selected-drink-box" wx:if="{{snapshotPreview}}">
+          <view class="drink-head-row">
+            <view class="drink-title-wrap">
+              <text class="brand-tag">{{snapshotPreview.brandName}}</text>
+              <text class="drink-name">{{snapshotPreview.productName}}</text>
+            </view>
+            <view class="evidence-badge badge-{{snapshotPreview.evidenceType}}">
+              {{snapshotPreview.evidenceLabel}}
+            </view>
+          </view>
+          <view class="spec-summary">
+            {{snapshotPreview.cupSize}} · {{snapshotPreview.temperatureLabel}} · {{snapshotPreview.beanOption}}
+            <text wx:if="{{snapshotPreview.shotCount}}"> · {{snapshotPreview.shotCount}}份浓缩</text>
+          </view>
+          <view class="prov-note">{{snapshotPreview.calculationNote}}</view>
+        </view>
+
+        <!-- 新增且传入完整 product 时允许直接切换杯型/冷热/豆种 -->
+        <block wx:if="{{mode !== 'edit' && product && specOptions}}">
+          <view class="field-block" wx:if="{{specOptions.cupSizes.length > 1}}">
+            <view class="field-label">杯型</view>
+            <view class="chip-row">
+              <view
+                wx:for="{{specOptions.cupSizes}}"
+                wx:key="*this"
+                class="opt-chip {{selectedVariant.cupSize === item ? 'active' : ''}}"
+                data-dim="cupSize"
+                data-val="{{item}}"
+                bindtap="onChangeSpecDim"
+              >{{item}}</view>
+            </view>
+          </view>
+
+          <view class="field-block" wx:if="{{specOptions.temperatures.length > 1}}">
+            <view class="field-label">冷热</view>
+            <view class="chip-row">
+              <view
+                wx:for="{{specOptions.temperatures}}"
+                wx:key="value"
+                class="opt-chip {{selectedVariant.temperature === item.value ? 'active' : ''}}"
+                data-dim="temperature"
+                data-val="{{item.value}}"
+                bindtap="onChangeSpecDim"
+              >{{item.label}}</view>
+            </view>
+          </view>
+
+          <view class="field-block" wx:if="{{specOptions.beanOptions.length > 1}}">
+            <view class="field-label">咖啡豆 / 基底</view>
+            <view class="chip-row">
+              <view
+                wx:for="{{specOptions.beanOptions}}"
+                wx:key="*this"
+                class="opt-chip {{selectedVariant.beanOption === item ? 'active' : ''}}"
+                data-dim="beanOption"
+                data-val="{{item}}"
+                bindtap="onChangeSpecDim"
+              >{{item}}</view>
+            </view>
+          </view>
+        </block>
+      </block>
+
+      <!-- B. 自定义未收录饮品输入 + 首发新品配方速算积木 -->
+      <block wx:else>
+        <view class="field-block" wx:if="{{customTemplates.length > 0}}">
+          <view class="field-label">常喝自定义模板（点选自动填入）</view>
+          <view class="chip-row">
+            <view
+              wx:for="{{customTemplates}}"
+              wx:key="templateId"
+              class="opt-chip"
+              data-idx="{{index}}"
+              bindtap="onPickCustomTemplate"
+            >{{item.snapshot.productName}}{{item.snapshot.baseCaffeineMg !== null ? ' · ' + item.snapshot.baseCaffeineMg + 'mg' : ''}}</view>
+          </view>
+        </view>
+
+        <view class="field-block">
+          <view class="field-label">饮品名称（必填）</view>
+          <input
+            class="text-input"
+            placeholder="例如：门店当月联名拿铁 / 手冲瑰夏"
+            value="{{customName}}"
+            bindinput="onInputCustomName"
+          />
+        </view>
+        <view class="field-block">
+          <view class="field-label">品牌或来源（选填）</view>
+          <input
+            class="text-input"
+            placeholder="例如：瑞幸 / Manner / 独立咖啡馆"
+            value="{{customBrand}}"
+            bindinput="onInputCustomBrand"
+          />
+        </view>
+
+        <view class="field-block recipe-builder-box">
+          <view class="field-label">⚡ 首发新品配方速算（点选基底自动算毫克与波动区间）</view>
+          <view class="chip-row">
+            <view
+              wx:for="{{recipeBlocks}}"
+              wx:key="id"
+              class="opt-chip mini-recipe-chip {{item.active ? 'active' : ''}}"
+              data-id="{{item.id}}"
+              bindtap="onToggleRecipeBlock"
+            >{{item.label}} {{item.mg}}mg</view>
+          </view>
+          <view class="recipe-formula-hint" wx:if="{{recipeEstimate}}">
+            {{recipeEstimate.formulaText}}
+          </view>
+        </view>
+
+        <view class="field-block">
+          <view class="field-label">单份咖啡因含量 mg（可由上方速算自动填入或手填）</view>
+          <input
+            class="text-input num-tabular"
+            type="digit"
+            placeholder="留空则保存记录但标记为「未计入估算」"
+            value="{{customMg}}"
+            bindinput="onInputCustomMg"
+          />
+          <view class="save-tpl-row" wx:if="{{mode !== 'edit'}}" bindtap="onToggleSaveTemplate">
+            <text class="tpl-check {{saveAsTemplate ? 'checked' : ''}}">{{saveAsTemplate ? '☑' : '☐'}}</text>
+            <text class="tpl-label">同时保存为「常喝自定义模板」，方便下次一键记一杯</text>
+          </view>
+        </view>
+      </block>
+
+      <!-- C. 份数与饮用比例（支持只喝半杯等分杯场景） -->
+      <view class="field-block">
+        <view class="field-label">饮用份数</view>
+        <view class="chip-row">
+          <view
+            wx:for="{{servingPresets}}"
+            wx:key="*this"
+            class="opt-chip num-tabular {{servings === item ? 'active' : ''}}"
+            data-val="{{item}}"
+            bindtap="onSelectServings"
+          >{{item}} 份</view>
+        </view>
+      </view>
+
+      <view class="field-block">
+        <view class="field-label">实际喝掉单杯比例（{{ratioPercent}}%）</view>
+        <view class="chip-row">
+          <view
+            wx:for="{{ratioPresets}}"
+            wx:key="value"
+            class="opt-chip {{consumedRatio === item.value ? 'active' : ''}}"
+            data-val="{{item.value}}"
+            bindtap="onSelectRatio"
+          >{{item.label}}</view>
+        </view>
+        <slider
+          min="10"
+          max="100"
+          step="5"
+          activeColor="#D97706"
+          backgroundColor="#E9DFD3"
+          block-size="18"
+          value="{{ratioPercent}}"
+          bindchanging="onSlideRatio"
+          bindchange="onSlideRatio"
+        />
+      </view>
+
+      <!-- D. 饮用时间（默认现在，支持快捷回溯与任意历史日期补记） -->
+      <view class="field-block">
+        <view class="field-label">饮用时间</view>
+        <view class="chip-row" wx:if="{{mode !== 'edit'}}">
+          <view class="opt-chip {{timePreset === 'now' ? 'active' : ''}}" data-preset="now" bindtap="onQuickTime">现在</view>
+          <view class="opt-chip {{timePreset === '15m' ? 'active' : ''}}" data-preset="15m" bindtap="onQuickTime">15分钟前</view>
+          <view class="opt-chip {{timePreset === '30m' ? 'active' : ''}}" data-preset="30m" bindtap="onQuickTime">30分钟前</view>
+          <view class="opt-chip {{timePreset === '60m' ? 'active' : ''}}" data-preset="60m" bindtap="onQuickTime">1小时前</view>
+        </view>
+        <view class="datetime-row num-tabular">
+          <picker mode="date" value="{{dateStr}}" bindchange="onPickDate">
+            <view class="picker-pill">📅 {{dateStr}}</view>
+          </picker>
+          <picker mode="time" value="{{timeStr}}" bindchange="onPickTime">
+            <view class="picker-pill">🕒 {{timeStr}}</view>
+          </picker>
+        </view>
+      </view>
+
+      <!-- E. 备注（若当前选中 SOE 单一产地规格，提供快捷产区风味标签） -->
+      <view class="field-block">
+        <view class="field-label">备注（选填）</view>
+        <view class="chip-row soe-tag-row" wx:if="{{!isCustomMode && isSoeSelected}}">
+          <view
+            wx:for="{{soeNoteTags}}"
+            wx:key="*this"
+            class="opt-chip mini-soe-chip"
+            data-tag="{{item}}"
+            bindtap="onTapSoeNoteTag"
+          >+ {{item}}</view>
+        </view>
+        <input
+          class="text-input"
+          maxlength="80"
+          placeholder="{{isSoeSelected ? '可点选上方当月 SOE 豆种产区，或手填少冰等备注' : '如：少冰、空腹饮用等'}}"
+          value="{{note}}"
+          bindinput="onInputNote"
+        />
+      </view>
+
+      <!-- F. 最终摄入预览与缺失值严正提示 -->
+      <view class="dose-preview-box {{dosePreview.countedInEstimate ? '' : 'uncounted'}}">
+        <block wx:if="{{dosePreview.countedInEstimate}}">
+          <text class="preview-label">本次计入咖啡因：</text>
+          <text class="preview-mg num-tabular">{{dosePreview.caffeineMg}} mg</text>
+          <text class="preview-range num-tabular" wx:if="{{dosePreview.caffeineRangeMg}}">
+            （合理区间 {{dosePreview.caffeineRangeMg[0]}}–{{dosePreview.caffeineRangeMg[1]}} mg）
+          </text>
+        </block>
+        <block wx:else>
+          <view class="uncounted-warn">
+            ⚠️ 该记录缺少可靠含量数值，保存后将明确显示为「未计入估算」，不会按 0 mg 处理。
+          </view>
+        </block>
+      </view>
+    </scroll-view>
+
+    <view class="sheet-footer">
+      <button class="btn-outline footer-cancel" bindtap="handleClose">取消</button>
+      <button class="btn-amber footer-submit" bindtap="handleSubmit">
+        {{mode === 'edit' ? '保存修改' : '确认记录'}}
+      </button>
+    </view>
+  </view>
+</view>

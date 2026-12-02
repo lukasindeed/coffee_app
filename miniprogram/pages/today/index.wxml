@@ -1,0 +1,177 @@
+<view class="page-shell">
+  <!-- 迁移异常保护提示（若存在） -->
+  <view class="warn-banner" wx:if="{{migrationError}}">
+    ⚠️ {{migrationError}}
+  </view>
+
+  <!-- 1. 核心状态主卡片：当前预计剩余量 -->
+  <view class="card hero-card">
+    <view class="hero-top-row">
+      <view>
+        <view class="hero-kicker">当前预计剩余咖啡因</view>
+        <view class="clock-sub num-tabular">计算时刻 {{nowTimeText}} · 半衰期假设 {{summary.halfLifeHours}}h</view>
+      </view>
+      <view class="halflife-pill num-tabular" bindtap="goMineSettings">
+        H={{summary.halfLifeHours}}h ⚙
+      </view>
+    </view>
+
+    <view class="hero-number-row num-tabular">
+      <text class="mg-hero">{{summary.currentRemainingMg}}</text>
+      <text class="mg-unit">mg</text>
+    </view>
+
+    <!-- 仅在来源/估算区间依据支持时展示不确定范围 -->
+    <view class="range-pill num-tabular" wx:if="{{summary.currentRangeMg}}">
+      估算参考区间：{{summary.currentRangeMg[0]}}–{{summary.currentRangeMg[1]}} mg
+    </view>
+
+    <view class="disclaimer-line">
+      注：简化为记录时刻一次摄入的一阶消除预计剩余量，不代表血液浓度或医学实测值。
+    </view>
+
+    <!-- 可选睡觉时刻预计剩余量（不据此判断能否入睡） -->
+    <view class="sleep-strip num-tabular" wx:if="{{summary.sleepPrediction}}">
+      <view class="sleep-main">
+        🌙 设定睡觉时间（{{summary.sleepPrediction.displayTimeLabel}}）预计剩余：
+        <text class="sleep-mg">{{summary.sleepPrediction.remainingMg}} mg</text>
+      </view>
+      <view class="sleep-note">仅展示该时刻预计余量，个体耐受差异较大，不据此断言能否入睡。</view>
+    </view>
+  </view>
+
+  <!-- 2. 今日累计摄入与跨午夜残留概览 -->
+  <view class="card intake-summary-card">
+    <view class="summary-split">
+      <view class="summary-col">
+        <view class="col-label">今日累计摄入</view>
+        <view class="col-val num-tabular">
+          {{summary.dailyIntakeMg}} <text class="col-unit">mg</text>
+        </view>
+        <view class="col-sub num-tabular">
+          已计入 {{summary.countedTodayCount}} 杯
+          <text wx:if="{{summary.dailyRangeMg}}">（{{summary.dailyRangeMg[0]}}–{{summary.dailyRangeMg[1]}} mg）</text>
+        </view>
+      </view>
+
+      <view class="v-divider"></view>
+
+      <view class="summary-col">
+        <view class="col-label">跨午夜前日残留</view>
+        <view class="col-val num-tabular">
+          {{summary.carryoverAtNowMg}} <text class="col-unit">mg</text>
+        </view>
+        <view class="col-sub num-tabular">
+          今日零点残留 {{summary.carryoverAtDayStartMg}} mg
+        </view>
+      </view>
+    </view>
+
+    <!-- 缺失值记录提醒（绝不按 0 静默吞掉） -->
+    <view class="uncounted-banner" wx:if="{{summary.uncountedTodayCount > 0 || summary.uncountedPastCount > 0}}">
+      ℹ️ 另有 {{summary.uncountedTodayCount > 0 ? summary.uncountedTodayCount : summary.uncountedPastCount}} 条「待补充含量」的饮用记录已保存，明确未计入上述毫克估算。
+    </view>
+  </view>
+
+  <!-- 3. 交互式代谢曲线（支持 30h 与 48h 切换） -->
+  <view class="card chart-card">
+    <view class="section-head">
+      <view>
+        <view class="section-title">代谢趋势曲线</view>
+        <view class="section-sub num-tabular">
+          {{spanHours === 30 ? '今日 00:00 — 次日 06:00' : '今日 00:00 — 48 小时窗口'}}
+        </view>
+      </view>
+      <view class="span-switch num-tabular">
+        <view
+          class="span-opt {{spanHours === 30 ? 'active' : ''}}"
+          data-span="30"
+          bindtap="onSwitchSpan"
+        >至次日6点</view>
+        <view
+          class="span-opt {{spanHours === 48 ? 'active' : ''}}"
+          data-span="48"
+          bindtap="onSwitchSpan"
+        >48小时</view>
+      </view>
+    </view>
+
+    <metabolism-chart curve="{{curve}}" records="{{metabolismRecords}}" />
+  </view>
+
+  <!-- 4. 快速记录区 -->
+  <view class="card quick-card">
+    <view class="section-head">
+      <view class="section-title">快速记录</view>
+      <view class="link-action" bindtap="goCatalog">浏览 {{brandCount}} 品牌 {{productCount}} 款饮品库 ›</view>
+    </view>
+
+    <view class="quick-cta-row">
+      <button class="btn-amber cta-main" bindtap="goCatalog">＋ 选择品牌咖啡记录</button>
+      <button class="btn-outline cta-sub" bindtap="openCustomEditor">自定义饮品</button>
+    </view>
+
+    <view class="quick-group" wx:if="{{quickChips.length > 0}}">
+      <view class="quick-subtitle">常喝与收藏（点按一键选规格时间）</view>
+      <view class="quick-chip-list">
+        <view
+          wx:for="{{quickChips}}"
+          wx:key="key"
+          class="quick-drink-chip"
+          data-idx="{{index}}"
+          bindtap="onTapQuickChip"
+        >
+          <view class="q-title drink-title-wrap">{{item.brandName}} · {{item.productName}}</view>
+          <view class="q-meta num-tabular">
+            {{item.cupSize}}/{{item.temperatureLabel}} ·
+            <text wx:if="{{item.baseCaffeineMg !== null}}">{{item.baseCaffeineMg}} mg</text>
+            <text wx:else>待补充</text>
+          </view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 5. 今日饮用时间标记列表 -->
+  <view class="card today-list-card">
+    <view class="section-head">
+      <view class="section-title">今日饮用标记（{{todayRecords.length}}）</view>
+      <view class="link-action" bindtap="goRecords">按日管理与补记 ›</view>
+    </view>
+
+    <block wx:if="{{todayRecords.length > 0}}">
+      <view
+        wx:for="{{todayRecords}}"
+        wx:key="id"
+        class="timeline-item"
+      >
+        <view class="tl-time num-tabular">{{item.timeText}}</view>
+        <view class="tl-info drink-title-wrap">
+          <view class="tl-name">{{item.snapshot.brandName}} · {{item.snapshot.productName}}</view>
+          <view class="tl-spec">
+            {{item.snapshot.cupSize}} / {{item.snapshot.temperatureLabel}}
+            <text wx:if="{{item.servings !== 1 || item.consumedRatio !== 1}}"> · {{item.portionText}}</text>
+          </view>
+        </view>
+        <view class="tl-dose num-tabular">
+          <text wx:if="{{item.countedInEstimate}}" class="dose-num">+{{item.caffeineMg}} mg</text>
+          <text wx:else class="dose-uncounted">未计入估算</text>
+        </view>
+      </view>
+    </block>
+    <view wx:else class="empty-inline">
+      今日暂无饮用记录。点击上方「选择品牌咖啡记录」即可查看实时剩余量与代谢曲线。
+    </view>
+  </view>
+
+  <intake-editor
+    visible="{{editorVisible}}"
+    mode="{{editorMode}}"
+    product="{{editorProduct}}"
+    initialVariantId="{{editorVariantId}}"
+    presetSnapshot="{{editorPresetSnapshot}}"
+    catalogVersion="{{catalogVersion}}"
+    bind:close="closeEditor"
+    bind:submit="onSubmitEditor"
+  />
+</view>

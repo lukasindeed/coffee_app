@@ -1,0 +1,2355 @@
+{
+  "brandId": "starbucks",
+  "brandName": "星巴克",
+  "brandNameEn": "Starbucks China",
+  "aliases": [
+    "星巴克中国",
+    "星爸爸",
+    "starbucks",
+    "sbux"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于星巴克中国官网（starbucks.com.cn/menu/beverages/）公开饮品目录及中国内地门店标准意式、冷萃、冰震浓缩、星冰乐与茶瓦纳出品体系核实（中杯Tall 355mL / 大杯Grande 473mL / 超大杯Venti 592mL）。",
+  "unverifiedMenuScope": "星巴克臻选烘焙工坊（Roastery）部分吧台特调鸡尾酒咖及不含咖啡因的纯花草茶/星冰乐无咖奶油款未纳入；严格基于大陆配方与权威原料基准计算，绝不套用美国 starbucks.com 数值冒充中国官方数据。",
+  "products": [
+    {
+      "productId": "starbucks_americano",
+      "productName": "美式咖啡",
+      "productNameEn": "Caffè Americano",
+      "aliases": [
+        "冰美式",
+        "热美式",
+        "americano",
+        "星巴克美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_americano_tall_hot_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 中国内地标准 2 份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "星巴克中国中杯美式含 2 份意式浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_americano_grande_iced_classic_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 中国内地标准 3 份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "星巴克中国大杯美式含 3 份意式浓缩（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，星巴克在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_americano_grande_hot_classic_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 中国内地标准 3 份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "星巴克中国大杯热美式含 3 份意式浓缩（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_americano_venti_iced_classic_4shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 4
+          },
+          "caffeineMg": 300,
+          "caffeineRangeMg": [
+            248,
+            352
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯(592mL) / 冰 / 中国内地标准 4 份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "星巴克中国超大杯美式按 4 份意式浓缩递增（4 × 75 mg = 300 mg，区间 248–352 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_americano_grande_iced_decaf_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 3
+          },
+          "caffeineMg": 18,
+          "caffeineRangeMg": [
+            9,
+            36
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 3 份低因浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯低因美式含 3 份低因浓缩残留咖啡因（3 × 6 mg = 18 mg，区间 9–36 mg；低因不默认等于零）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_americano_medium_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯 Tall(约355mL) / 热 / 低因祥龙综合浓缩（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Tall热美式咖啡切换「低因祥龙综合浓缩」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_americano_large_hot_decaf_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 3
+          },
+          "caffeineMg": 18,
+          "caffeineRangeMg": [
+            9,
+            36
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande(约473mL) / 热 / 低因祥龙综合浓缩（3份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Grande热美式咖啡切换「低因祥龙综合浓缩」（3 × 6 mg = 18 mg，区间 9–36 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_americano_xl_iced_decaf_4shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "iced",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 4
+          },
+          "caffeineMg": 24,
+          "caffeineRangeMg": [
+            12,
+            48
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯 Venti(约592mL) / 冰 / 低因祥龙综合浓缩（4份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯 Venti冰美式咖啡切换「低因祥龙综合浓缩」（4 × 6 mg = 24 mg，区间 12–48 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_latte",
+      "productName": "拿铁",
+      "productNameEn": "Caffè Latte",
+      "aliases": [
+        "星巴克拿铁",
+        "冰拿铁",
+        "热拿铁",
+        "latte"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_latte_tall_hot_classic_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 1 份浓缩 + 蒸煮牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯拿铁标准配方含 1 份意式浓缩（1 × 75 mg = 75 mg，区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_latte_grande_iced_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 2 份浓缩 + 牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰拿铁标准配方含 2 份意式浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌均值参照，星巴克在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_latte_grande_hot_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2 份浓缩 + 蒸煮牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热拿铁标准配方含 2 份意式浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_latte_venti_hot_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯(592mL) / 热 / 中国内地标准仍为 2 份浓缩（仅牛奶增加）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯热拿铁与大杯同样使用 2 份意式浓缩（150 mg，区间 124–176 mg），严禁按 592mL 杯容量放大"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_latte_grande_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2 份低因浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "2 份低因浓缩残留咖啡因估算为 12 mg（区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_latte_medium_hot_decaf_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 6,
+          "caffeineRangeMg": [
+            3,
+            12
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯 Tall(约355mL) / 热 / 低因祥龙综合浓缩（1份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯 Tall热拿铁切换「低因祥龙综合浓缩」（1 × 6 mg = 6 mg，区间 3–12 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_latte_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande(约473mL) / 冰 / 低因祥龙综合浓缩（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Grande冰拿铁切换「低因祥龙综合浓缩」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_latte_xl_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "hot",
+            "beanOption": "低因祥龙综合浓缩",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯 Venti(约592mL) / 热 / 低因祥龙综合浓缩（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯 Venti热拿铁切换「低因祥龙综合浓缩」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_flat_white",
+      "productName": "馥芮白",
+      "productNameEn": "Flat White",
+      "aliases": [
+        "澳白",
+        "小白咖啡",
+        "flat white",
+        "frb"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_flat_white_tall_hot_ristretto_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "精萃浓缩 Ristretto",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 2 份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯馥芮白采用 2 份精萃浓缩 Ristretto（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_flat_white_grande_hot_ristretto_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "精萃浓缩 Ristretto",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 3 份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯馥芮白采用 3 份精萃浓缩 Ristretto（3 × 65 mg = 195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_flat_white_grande_iced_ristretto_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "精萃浓缩 Ristretto",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 3 份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰馥芮白采用 3 份精萃浓缩 Ristretto（3 × 65 mg = 195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_caramel_macchiato",
+      "productName": "焦糖玛奇朵",
+      "productNameEn": "Caramel Macchiato",
+      "aliases": [
+        "玛奇朵",
+        "macchiato"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_macchiato_grande_hot_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2 份浓缩 + 香草糖浆与焦糖淋酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯焦糖玛奇朵含 2 份意式浓缩（150 mg，区间 124–176 mg；焦糖与香草糖浆不含咖啡因）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_macchiato_grande_iced_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 2 份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰焦糖玛奇朵含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_mocha",
+      "productName": "摩卡",
+      "productNameEn": "Caffè Mocha",
+      "aliases": [
+        "星巴克摩卡",
+        "巧克力摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_mocha_tall_hot_classic_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 87,
+          "caffeineRangeMg": [
+            70,
+            108
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 1 份意式浓缩 + 摩卡可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "1 份意式浓缩（75 mg）+ 摩卡可可酱（12 mg）= 87 mg（区间 70–108 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_mocha_grande_hot_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2 份意式浓缩 + 摩卡可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份意式浓缩（150 mg）+ 摩卡可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 87,
+          "caffeineRangeMg": [
+            70,
+            108
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯 Tall(约355mL) / 冰 / 经典浓缩烘焙",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯 Tall冰饮与同规格采用相同浓缩基底，估算 87 mg（区间 70–108 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_oat_velvet_latte",
+      "productName": "燕麦丝绒拿铁",
+      "productNameEn": "Oat Velvet Latte",
+      "aliases": [
+        "燕麦拿铁",
+        "oat latte"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_oat_latte_grande_hot_blonde_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "金烘浓缩 Blonde",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2 份金烘浓缩 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯燕麦丝绒拿铁采用 2 份阿拉比卡金烘浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_oat_latte_grande_iced_blonde_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "金烘浓缩 Blonde",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 2份金烘浓缩 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰燕麦丝绒拿铁采用 2 份金烘浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_oat_velvet_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_oat_velvet_latte_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande(约473mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Grande冰燕麦丝绒拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_cold_brew",
+      "productName": "冷萃冰咖啡",
+      "productNameEn": "Cold Brew",
+      "aliases": [
+        "星巴克冷萃",
+        "气致冷萃",
+        "cold brew"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_cold_brew_grande_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "冷萃综合豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 186,
+          "caffeineRangeMg": [
+            144,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冷萃加冰（去冰净液约 300mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 3,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "473mL 大杯扣除标准冰量后约含 300mL 慢萃冷萃净液（3 × 62 mg = 186 mg，宽幅区间 144–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_cold_brew_tall_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "cold_brew",
+            "beanOption": "冷萃综合豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 136,
+          "caffeineRangeMg": [
+            106,
+            172
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 冷萃加冰（去冰净液约 220mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.2,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "355mL 中杯扣除标准冰量后约含 220mL 冷萃净液（2.2 × 62 mg = 136 mg，区间 106–172 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_cold_brew_venti_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "cold_brew",
+            "beanOption": "冷萃综合豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 236,
+          "caffeineRangeMg": [
+            182,
+            296
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯(592mL) / 冷萃加冰（去冰净液约 380mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 3.8,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "592mL 超大杯扣除标准冰量后约含 380mL 冷萃净液（3.8 × 62 mg = 236 mg，区间 182–296 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_matcha_espresso_fusion",
+      "productName": "抹茶拿铁融合精萃浓缩",
+      "productNameEn": "Matcha & Espresso Fusion",
+      "aliases": [
+        "抹茶咖啡",
+        "绯红抹茶咖啡",
+        "matcha espresso"
+      ],
+      "category": "tea_coffee",
+      "caffeineSources": [
+        "ristretto",
+        "matcha"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_matcha_espresso_grande_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "双份精萃浓缩 + 纯抹茶粉",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 205,
+          "caffeineRangeMg": [
+            168,
+            242
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 2份精萃浓缩 + 约2.5g纯抹茶粉",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 2.5,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "大杯融合 2 份精萃浓缩（130 mg）与约 2.5g 纯抹茶粉（75 mg），复合咖啡因合计 205 mg（区间 168–242 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_matcha_espresso_grande_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "双份精萃浓缩 + 纯抹茶粉",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 205,
+          "caffeineRangeMg": [
+            168,
+            242
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2份精萃浓缩 + 约2.5g纯抹茶粉",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 2.5,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "大杯热饮含 2 份精萃浓缩（130 mg）+ 约 2.5g 纯抹茶粉（75 mg），合计 205 mg（区间 168–242 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_toffee_nut_latte",
+      "productName": "太妃榛果拿铁（冬季限定）",
+      "productNameEn": "Toffee Nut Crunch Latte",
+      "aliases": [
+        "太妃榛果",
+        "圣诞太妃"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "seasonal",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_toffee_nut_grande_hot_classic_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2026冬季在售核实 / 2 份浓缩 + 太妃榛果风味糖浆",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯太妃榛果拿铁使用标准 2 份浓缩（150 mg，区间 124–176 mg；太妃榛果糖浆不含咖啡因）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_toffee_nut_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande(约473mL) / 冰 / 经典浓缩烘焙",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Grande冰饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_cappuccino",
+      "productName": "卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "星巴克卡布",
+        "kbqn"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_cappuccino_tall_hot_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 1份意式浓缩 + 厚奶泡",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯卡布奇诺含 1 份意式浓缩（75 mg，区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_cappuccino_grande_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2份意式浓缩 + 厚奶泡",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯卡布奇诺含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_cappuccino_venti_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯(592mL) / 热 / 中国内地标准 2 份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯热卡布奇诺同为 2 份浓缩（150 mg，区间 124–176 mg），不按杯量放大"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_espresso",
+      "productName": "浓缩咖啡",
+      "productNameEn": "Espresso (Solo / Doppio)",
+      "aliases": [
+        "意式浓缩",
+        "solo",
+        "doppio",
+        "单份浓缩",
+        "双份浓缩"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_espresso_solo_hot_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单份 Solo",
+            "volumeMl": 30,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "单份浓缩(约30mL) / 热 / 1份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "单份意式浓缩 Solo 估算 75 mg（区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_espresso_doppio_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "双份 Doppio",
+            "volumeMl": 60,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "双份浓缩(约60mL) / 热 / 2份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份意式浓缩 Doppio 估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_espresso_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单份 Solo",
+            "volumeMl": 30,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "单份 Solo(约30mL) / 冰 / 经典浓缩烘焙",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "单份 Solo冰饮与同规格采用相同浓缩基底，估算 75 mg（区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_vanilla_latte",
+      "productName": "香草风味拿铁",
+      "productNameEn": "Vanilla Flavored Latte",
+      "aliases": [
+        "香草拿铁",
+        "榛果风味拿铁",
+        "vanilla latte"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_vanilla_latte_tall_hot_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 1份浓缩 + 香草风味糖浆",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯香草拿铁含 1 份浓缩（75 mg，区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_vanilla_latte_grande_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 2份浓缩 + 香草风味糖浆",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯香草拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_vanilla_latte_grande_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "经典浓缩烘焙",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 2份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰香草拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_vanilla_latte_decaf_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 6,
+          "caffeineRangeMg": [
+            3,
+            12
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯 Tall / 切换 1 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 1 份低因浓缩残留咖啡因估算（1 × 6 mg = 6 mg，区间 3–12 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_vanilla_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande(约473mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Grande热香草风味拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_vanilla_latte_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande(约473mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯 Grande冰香草风味拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_shaken_espresso",
+      "productName": "海盐焦糖冰震浓缩",
+      "productNameEn": "Brown Sugar / Sea Salt Iced Shaken Espresso",
+      "aliases": [
+        "冰震浓缩",
+        "红糖燕麦冰震浓缩",
+        "shaken espresso",
+        "bzns"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_shaken_espresso_tall_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "金烘浓缩 Blonde",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 冰 / 2份金烘浓缩冰震出品 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "冰震浓缩系列浓缩份数高于常规拿铁，中杯含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_shaken_espresso_grande_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "金烘浓缩 Blonde",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 3份金烘浓缩冰震出品 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰震浓缩含 3 份浓缩（225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_shaken_espresso_venti_iced_4shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "iced",
+            "beanOption": "金烘浓缩 Blonde",
+            "isDecaf": false,
+            "shotCount": 4
+          },
+          "caffeineMg": 300,
+          "caffeineRangeMg": [
+            248,
+            352
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯(592mL) / 冰 / 4份金烘浓缩冰震出品",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯冰震浓缩含 4 份浓缩（300 mg，区间 248–352 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_sweet_cream_cold_brew",
+      "productName": "绵云冷萃",
+      "productNameEn": "Vanilla Sweet Cream / Cold Foam Cold Brew",
+      "aliases": [
+        "香草绵云冷萃",
+        "气致冷萃",
+        "硝基冷萃",
+        "mylc"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_foam_cold_brew_grande_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "冷萃综合豆 + 绵云奶盖",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 155,
+          "caffeineRangeMg": [
+            120,
+            195
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冷萃净液约 250mL + 顶部绵云奶泡",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.5,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "顶部绵云奶泡占部分杯容，大杯冷萃净液约 250mL（2.5 × 62 mg = 155 mg，区间 120–195 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_coffee_frappuccino",
+      "productName": "咖啡星冰乐",
+      "productNameEn": "Coffee / Caramel Frappuccino",
+      "aliases": [
+        "焦糖咖啡星冰乐",
+        "浓缩咖啡星冰乐",
+        "xbl",
+        "frappuccino"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "blended_base"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_frappuccino_tall_blended",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "blended",
+            "beanOption": "星冰乐烘焙咖啡基底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 64,
+          "caffeineRangeMg": [
+            49,
+            83
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 沙冰 / 2泵星冰乐咖啡基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "frappe_roast_coffee_base_serving",
+                  "quantity": 0.75,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯咖啡星冰乐按约 0.75 标准份星冰乐咖啡液基底估算 64 mg（区间 49–83 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_frappuccino_grande_blended",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "blended",
+            "beanOption": "星冰乐烘焙咖啡基底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 85,
+          "caffeineRangeMg": [
+            65,
+            110
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 沙冰 / 3泵星冰乐咖啡基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "frappe_roast_coffee_base_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯咖啡星冰乐按 1 标准份星冰乐咖啡液基底估算 85 mg（区间 65–110 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_frappuccino_venti_blended",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯 Venti",
+            "volumeMl": 592,
+            "temperature": "blended",
+            "beanOption": "星冰乐烘焙咖啡基底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 111,
+          "caffeineRangeMg": [
+            85,
+            143
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "超大杯(592mL) / 沙冰 / 4泵星冰乐咖啡基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "frappe_roast_coffee_base_serving",
+                  "quantity": 1.3,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "超大杯咖啡星冰乐按 1.3 份星冰乐咖啡液基底估算 111 mg（区间 85–143 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_pure_matcha_latte",
+      "productName": "醇浓抹茶拿铁",
+      "productNameEn": "Pure Matcha Latte",
+      "aliases": [
+        "星巴克抹茶拿铁",
+        "冰抹茶拿铁",
+        "mcnt"
+      ],
+      "category": "matcha_drink",
+      "caffeineSources": [
+        "matcha"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_matcha_latte_tall_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "茶瓦纳纯抹茶粉（不含咖啡液）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            60,
+            90
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 约2.5g纯抹茶粉 + 蒸奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 2.5,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "中杯醇浓抹茶拿铁含约 2.5g 纯抹茶粉（75 mg，区间 60–90 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_matcha_latte_grande_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "茶瓦纳纯抹茶粉（不含咖啡液）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 96,
+          "caffeineRangeMg": [
+            77,
+            115
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 冰 / 约3.2g纯抹茶粉 + 牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 3.2,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "大杯醇浓抹茶拿铁含约 3.2g 纯抹茶粉（96 mg，区间 77–115 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "starbucks_black_tea_latte",
+      "productName": "红茶拿铁",
+      "productNameEn": "Earl Grey / English Breakfast Tea Latte",
+      "aliases": [
+        "伯爵红茶拿铁",
+        "星巴克红茶拿铁",
+        "hcnt"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "starbucks_black_tea_latte_grande_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "茶瓦纳红茶原叶包（不含咖啡）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 63,
+          "caffeineRangeMg": [
+            45,
+            87
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯(473mL) / 热 / 红茶浓缩茶汤 + 蒸奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1.5,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯热红茶拿铁按高浓度原叶红茶浸出估算约 63 mg（区间 45–87 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "starbucks_black_tea_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "茶瓦纳红茶原叶包（不含咖啡）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 55,
+          "caffeineRangeMg": [
+            40,
+            77
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_cn_menu",
+            "applicableSpec": "大杯 Grande(约473mL) / 冰 / 茶瓦纳红茶原叶包（不含咖啡）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1.32,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯 Grande冰饮按茶底/抹茶实际投料比例估算 55 mg（区间 40–77 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

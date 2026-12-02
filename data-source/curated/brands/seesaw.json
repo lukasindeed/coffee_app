@@ -1,0 +1,710 @@
+{
+  "brandId": "seesaw",
+  "brandGroup": "boutique_convenience",
+  "brandName": "Seesaw Coffee",
+  "brandNameEn": "Seesaw Coffee",
+  "aliases": [
+    "seesaw",
+    "seesaw咖啡"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 Seesaw Coffee 公开菜单核实，覆盖长颈鹿美式、斑马拿铁、虎斑燕麦拿铁、澳白、Dirty、冷萃及栀子花茶咖特调。",
+  "unverifiedMenuScope": "季节快闪创意果茶无咖款未纳入。",
+  "products": [
+    {
+      "productId": "seesaw_giraffe_americano",
+      "productName": "长颈鹿美式",
+      "productNameEn": "Giraffe Blend Americano",
+      "aliases": [
+        "seesaw美式",
+        "冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "seesaw_americano_reg_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "长颈鹿坚果拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份100%阿拉比卡浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份精品阿拉比卡浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_americano_reg_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "长颈鹿坚果拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_giraffe_americano_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(360mL) / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_giraffe_americano_reg_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)热长颈鹿美式切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "seesaw_zebra_latte",
+      "productName": "斑马拿铁",
+      "productNameEn": "Zebra Blend Latte",
+      "aliases": [
+        "seesaw拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "seesaw_latte_reg_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "斑马黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份浓缩 + 鲜奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_latte_reg_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "斑马黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份浓缩 + 鲜奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_zebra_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(360mL) / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_zebra_latte_reg_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)冰斑马拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "seesaw_oat_latte",
+      "productName": "虎斑燕麦拿铁",
+      "productNameEn": "Oat Milk Latte",
+      "aliases": [
+        "seesaw燕麦拿铁",
+        "植物基拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "seesaw_oat_latte_reg_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "斑马黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / OATLY燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_oat_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "斑马黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 热 / 斑马黑巧拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_oat_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(360mL) / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_oat_latte_reg_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)热虎斑燕麦拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "seesaw_flat_white",
+      "productName": "澳白 Flat White",
+      "productNameEn": "Flat White",
+      "aliases": [
+        "seesaw澳白"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "seesaw_flat_white_small_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯(260mL)",
+            "volumeMl": 260,
+            "temperature": "hot",
+            "beanOption": "双份精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "小杯 / 热 / 双份精萃短萃",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份精萃浓缩估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_flat_white_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯(260mL)",
+            "volumeMl": 260,
+            "temperature": "iced",
+            "beanOption": "双份精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "小杯(260mL)(约260mL) / 冰 / 双份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "小杯(260mL)冰饮与同规格采用相同浓缩基底，估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "seesaw_gardenia_pear_latte",
+      "productName": "栀子花梨香乌龙拿铁",
+      "productNameEn": "Gardenia Pear Oolong Coffee Latte",
+      "aliases": [
+        "栀子花拿铁",
+        "seesaw茶咖"
+      ],
+      "category": "tea_coffee",
+      "caffeineSources": [
+        "espresso",
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "seesaw_gardenia_latte_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(380mL)",
+            "volumeMl": 380,
+            "temperature": "iced",
+            "beanOption": "精品浓缩 + 栀子乌龙茶底",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 117,
+          "caffeineRangeMg": [
+            92,
+            146
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 单份精品浓缩 + 栀子香乌龙茶汤 + 牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "单份浓缩（75 mg）叠加乌龙茶汤基底（42 mg），合计估算 117 mg（区间 92–146 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "seesaw_gardenia_pear_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(380mL)",
+            "volumeMl": 380,
+            "temperature": "hot",
+            "beanOption": "精品浓缩 + 栀子乌龙茶底",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 117,
+          "caffeineRangeMg": [
+            92,
+            146
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯(380mL)(约380mL) / 热 / 精品浓缩 + 栀子乌龙茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯(380mL)热饮与同规格采用相同浓缩基底，估算 117 mg（区间 92–146 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "seesaw_cold_brew",
+      "productName": "果香冷萃黑咖",
+      "productNameEn": "Fruity Cold Brew",
+      "aliases": [
+        "seesaw冷萃"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "seesaw_cold_brew_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "cold_brew",
+            "beanOption": "浅中烘花果香冷萃豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 149,
+          "caffeineRangeMg": [
+            115,
+            187
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_seesaw_cn_menu",
+            "applicableSpec": "标准杯 / 冷萃去冰净液约 240mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.4,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "去冰净液约 240mL（2.4 × 62 mg = 149 mg，区间 115–187 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

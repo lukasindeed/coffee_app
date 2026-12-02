@@ -1,0 +1,216 @@
+{
+  "brandId": "saturnbird",
+  "brandGroup": "packaged_homemade",
+  "brandName": "三顿半",
+  "brandNameEn": "Saturnbird Coffee",
+  "aliases": [
+    "saturnbird",
+    "三顿半超即溶",
+    "小罐咖啡",
+    "sandunban"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于三顿半（Saturnbird）官方产品线核实，覆盖数字星球 1–6 号超即溶精品冻干（3g/颗）、快饮基础装（2g/颗）、冷萃超即溶及 0 号脱因冻干。",
+  "unverifiedMenuScope": "限量联名礼盒特调豆按对应净含量克重归入同规格估算。",
+  "products": [
+    {
+      "productId": "saturnbird_num_series_3g",
+      "productName": "数字星球超即溶咖啡 1–6号 (3g经典装)",
+      "productNameEn": "Saturnbird Number Series 1-6 (3g)",
+      "aliases": [
+        "三顿半小罐",
+        "三顿半3g",
+        "三顿半1号",
+        "三顿半2号",
+        "三顿半3号",
+        "三顿半4号",
+        "三顿半5号",
+        "三顿半6号"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "instant_coffee"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "saturnbird_3g_iced_water_milk",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗小罐(3g纯粉)",
+            "volumeMl": 280,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡超即溶冻干粉(1-6号通用)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 126,
+          "caffeineRangeMg": [
+            102,
+            150
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_saturnbird_official",
+            "applicableSpec": "单颗 3g 纯冻干粉（兑冰水或冰牛奶整颗饮用）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "freeze_dried_arabica_gram",
+                  "quantity": 3,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "3g 纯阿拉比卡冻干咖啡粉完全溶解，估算 3 × 42 mg = 126 mg（合理波动 102–150 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "saturnbird_3g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗小罐(3g纯粉)",
+            "volumeMl": 250,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡超即溶冻干粉(1-6号通用)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 126,
+          "caffeineRangeMg": [
+            102,
+            150
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_saturnbird_official",
+            "applicableSpec": "单颗 3g 纯冻干粉（热冲整颗饮用）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "freeze_dried_arabica_gram",
+                  "quantity": 3,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "3g 纯冻干咖啡粉完全溶解，估算 126 mg（区间 102–150 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "saturnbird_basic_2g",
+      "productName": "超即溶快饮装 / 基础系列 (2g小罐)",
+      "productNameEn": "Saturnbird Super Instant (2g)",
+      "aliases": [
+        "三顿半2g",
+        "三顿半大桶装2g",
+        "三顿半快饮"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "instant_coffee"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "saturnbird_2g_ambient",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗(2g纯粉)",
+            "volumeMl": 220,
+            "temperature": "ambient",
+            "beanOption": "100%阿拉比卡冻干粉(美式/拿铁拼配)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 84,
+          "caffeineRangeMg": [
+            68,
+            100
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_saturnbird_official",
+            "applicableSpec": "单颗 2g 纯冻干粉冲调",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "freeze_dried_arabica_gram",
+                  "quantity": 2,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "2g 纯阿拉比卡冻干粉估算 2 × 42 mg = 84 mg（区间 68–100 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "saturnbird_decaf_0",
+      "productName": "0号·脱因超即溶精品咖啡 (3g)",
+      "productNameEn": "Saturnbird No.0 Decaf (3g)",
+      "aliases": [
+        "三顿半0号",
+        "三顿半低因",
+        "脱因小罐"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "instant_coffee"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "saturnbird_decaf_0_3g",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗(3g脱因粉)",
+            "volumeMl": 260,
+            "temperature": "ambient",
+            "beanOption": "瑞士水法脱因阿拉比卡冻干粉",
+            "isDecaf": true,
+            "shotCount": null
+          },
+          "caffeineMg": 6,
+          "caffeineRangeMg": [
+            3,
+            12
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_saturnbird_official",
+            "applicableSpec": "单颗 3g 脱因纯咖啡粉（脱因率 >97%，非绝对 0 mg）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "freeze_dried_decaf_gram",
+                  "quantity": 3,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "3g 瑞士水法脱因冻干粉残留估算 3 × 2 mg = 6 mg（区间 3–12 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

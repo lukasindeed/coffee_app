@@ -1,0 +1,49 @@
+{
+  "description": "咖啡余量 — 咖啡因摄入记录与代谢预测微信小程序",
+  "miniprogramRoot": "miniprogram/",
+  "compileType": "miniprogram",
+  "appid": "touristappid",
+  "projectname": "caffeine-miniapp",
+  "libVersion": "3.3.5",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "preloadBackgroundData": false,
+    "minified": true,
+    "newFeature": true,
+    "coverView": true,
+    "nodeModules": false,
+    "autoAudits": false,
+    "showShadowRootInWxmlPanel": true,
+    "scopeDataCheck": false,
+    "uglifyFileName": false,
+    "checkInvalidKey": true,
+    "checkSiteMap": false,
+    "uploadWithSourceMap": true,
+    "compileHotReLoad": true,
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "packOptions": {
+    "ignore": [
+      { "value": "data-source", "type": "folder" },
+      { "value": "scripts", "type": "folder" },
+      { "value": "tests", "type": "folder" },
+      { "value": "preview", "type": "folder" },
+      { "value": "android", "type": "folder" },
+      { "value": "dist", "type": "folder" },
+      { "value": "docs", "type": "folder" },
+      { "value": "reports", "type": "folder" },
+      { "value": "PROGRESS.md", "type": "file" },
+      { "value": "README.md", "type": "file" },
+      { "value": "package.json", "type": "file" }
+    ],
+    "include": []
+  },
+  "condition": {}
+}

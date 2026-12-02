@@ -1,0 +1,85 @@
+plugins {
+    id 'com.android.application'
+}
+
+def signingFile = new File(System.getenv('CAFFEINE_SIGNING_CONFIG') ?:
+        new File(System.getProperty('user.home'), '.config/coffee-app-signing/release.properties').path)
+def credentials = new Properties()
+if (signingFile.isFile()) {
+    signingFile.withInputStream { credentials.load(it) }
+}
+def releaseStore = credentials.storeFile ? new File(credentials.storeFile) : null
+
+tasks.configureEach {
+    if (name == 'preReleaseBuild') {
+        doFirst {
+            if (!releaseStore?.isFile() || !credentials.storePassword || !credentials.keyAlias || !credentials.keyPassword) {
+                throw new GradleException('正式签名配置不完整。请设置 CAFFEINE_SIGNING_CONFIG 指向私有配置文件。')
+            }
+        }
+    }
+}
+
+android {
+    namespace 'com.caffeine.miniapp'
+    compileSdk 34
+
+    buildFeatures { buildConfig true }
+
+    defaultConfig {
+        applicationId "com.caffeine.miniapp"
+        minSdk 26
+        targetSdk 34
+        versionCode 10204
+        versionName "1.2.4"
+    }
+
+    signingConfigs {
+        release {
+            if (releaseStore) {
+                storeFile releaseStore
+                storePassword credentials.storePassword
+                keyAlias credentials.keyAlias
+                keyPassword credentials.keyPassword
+                enableV1Signing = true
+                enableV2Signing = true
+                enableV3Signing = true
+            }
+        }
+    }
+
+    buildTypes {
+        debug {
+            applicationIdSuffix ".debug"
+            versionNameSuffix "-debug"
+        }
+        release {
+            minifyEnabled false
+            shrinkResources false
+            signingConfig signingConfigs.release
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            all {
+                systemProperty 'robolectric.dependency.repo.id', 'aliyun'
+                systemProperty 'robolectric.dependency.repo.url', 'https://maven.aliyun.com/repository/central'
+            }
+        }
+    }
+}
+
+dependencies {
+    // 零第三方运行时依赖；以下仅用于本机 JVM 单元测试（模拟启动 Activity），不会打进 APK
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.13'
+    testImplementation 'androidx.test:core:1.5.0'
+}

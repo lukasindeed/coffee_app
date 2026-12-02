@@ -1,0 +1,360 @@
+{
+  "brandId": "chapanda",
+  "brandGroup": "fresh_tea",
+  "brandName": "茶百道",
+  "brandNameEn": "ChaPanda",
+  "aliases": [
+    "chapanda",
+    "chabaidao",
+    "熊猫茶"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于茶百道公开菜单核实，涵盖茉莉奶绿、招牌芋圆奶茶、豆乳玉麒麟、铁观音奶冻及鸭屎香柠檬茶。",
+  "unverifiedMenuScope": "纯芋泥鲜奶无茶底款未计入。",
+  "products": [
+    {
+      "productId": "chapanda_jasmine_milk_green",
+      "productName": "茉莉奶绿",
+      "productNameEn": "Jasmine Milk Green Tea",
+      "aliases": [
+        "茶百道茉莉奶绿"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chapanda_jasmine_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "七窨茉莉绿茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 92,
+          "caffeineRangeMg": [
+            72,
+            118
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "500mL 中杯标准冰",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯茉莉奶绿估算 92 mg（区间 72–118 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chapanda_jasmine_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "七窨茉莉绿茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 115,
+          "caffeineRangeMg": [
+            90,
+            148
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "650mL 大杯标准冰",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.25,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯茶汤增量约 1.25 倍，估算 115 mg（区间 90–148 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chapanda_jasmine_milk_green_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "七窨茉莉绿茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 106,
+          "caffeineRangeMg": [
+            83,
+            136
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "中杯(500mL)(约500mL) / 热 / 七窨茉莉绿茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.15,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯(500mL)热饮按茶底/抹茶实际投料比例估算 106 mg（区间 83–136 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chapanda_taro_ball_milk_tea",
+      "productName": "招牌芋圆奶茶 / 红茶奶茶",
+      "productNameEn": "Signature Taro Ball Black Milk Tea",
+      "aliases": [
+        "茶百道芋圆奶茶",
+        "奥利奥奶茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chapanda_taro_medium_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "醇香红茶浓茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 140,
+          "caffeineRangeMg": [
+            105,
+            180
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "500mL 热 / 经典红茶底奶茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "经典浓红茶底奶茶估算 140 mg（区间 105–180 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chapanda_taro_ball_milk_tea_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "醇香红茶浓茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 123,
+          "caffeineRangeMg": [
+            92,
+            158
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "中杯(500mL)(约500mL) / 冰 / 醇香红茶浓茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 0.88,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯(500mL)冰饮按茶底/抹茶实际投料比例估算 123 mg（区间 92–158 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chapanda_tieguanyin_soy",
+      "productName": "铁观音奶冻 / 豆乳玉麒麟",
+      "productNameEn": "Tieguanyin Oolong Milk Jelly / Soy Milk Tea",
+      "aliases": [
+        "豆乳玉麒麟",
+        "铁观音奶冻"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chapanda_oolong_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "安溪铁观音/武夷玉麒麟乌龙茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 127,
+          "caffeineRangeMg": [
+            97,
+            163
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "500mL 冰 / 焙火乌龙浓茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "焙火乌龙浓茶底估算 127 mg（区间 97–163 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chapanda_tieguanyin_soy_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "安溪铁观音/武夷玉麒麟乌龙茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 145,
+          "caffeineRangeMg": [
+            111,
+            186
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "中杯(500mL)(约500mL) / 热 / 安溪铁观音/武夷玉麒麟乌龙茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.26,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯(500mL)热饮按茶底/抹茶实际投料比例估算 145 mg（区间 111–186 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chapanda_dancong_lemon_tea",
+      "productName": "手捣鸭屎香柠檬茶",
+      "productNameEn": "Hand-Pounded Ya Shi Xiang Lemon Tea",
+      "aliases": [
+        "鸭屎香柠檬茶",
+        "茶百道柠檬茶"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chapanda_dancong_lemon_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "凤凰单丛（鸭屎香）原叶浓茶汤",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 132,
+          "caffeineRangeMg": [
+            101,
+            170
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chapanda_cn_menu",
+            "applicableSpec": "650mL 冰锤柠檬茶（约 280mL 浓单丛茶汤 + 冰块香水柠檬）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.15,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "手打鸭屎香柠檬茶使用高浓度单丛茶汤压制柠檬酸涩，单杯估算 132 mg（区间 101–170 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "brandId": "nayuki",
+  "brandGroup": "fresh_tea",
+  "brandName": "奈雪的茶",
+  "brandNameEn": "Nayuki",
+  "aliases": [
+    "奈雪",
+    "nayuki",
+    "naixue"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于奈雪的茶公开菜单与茶底体系（茉莉初雪、金色山脉红茶、鸭屎香单丛及奈雪现磨咖啡）核实。",
+  "unverifiedMenuScope": "纯酸奶昔无茶款未计入。",
+  "products": [
+    {
+      "productId": "nayuki_jasmine_milk_tea",
+      "productName": "奈雪茉莉初雪奶茶 / 八香轻乳茶",
+      "productNameEn": "Nayuki Jasmine Snow Light Milk Tea",
+      "aliases": [
+        "茉莉初雪",
+        "奈雪轻乳茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nayuki_jasmine_milk_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "金奖茉莉初雪绿茶原叶茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 97,
+          "caffeineRangeMg": [
+            76,
+            124
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "500mL 标准冰 / 茉莉初雪鲜奶茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.05,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "茉莉初雪浓萃绿茶底估算 97 mg（区间 76–124 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nayuki_jasmine_milk_tea_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "金奖茉莉初雪绿茶原叶茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 111,
+          "caffeineRangeMg": [
+            87,
+            143
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "标准大杯(500mL)(约500mL) / 热 / 金奖茉莉初雪绿茶原叶茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.21,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准大杯(500mL)热饮按茶底/抹茶实际投料比例估算 111 mg（区间 87–143 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nayuki_golden_mountain_treasure",
+      "productName": "金色山脉宝藏茶（黑糖珍珠鲜奶茶）",
+      "productNameEn": "Golden Mountain Black Tea Latte",
+      "aliases": [
+        "金色山脉奶茶",
+        "奈雪宝藏茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nayuki_golden_mountain_reg_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "金色山脉正山小种红茶浓底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 147,
+          "caffeineRangeMg": [
+            110,
+            189
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "500mL 热 / 红茶浓茶底宝藏鲜奶茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1.05,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "金色山脉全发酵红茶底浓萃估算 147 mg（区间 110–189 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nayuki_golden_mountain_treasure_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "金色山脉正山小种红茶浓底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 129,
+          "caffeineRangeMg": [
+            97,
+            166
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "标准杯(500mL)(约500mL) / 冰 / 金色山脉正山小种红茶浓底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 0.92,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯(500mL)冰饮按茶底/抹茶实际投料比例估算 129 mg（区间 97–166 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nayuki_dancong_treasure",
+      "productName": "鸭屎香宝藏茶 / 鸭屎香轻乳茶",
+      "productNameEn": "Ya Shi Xiang Dancong Milk Tea",
+      "aliases": [
+        "奈雪鸭屎香",
+        "鸭屎香奶茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nayuki_dancong_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "潮州凤凰单丛（鸭屎香）乌龙茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 127,
+          "caffeineRangeMg": [
+            97,
+            163
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "500mL 冰 / 鸭屎香单丛乌龙茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "凤凰单丛乌龙茶底高香浓泡，估算 127 mg（区间 97–163 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nayuki_dancong_treasure_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "潮州凤凰单丛（鸭屎香）乌龙茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 145,
+          "caffeineRangeMg": [
+            111,
+            186
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "标准杯(500mL)(约500mL) / 热 / 潮州凤凰单丛（鸭屎香）乌龙茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.26,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯(500mL)热饮按茶底/抹茶实际投料比例估算 145 mg（区间 111–186 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nayuki_baqi_strawberry_oil_citrus",
+      "productName": "霸气芝士草莓 / 霸气玉油柑",
+      "productNameEn": "Baqi Cheese Strawberry / Yu Citrus Fruit Tea",
+      "aliases": [
+        "霸气草莓",
+        "霸气橙子",
+        "霸气葡萄",
+        "霸气玉油柑"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nayuki_baqi_fruit_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "鲜果冰沙 + 茉莉初雪茶汤基底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 50,
+          "caffeineRangeMg": [
+            31,
+            74
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "650mL 霸气鲜果茶标准杯",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fruit_tea_light_base_cup",
+                  "quantity": 1.2,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "650mL 霸气鲜果茶含约 1.2 份轻果茶绿茶底，估算 50 mg（区间 31–74 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nayuki_americano_latte",
+      "productName": "奈雪·生椰拿铁 / 冰美式",
+      "productNameEn": "Nayuki Americano / Coconut Latte",
+      "aliases": [
+        "奈雪美式",
+        "奈雪生椰拿铁"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nayuki_coffee_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡双份意式浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "500mL 冰 / 双份现磨意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份现磨意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nayuki_americano_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡双份意式浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nayuki_cn_menu",
+            "applicableSpec": "大杯(500mL)(约500mL) / 热 / 阿拉比卡双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(500mL)热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

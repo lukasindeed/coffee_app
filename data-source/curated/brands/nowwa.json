@@ -1,0 +1,1035 @@
+{
+  "brandId": "nowwa",
+  "brandName": "挪瓦咖啡",
+  "brandNameEn": "NOWWA COFFEE",
+  "aliases": [
+    "挪瓦",
+    "nowwa",
+    "小马果咖"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于挪瓦咖啡官网（nowwacoffee.com）及健康轻负担公开产品页核实，覆盖深烘美式、0脂拿铁、生椰拿铁、0乳糖A2拿铁、橙C美式、可可拿铁及果蔬吨吨桶。",
+  "unverifiedMenuScope": "挪瓦外卖平台地域限定烘焙套餐、轻因特调具体脱因比例及大容量吨吨桶各门店浓缩加份差异未能通过公开网页完全核实，标为待补充。",
+  "products": [
+    {
+      "productId": "nowwa_dark_americano",
+      "productName": "深烘美式",
+      "productNameEn": "Dark Roast Americano",
+      "aliases": [
+        "挪瓦美式",
+        "冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_americano_large_iced_dark_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "挪瓦大杯深烘美式采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_americano_large_hot_dark_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "挪瓦大杯热深烘美式采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_zero_fat_latte",
+      "productName": "0脂拿铁",
+      "productNameEn": "Zero Fat Skim Latte",
+      "aliases": [
+        "零脂拿铁",
+        "脱脂拿铁",
+        "控卡拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_zerofat_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 0脂牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "0脂拿铁仅替换脱脂乳基底，仍含标准双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_zerofat_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 0脂牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "热0脂拿铁含标准双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_coconut_latte",
+      "productName": "生椰拿铁",
+      "productNameEn": "Coconut Latte",
+      "aliases": [
+        "控糖生椰拿铁",
+        "挪瓦生椰"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_coconut_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 生椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "挪瓦大杯生椰拿铁采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_coconut_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_a2_latte",
+      "productName": "0乳糖A2拿铁",
+      "productNameEn": "Lactose-Free A2 Milk Latte",
+      "aliases": [
+        "A2拿铁",
+        "零乳糖拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_a2_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + A2牛乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "0乳糖A2拿铁采用双份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_a2_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_orange_americano",
+      "productName": "橙C美式",
+      "productNameEn": "Orange C Americano",
+      "aliases": [
+        "挪瓦橙c"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_orange_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 橙汁",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "橙C美式采用双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_orange_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_cocoa_mocha",
+      "productName": "可可摩卡拿铁",
+      "productNameEn": "Cocoa Mocha Latte",
+      "aliases": [
+        "挪瓦摩卡",
+        "可可拿铁"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_mocha_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份浓缩（150 mg）+ 可可摩卡酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_cocoa_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_kale_mega_americano",
+      "productName": "超级果蔬羽衣甘蓝奇亚籽吨吨桶美式（季节款）",
+      "productNameEn": "Super Kale Chia Seed Mega Bucket Americano",
+      "aliases": [
+        "果蔬咖",
+        "羽衣甘蓝美式",
+        "吨吨桶"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "seasonal",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_kale_mega_bucket_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "吨吨桶(约750mL)",
+            "volumeMl": 750,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "750mL吨吨桶 / 冰 / 标准双份意式浓缩 + 羽衣甘蓝果蔬冰水（不随杯身容量放大）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大容量果蔬吨吨桶美式以果蔬汁与冰水填充容量，常规标配仍为 2 份意式浓缩（150 mg，区间 124–176 mg；若门店额外加浓可按份数调整）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_coconut_americano",
+      "productName": "生椰水美式",
+      "productNameEn": "Coconut Water Americano",
+      "aliases": [
+        "挪瓦椰青美式",
+        "清爽椰水美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_coconut_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 椰子水 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_coconut_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_grapefruit_americano",
+      "productName": "西柚C轻盈美式",
+      "productNameEn": "Grapefruit Light Americano",
+      "aliases": [
+        "挪瓦西柚美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_grapefruit_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 西柚汁 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_grapefruit_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_cheese_latte",
+      "productName": "半熟芝士拿铁",
+      "productNameEn": "Half-Baked Cheese Latte",
+      "aliases": [
+        "挪瓦芝士拿铁",
+        "生酪拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_cheese_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 半熟芝士乳 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_cheese_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_oat_latte",
+      "productName": "轻盈燕麦拿铁",
+      "productNameEn": "Light Oat Latte",
+      "aliases": [
+        "挪瓦燕麦拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_oat_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 0乳糖燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_oat_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nowwa_earl_grey_latte",
+      "productName": "伯爵红茶拿铁咖啡",
+      "productNameEn": "Earl Grey Tea Coffee Latte",
+      "aliases": [
+        "挪瓦伯爵茶咖"
+      ],
+      "category": "tea_coffee",
+      "caffeineSources": [
+        "espresso",
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nowwa_earl_grey_latte_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "意式浓缩 + 伯爵红茶底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 192,
+          "caffeineRangeMg": [
+            154,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 伯爵红茶基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份浓缩（150 mg）叠加伯爵红茶底（42 mg），估算 192 mg（区间 154–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nowwa_earl_grey_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "意式浓缩 + 伯爵红茶底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 192,
+          "caffeineRangeMg": [
+            154,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nowwa_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 意式浓缩 + 伯爵红茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 192 mg（区间 154–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

@@ -1,0 +1,2189 @@
+{
+  "brandId": "luckin",
+  "brandName": "瑞幸咖啡",
+  "brandNameEn": "Luckin Coffee",
+  "aliases": [
+    "瑞幸",
+    "luckin",
+    "lkcoffee",
+    "小蓝杯"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于瑞幸咖啡官网产品页（lkcoffee.com）及官方小程序营养与咖啡因参考公示卡核实，全面覆盖大师咖啡、生椰家族、丝绒/生酪厚乳、果咖美式、SOE小黑杯、经典特调与茶咖轻乳茶系列。",
+  "unverifiedMenuScope": "不含咖啡因的纯果茶/瑞纳冰无咖款及极少数单城快闪测试款未纳入本咖啡因库。",
+  "products": [
+    {
+      "productId": "luckin_standard_americano",
+      "productName": "标准美式",
+      "productNameEn": "Americano",
+      "aliases": [
+        "冰美式",
+        "热美式",
+        "经典美式",
+        "americano",
+        "bzms"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 164,
+          "caffeineRangeMg": [
+            150,
+            180
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 标准双份浓缩 / 不另外加糖",
+            "rawValue": 164,
+            "rawUnit": "mg/杯",
+            "conversionNote": "瑞幸官方营养与咖啡因公示参考均值 164 mg/杯（1 份 = 1 杯）",
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，瑞幸在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_americano_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热标准美式采用 2 份意式浓缩（2 × 75 mg = 150 mg，合理区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_americano_large_iced_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "SOE耶加雪菲（小黑杯）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / SOE单一产地双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "小黑杯 SOE 冰美式采用 2 份 100% 阿拉比卡单一产地浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_americano_xl_iced_blend_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯",
+            "volumeMl": 640,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "超大杯(约640mL) / 冰 / 3份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯冰美式采用 3 份意式浓缩（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_americano_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "低因意式豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份低因意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换双份低因意式浓缩残留估算（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_standard_americano_large_hot_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "SOE耶加雪菲（小黑杯）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / SOE耶加雪菲（小黑杯）（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热标准美式切换「SOE耶加雪菲（小黑杯）」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_standard_americano_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "低因意式豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 低因意式豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热标准美式切换「低因意式豆」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_standard_americano_xl_iced_soe_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯",
+            "volumeMl": 640,
+            "temperature": "iced",
+            "beanOption": "SOE耶加雪菲（小黑杯）",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "超大杯(约640mL) / 冰 / SOE耶加雪菲（小黑杯）（3份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯冰标准美式切换「SOE耶加雪菲（小黑杯）」（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_standard_americano_xl_iced_decaf_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯",
+            "volumeMl": 640,
+            "temperature": "iced",
+            "beanOption": "低因意式豆",
+            "isDecaf": true,
+            "shotCount": 3
+          },
+          "caffeineMg": 18,
+          "caffeineRangeMg": [
+            9,
+            36
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "超大杯(约640mL) / 冰 / 低因意式豆（3份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯冰标准美式切换「低因意式豆」（3 × 6 mg = 18 mg，区间 9–36 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_extra_americano",
+      "productName": "加浓美式",
+      "productNameEn": "Extra Strength Americano",
+      "aliases": [
+        "浓美式",
+        "特浓美式",
+        "jnms"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_extra_americano_large_iced_blend_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 199,
+          "caffeineRangeMg": null,
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 加浓萃取配置 / 不另外加糖",
+            "rawValue": 198.9,
+            "rawUnit": "mg/杯",
+            "conversionNote": "官方营养公示参考值 198.9 mg/杯，按统一整数毫克展示为 199 mg/份（保留原始值 198.9 mg/杯）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_extra_americano_large_hot_blend_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 3份意式浓缩配置",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "热加浓美式按 3 份意式浓缩计算（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_coconut_latte",
+      "productName": "生椰拿铁",
+      "productNameEn": "Coconut Latte",
+      "aliases": [
+        "生椰",
+        "厚椰拿铁",
+        "raw coconut latte",
+        "synt"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_coconut_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 118,
+          "caffeineRangeMg": [
+            110,
+            150
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 冷榨生椰乳 + 浓缩基底 / 不另外加糖",
+            "rawValue": 118,
+            "rawUnit": "mg/杯",
+            "conversionNote": "瑞幸官方营养公示大杯冰生椰拿铁参考值 118 mg/杯（1 份 = 1 杯）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_coconut_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩 + 生椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热生椰拿铁使用标准双份意式浓缩（2 × 75 mg = 150 mg，区间 124–176 mg；生椰乳本身不含咖啡因）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_coconut_latte_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "低因意式豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 切换双份低因意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_coconut_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "低因意式豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 低因意式豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热生椰拿铁切换「低因意式豆」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_classic_latte",
+      "productName": "拿铁",
+      "productNameEn": "Latte",
+      "aliases": [
+        "标准拿铁",
+        "冰拿铁",
+        "热拿铁",
+        "caffe latte"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份意式浓缩 + 纯牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰拿铁采用标准双份浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌冰拿铁均值参照，瑞幸在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩 + 纯牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热拿铁采用标准双份浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_classic_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_classic_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_classic_latte_large_iced_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "SOE耶加雪菲（小黑杯）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 切换小黑杯 SOE 单一产地豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "瑞幸大杯冰拿铁切换小黑杯 SOE 单一产地豆（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_classic_latte_large_hot_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "SOE耶加雪菲（小黑杯）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 切换小黑杯 SOE 单一产地豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "瑞幸大杯热拿铁切换小黑杯 SOE 单一产地豆（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_orange_americano",
+      "productName": "橙C美式",
+      "productNameEn": "Orange C Americano",
+      "aliases": [
+        "橙c",
+        "鲜橙美式",
+        "orange americano"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_orange_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 158,
+          "caffeineRangeMg": null,
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / NFC橙汁 + 意式浓缩 / 不另外加糖",
+            "rawValue": 158,
+            "rawUnit": "mg/杯",
+            "conversionNote": "瑞幸官方营养与咖啡因公示参考值 158 mg/杯（NFC橙汁不含咖啡因）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_orange_americano_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩 + 橙汁风味基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "热橙C美式按双份意式浓缩计算（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_butter_americano",
+      "productName": "小黄油美式",
+      "productNameEn": "Butter Americano",
+      "aliases": [
+        "黄油美式",
+        "butter coffee"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_butter_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "深烘意式浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 212,
+          "caffeineRangeMg": null,
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 官方公示高提神档配方",
+            "rawValue": 212,
+            "rawUnit": "mg/杯",
+            "conversionNote": "瑞幸官方公示大杯冰小黄油美式咖啡因参考值 212 mg/杯（2026-12-01 核实在售）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_velvet_latte",
+      "productName": "丝绒拿铁",
+      "productNameEn": "Velvet Latte",
+      "aliases": [
+        "北海道丝绒拿铁",
+        "srnt"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_velvet_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 小分子丝绒厚乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰丝绒拿铁采用标准双份浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_velvet_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 小分子丝绒厚乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热丝绒拿铁采用标准双份浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_velvet_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_velvet_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热丝绒拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_flat_white",
+      "productName": "澳瑞白",
+      "productNameEn": "Flat White",
+      "aliases": [
+        "澳白",
+        "馥芮白",
+        "flat white"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_flat_white_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配（精萃Ristretto）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "热澳瑞白 / 双份精萃浓缩 Ristretto",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "澳瑞白采用 2 份精萃浓缩 Ristretto（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_flat_white_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配（精萃Ristretto）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "冰澳瑞白 / 双份精萃浓缩 Ristretto",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "冰澳瑞白采用 2 份精萃浓缩 Ristretto（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_mocha",
+      "productName": "摩卡",
+      "productNameEn": "Mocha",
+      "aliases": [
+        "巧克力摩卡",
+        "caffe mocha"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_mocha_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩 + 摩卡巧克力酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "含双份意式浓缩（150 mg）+ 标准摩卡可可酱可可咖啡因（12 mg），合计 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_mocha_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份意式浓缩 + 摩卡巧克力酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "含双份意式浓缩（150 mg）+ 标准摩卡可可酱可可咖啡因（12 mg），合计 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_jasmine_latte",
+      "productName": "茉莉花香拿铁",
+      "productNameEn": "Jasmine Tea Coffee Latte",
+      "aliases": [
+        "茉莉拿铁",
+        "茶咖拿铁"
+      ],
+      "category": "tea_coffee",
+      "caffeineSources": [
+        "espresso",
+        "tea"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_jasmine_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配 + 茉莉茶底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 236,
+          "caffeineRangeMg": null,
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 鲜萃茉莉花茶底拼配浓缩咖啡",
+            "rawValue": 236,
+            "rawUnit": "mg/杯",
+            "conversionNote": "官方营养公示大杯冰茉莉花香拿铁（含茶底与咖啡双来源）参考值 236 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_jasmine_latte_large_hot_blend_unknown",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配 + 茉莉茶底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 185,
+          "caffeineRangeMg": [
+            149,
+            226
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 现泡茉莉绿茶基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_jasmine_green_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "热饮采用双份意式浓缩（150 mg）叠加约 150mL 茉莉花茶汤基底（35 mg），合计 185 mg（宽幅区间 149–226 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_icy_coconut_latte",
+      "productName": "冰吸生椰拿铁（夏日回归季节款）",
+      "productNameEn": "Refreshing Minty Coconut Latte",
+      "aliases": [
+        "冰吸生椰"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "seasonal",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_icy_coconut_latte_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配（清凉因子生椰乳）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 118,
+          "caffeineRangeMg": [
+            105,
+            145
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 2.0生椰乳清凉版 + 标准浓缩 / 不另外加糖",
+            "rawValue": 118.4,
+            "rawUnit": "mg/杯",
+            "conversionNote": "瑞幸官方营养公示大杯冰吸生椰拿铁与生椰拿铁采用同档咖啡基底，参考值 118.4 mg/杯（取整 118 mg/份）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_mascarpone_latte",
+      "productName": "马斯卡彭生酪拿铁",
+      "productNameEn": "Mascarpone Cheese Latte",
+      "aliases": [
+        "生酪拿铁",
+        "芝士生酪拿铁",
+        "slnt"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_mascarpone_latte_large_iced_official",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 99,
+          "caffeineRangeMg": [
+            85,
+            125
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 马斯卡彭生酪厚奶 + 浓缩基底",
+            "rawValue": 98.6,
+            "rawUnit": "mg/杯",
+            "conversionNote": "瑞幸官方营养公示大杯冰生酪拿铁咖啡因参考值约 98.6 mg/杯（四舍五入展示 99 mg/份）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_mascarpone_latte_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩 + 生酪厚乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "热饮生酪拿铁按标准双份意式浓缩计算（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_coconut_water_americano",
+      "productName": "椰青冰萃美式",
+      "productNameEn": "Young Coconut Americano",
+      "aliases": [
+        "椰青美式",
+        "椰子水美式",
+        "yqms"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_coconut_water_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 100%椰子水 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "椰子水不含咖啡因，大杯采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_coconut_water_americano_xl_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "超大杯",
+            "volumeMl": 640,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "超大杯(约640mL) / 冰 / 椰子水 + 3份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "超大杯椰青冰萃美式采用 3 份意式浓缩（225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_grapefruit_americano",
+      "productName": "柚C美式",
+      "productNameEn": "Grapefruit C Americano",
+      "aliases": [
+        "西柚美式",
+        "红柚美式",
+        "ycms"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_grapefruit_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 红西柚汁 + 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰柚C美式含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_grapefruit_americano_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热柚C美式含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_apple_americano",
+      "productName": "苹果C美式",
+      "productNameEn": "Apple C Americano",
+      "aliases": [
+        "苹果美式",
+        "pgcms"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_apple_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / NFC苹果汁 + 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰苹果C美式含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_apple_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / IIAC金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_brown_sugar_boba_latte",
+      "productName": "陨石拿铁",
+      "productNameEn": "Brown Sugar Boba Latte",
+      "aliases": [
+        "黑糖波波拿铁",
+        "陨石生椰拿铁",
+        "ysnt"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_boba_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 黑糖寒天晶球 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "黑糖晶球不含咖啡因，整杯由 2 份意式浓缩提供 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_boba_latte_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "热陨石拿铁含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_cappuccino",
+      "productName": "卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "瑞幸卡布",
+        "kbqn"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_cappuccino_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 绵密奶泡",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热卡布奇诺含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_caramel_macchiato",
+      "productName": "焦糖玛奇朵",
+      "productNameEn": "Caramel Macchiato",
+      "aliases": [
+        "瑞幸玛奇朵",
+        "jtmqd"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_caramel_macchiato_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 焦糖风味酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯焦糖玛奇朵含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_caramel_macchiato_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 焦糖风味酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰焦糖玛奇朵含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_oat_latte",
+      "productName": "燕麦拿铁",
+      "productNameEn": "Oat Milk Latte",
+      "aliases": [
+        "瑞幸燕麦拿铁",
+        "ymnt"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_oat_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 0乳糖燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "燕麦奶不含咖啡因，大杯采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_oat_latte_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "热燕麦拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_oat_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_oat_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热燕麦拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "luckin_qingqing_jasmine_tea",
+      "productName": "轻轻茉莉·轻乳茶",
+      "productNameEn": "Light Jasmine Milk Tea",
+      "aliases": [
+        "瑞幸轻轻茉莉",
+        "茉莉轻乳茶",
+        "qqml"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "luckin_qingqing_jasmine_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "七窨茉莉花茶原叶茶底（无咖啡液）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 92,
+          "caffeineRangeMg": [
+            72,
+            118
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 冰 / 纯茉莉绿茶汤 + 轻乳（不含浓缩咖啡）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "瑞幸轻轻茉莉属于纯茶底轻乳茶，按标准茉莉绿茶鲜萃茶底估算约 92 mg（区间 72–118 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "luckin_qingqing_jasmine_large_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "七窨茉莉花茶原叶茶底（无咖啡液）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 106,
+          "caffeineRangeMg": [
+            83,
+            136
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_luckin_official_web",
+            "applicableSpec": "大杯(约480mL) / 热 / 无冰增量茉莉茶汤 + 轻乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.15,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "热饮无冰稀释茶汤占比略高，估算约 106 mg（区间 83–136 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

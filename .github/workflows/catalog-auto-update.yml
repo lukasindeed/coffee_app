@@ -1,0 +1,105 @@
+name: Catalog Auto Update & OTA Publish
+
+on:
+  schedule:
+    # 每月 1 日与 15 日 UTC 02:00（北京时间 10:00）自动巡检各品牌新品、归档过季款并构建发布 OTA 静态包
+    - cron: '0 2 1,15 * *'
+  workflow_dispatch:
+    inputs:
+      quick_add_brand:
+        description: '可选：快速新增单品的品牌 ID（如 luckin / manner / mstand / chagee / heytea）'
+        required: false
+        default: ''
+      quick_add_name:
+        description: '可选：快速新增饮品中文名（如 轻轻茉莉拿铁）'
+        required: false
+        default: ''
+      quick_add_official_mg:
+        description: '可选：中国大陆官方小程序公示的单杯咖啡因毫克数（无则留空自动按门店配方估算）'
+        required: false
+        default: ''
+      force_publish_ota:
+        description: '即使本次无新增饮品也强制重新发布静态 OTA 目录至 gh-pages'
+        type: boolean
+        required: false
+        default: true
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  sync-build-publish:
+    runs-on: ubuntu-latest
+    env:
+      CAFFEINE_GITHUB_REPO: ${{ github.repository }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Quick-add specified seasonal drink (if provided via workflow_dispatch)
+        if: ${{ inputs.quick_add_brand != '' && inputs.quick_add_name != '' }}
+        env:
+          ADD_BRAND: ${{ inputs.quick_add_brand }}
+          ADD_NAME: ${{ inputs.quick_add_name }}
+          ADD_MG: ${{ inputs.quick_add_official_mg }}
+        run: |
+          if [ -n "$ADD_MG" ]; then
+            node scripts/data-auto-sync.js --add --brand "$ADD_BRAND" --name "$ADD_NAME" --official-mg "$ADD_MG"
+          else
+            node scripts/data-auto-sync.js --add --brand "$ADD_BRAND" --name "$ADD_NAME"
+          fi
+
+      - name: Run scheduled multi-brand discovery, recipe inference & seasonal archiver
+        if: ${{ inputs.quick_add_brand == '' || inputs.quick_add_name == '' }}
+        run: node scripts/data-auto-sync.js --apply
+
+      - name: Build static OTA bundle & run full quality/unit test suite
+        run: |
+          npm run data:validate
+          npm run data:build
+          npm run data:report
+          npm test
+
+      - name: Commit updated curated catalog back to default branch (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data-source/ miniprogram/data/coffee-catalog.js reports/completeness-report.* || true
+          if ! git diff --cached --quiet; then
+            VER=$(node -p "require('./miniprogram/data/coffee-catalog').catalogVersion")
+            git commit -m "chore(catalog): auto-sync coffee catalog v${VER}"
+            git push
+          fi
+
+      - name: Publish dist/ota static endpoints to gh-pages branch (enables jsDelivr CDN + GitHub Pages)
+        run: |
+          WORKTREE_DIR=$(mktemp -d)
+          cp -r dist/ota "$WORKTREE_DIR/ota"
+          git fetch origin gh-pages || true
+          if git show-ref --verify --quiet refs/remotes/origin/gh-pages; then
+            git worktree add "$WORKTREE_DIR/site" origin/gh-pages
+            git -C "$WORKTREE_DIR/site" checkout -B gh-pages
+          else
+            git worktree add --detach "$WORKTREE_DIR/site"
+            git -C "$WORKTREE_DIR/site" checkout --orphan gh-pages
+            git -C "$WORKTREE_DIR/site" rm -rf . || true
+          fi
+          rm -rf "$WORKTREE_DIR/site/ota"
+          mkdir -p "$WORKTREE_DIR/site/ota"
+          cp -r "$WORKTREE_DIR/ota/"* "$WORKTREE_DIR/site/ota/"
+          echo '<!doctype html><meta charset="utf-8"><title>咖啡余量 OTA 更新源</title><p>OTA Manifest: <a href="./ota/manifest.json">./ota/manifest.json</a></p>' > "$WORKTREE_DIR/site/index.html"
+          touch "$WORKTREE_DIR/site/.nojekyll"
+          git -C "$WORKTREE_DIR/site" add -A
+          if ! git -C "$WORKTREE_DIR/site" diff --cached --quiet; then
+            VER=$(node -p "require('./miniprogram/data/coffee-catalog').catalogVersion")
+            git -C "$WORKTREE_DIR/site" commit -m "publish(ota): catalog v${VER}"
+            git -C "$WORKTREE_DIR/site" push origin gh-pages --force
+          fi

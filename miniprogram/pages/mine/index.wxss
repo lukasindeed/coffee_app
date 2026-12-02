@@ -1,0 +1,307 @@
+.card-title {
+  font-size: 31rpx;
+  font-weight: 700;
+  color: #2C1A12;
+  margin-bottom: 10rpx;
+}
+
+.setting-section {
+  margin-top: 26rpx;
+  padding-top: 22rpx;
+  border-top: 1rpx solid #EFE6DA;
+}
+
+.setting-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.setting-label {
+  font-size: 27rpx;
+  font-weight: 600;
+  color: #2C1A12;
+}
+
+.setting-val {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #B45309;
+}
+
+.step-btn-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14rpx;
+  margin-top: 10rpx;
+}
+
+.mini-pill {
+  flex: 1;
+  text-align: center;
+  padding: 12rpx 10rpx;
+  border-radius: 12rpx;
+  background-color: #FAF6F0;
+  border: 1rpx solid #DFD3C3;
+  font-size: 24rpx;
+  color: #5C4436;
+  font-weight: 600;
+}
+
+.sleep-picker-row {
+  margin-top: 18rpx;
+}
+
+.sleep-time-pill {
+  padding: 16rpx 22rpx;
+  border-radius: 14rpx;
+  background-color: #FEF3C7;
+  color: #92400E;
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.storage-stat {
+  font-size: 24rpx;
+  color: #6B5344;
+  margin-bottom: 20rpx;
+}
+
+.backup-btn-row {
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+}
+
+.backup-btn {
+  width: 100%;
+}
+
+.sub-head {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #5C4436;
+  margin-bottom: 10rpx;
+}
+
+.export-preview-box,
+.import-section {
+  margin-top: 24rpx;
+  padding-top: 20rpx;
+  border-top: 1rpx solid #EFE6DA;
+}
+
+.json-textarea {
+  width: 100%;
+  height: 190rpx;
+  padding: 16rpx;
+  background-color: #FAF6F0;
+  border: 1rpx solid #DFD3C3;
+  border-radius: 14rpx;
+  font-size: 22rpx;
+  font-family: Menlo, Monaco, Consolas, monospace;
+  color: #2C1A12;
+}
+
+.preview-action-row {
+  margin-top: 14rpx;
+}
+
+.import-error-box {
+  margin-top: 16rpx;
+  padding: 18rpx 20rpx;
+  border-radius: 14rpx;
+  background-color: #FDECE9;
+  border: 1rpx solid #F5C8C0;
+  color: #A63A2B;
+  font-size: 24rpx;
+}
+
+.err-title {
+  font-weight: 700;
+  margin-bottom: 6rpx;
+}
+
+.err-line {
+  font-size: 23rpx;
+}
+
+.import-ok-box {
+  margin-top: 16rpx;
+  padding: 20rpx;
+  border-radius: 16rpx;
+  background-color: #F4F9F5;
+  border: 1rpx solid #C8E2CE;
+  font-size: 24rpx;
+  color: #2C1A12;
+}
+
+.ok-title {
+  font-weight: 700;
+  color: #1B653E;
+  margin-bottom: 8rpx;
+}
+
+.ok-line {
+  margin-bottom: 6rpx;
+  color: #4A3A30;
+}
+
+.restore-mode-btns {
+  display: flex;
+  gap: 16rpx;
+  margin-top: 18rpx;
+  flex-wrap: wrap;
+}
+
+.restore-btn {
+  flex: 1;
+  min-width: 220rpx;
+}
+
+.danger-zone {
+  margin-top: 28rpx;
+  padding-top: 22rpx;
+  border-top: 1rpx dashed #E5D7C8;
+}
+
+.explain-block {
+  margin-top: 22rpx;
+  padding-top: 18rpx;
+  border-top: 1rpx solid #EFE6DA;
+}
+
+.exp-h {
+  font-size: 27rpx;
+  font-weight: 700;
+  color: #2C1A12;
+  margin-bottom: 8rpx;
+}
+
+.exp-formula {
+  padding: 14rpx 18rpx;
+  border-radius: 12rpx;
+  background-color: #FAF6F0;
+  border: 1rpx solid #E5DACB;
+  font-size: 25rpx;
+  font-weight: 700;
+  color: #B45309;
+  margin-bottom: 10rpx;
+}
+
+.exp-p {
+  font-size: 24rpx;
+  color: #5C4436;
+  line-height: 1.55;
+  margin-bottom: 8rpx;
+}
+
+.b-strong {
+  font-weight: 700;
+  color: #2C1A12;
+}
+
+.efsa-box {
+  background-color: #FCF8F2;
+  padding: 20rpx;
+  border-radius: 16rpx;
+  border: 1rpx solid #EAE0D5;
+}
+
+.efsa-url-bar {
+  margin-top: 12rpx;
+  padding: 12rpx 16rpx;
+  background-color: #FFFDF9;
+  border: 1rpx solid #E5DACB;
+  border-radius: 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14rpx;
+}
+
+.efsa-url {
+  flex: 1;
+  min-width: 0;
+  font-size: 21rpx;
+  color: #8A7263;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.efsa-copy {
+  font-size: 23rpx;
+  font-weight: 700;
+  color: #B45309;
+  flex-shrink: 0;
+}
+
+.ota-head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12rpx;
+  flex-wrap: wrap;
+}
+
+.ota-badge {
+  padding: 6rpx 16rpx;
+  border-radius: 999rpx;
+  background-color: #EFE8DE;
+  color: #6B5344;
+  font-size: 22rpx;
+  font-weight: 600;
+}
+
+.ota-badge.active {
+  background-color: #FEF3C7;
+  color: #92400E;
+  border: 1rpx solid #F59E0B;
+}
+
+.ota-btn-row {
+  display: flex;
+  gap: 14rpx;
+}
+
+.ota-btn {
+  flex: 1;
+  font-size: 25rpx;
+}
+
+.ota-cfg-toggle {
+  margin-top: 18rpx;
+  padding-top: 14rpx;
+  border-top: 1rpx dashed #E5D7C8;
+  font-size: 24rpx;
+  color: #B45309;
+  font-weight: 600;
+}
+
+.ota-cfg-panel {
+  margin-top: 14rpx;
+}
+
+.ota-input {
+  width: 100%;
+  min-height: 72rpx;
+  padding: 12rpx 18rpx;
+  background-color: #FAF6F0;
+  border: 1rpx solid #DFD3C3;
+  border-radius: 12rpx;
+  font-size: 24rpx;
+  color: #2C1A12;
+}
+
+.ota-sub-actions {
+  display: flex;
+  gap: 14rpx;
+  margin-top: 12rpx;
+}
+
+.ota-mini-btn {
+  flex: 1;
+  font-size: 24rpx;
+}

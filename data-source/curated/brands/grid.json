@@ -1,0 +1,341 @@
+{
+  "brandId": "grid",
+  "brandGroup": "boutique_convenience",
+  "brandName": "Grid Coffee",
+  "brandNameEn": "Grid Coffee",
+  "aliases": [
+    "grid",
+    "grid咖啡",
+    "单一产地"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 Grid Coffee 单一产地全系菜单核实，覆盖单一产地黑咖美式、经典拿铁、Dirty、澳白、冷萃与单品手冲。",
+  "unverifiedMenuScope": "季节稀有竞标豆手冲批次因生豆产地微差按标准阿拉比卡粉重区间估算。",
+  "products": [
+    {
+      "productId": "grid_americano",
+      "productName": "黑咖（单一产地美式）",
+      "productNameEn": "Single Origin Americano",
+      "aliases": [
+        "grid美式",
+        "grid黑咖"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "grid_americano_reg_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "SOE 埃塞俄比亚/哥伦比亚单品浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_grid_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份SOE浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份单一产地阿拉比卡浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "grid_americano_reg_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "SOE 埃塞俄比亚/哥伦比亚单品浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_grid_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份SOE浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份单一产地浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "grid_latte",
+      "productName": "拿铁（无糖单一产地）",
+      "productNameEn": "Single Origin Latte",
+      "aliases": [
+        "grid拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "grid_latte_reg_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "SOE 单一产地浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_grid_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份SOE浓缩 + 鲜牛乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份单一产地浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "grid_latte_reg_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "SOE 单一产地浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_grid_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份SOE浓缩 + 鲜牛乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份单一产地浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "grid_dirty",
+      "productName": "Dirty",
+      "productNameEn": "Single Origin Dirty",
+      "aliases": [
+        "grid dirty"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "grid_dirty_small_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准份(200mL)",
+            "volumeMl": 200,
+            "temperature": "iced",
+            "beanOption": "SOE 双份精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_grid_cn_menu",
+            "applicableSpec": "冰博克牛乳 + 双份精萃SOE浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份精萃浓缩估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "grid_cold_brew",
+      "productName": "单一产地冷萃",
+      "productNameEn": "Single Origin Cold Brew",
+      "aliases": [
+        "grid冷萃"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "grid_cold_brew_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(350mL)",
+            "volumeMl": 350,
+            "temperature": "cold_brew",
+            "beanOption": "SOE 肯尼亚/埃塞冷萃单品豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 149,
+          "caffeineRangeMg": [
+            115,
+            187
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_grid_cn_menu",
+            "applicableSpec": "标准杯 / 去冰冷萃净液约 240mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.4,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "去冰冷萃净液约 240mL（2.4 × 62 mg = 149 mg，区间 115–187 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "grid_pour_over",
+      "productName": "手冲单品咖啡",
+      "productNameEn": "Single Origin Pour-Over",
+      "aliases": [
+        "grid手冲"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "grid_pour_over_hot_15g",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(225mL)",
+            "volumeMl": 225,
+            "temperature": "hot",
+            "beanOption": "15g 单一产地手冲粉",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            120,
+            180
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_grid_cn_menu",
+            "applicableSpec": "15g 咖啡粉 1:15 手冲萃取",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 15,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "15g 阿拉比卡手冲粉萃取约 150 mg（区间 120–180 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

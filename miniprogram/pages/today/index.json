@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "咖啡余量",
+  "usingComponents": {
+    "metabolism-chart": "../../components/metabolism-chart/index",
+    "intake-editor": "../../components/intake-editor/index"
+  }
+}

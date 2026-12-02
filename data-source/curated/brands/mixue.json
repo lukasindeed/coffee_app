@@ -1,0 +1,415 @@
+{
+  "brandId": "mixue",
+  "brandGroup": "fresh_tea",
+  "brandName": "蜜雪冰城",
+  "brandNameEn": "MIXUE",
+  "aliases": [
+    "蜜雪",
+    "雪王",
+    "mixue",
+    "mxbc"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于蜜雪冰城官网产品单核实，收录含咖啡因的珍珠奶茶、茉莉奶绿、蜜桃四季春、高山四季春纯茶及现磨美式/拿铁。",
+  "unverifiedMenuScope": "冰鲜柠檬水（纯柠檬+水+糖，不含茶叶，0 mg 咖啡因）与圣代新地不含咖啡因，故未列入咖啡因摄入库。",
+  "products": [
+    {
+      "productId": "mixue_pearl_milk_tea",
+      "productName": "珍珠奶茶 / 三拼霸霸奶茶",
+      "productNameEn": "MIXUE Pearl Black Milk Tea",
+      "aliases": [
+        "蜜雪珍珠奶茶",
+        "雪王奶茶",
+        "椰果奶茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mixue_pearl_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "红茶原叶泡制茶汤基底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 112,
+          "caffeineRangeMg": [
+            84,
+            144
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "500mL 中杯标准冰",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 0.8,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大众风味红茶奶茶茶汤浓度适中，中杯估算 112 mg（区间 84–144 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mixue_pearl_large_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(660mL)",
+            "volumeMl": 660,
+            "temperature": "hot",
+            "beanOption": "红茶原叶泡制茶汤基底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 147,
+          "caffeineRangeMg": [
+            110,
+            189
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "660mL 大杯热饮",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1.05,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯热珍珠奶茶估算 147 mg（区间 110–189 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mixue_jasmine_milk_green",
+      "productName": "茉莉奶绿",
+      "productNameEn": "MIXUE Jasmine Milk Green Tea",
+      "aliases": [
+        "蜜雪茉莉奶绿"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mixue_jasmine_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "茉莉绿茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 78,
+          "caffeineRangeMg": [
+            61,
+            100
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "500mL 标准冰",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 0.85,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "茉莉绿茶奶茶估算 78 mg（区间 61–100 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mixue_jasmine_milk_green_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "茉莉绿茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 90,
+          "caffeineRangeMg": [
+            71,
+            116
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "中杯(500mL)(约500mL) / 热 / 茉莉绿茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 0.98,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯(500mL)热饮按茶底/抹茶实际投料比例估算 90 mg（区间 71–116 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mixue_peach_sijichun",
+      "productName": "蜜桃四季春 / 满杯百香果",
+      "productNameEn": "Peach Four Seasons Oolong Fruit Tea",
+      "aliases": [
+        "蜜桃四季春",
+        "满杯百香果",
+        "棒打鲜橙"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mixue_peach_oolong_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(600mL)",
+            "volumeMl": 600,
+            "temperature": "iced",
+            "beanOption": "四季春乌龙/茉莉绿茶果茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 48,
+          "caffeineRangeMg": [
+            30,
+            71
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "600mL 鲜果风味茶饮",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fruit_tea_light_base_cup",
+                  "quantity": 1.15,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "果茶轻萃茶汤基底估算 48 mg（区间 30–71 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mixue_pure_sijichun_tea",
+      "productName": "高山四季春 / 茉莉绿茶（纯茶）",
+      "productNameEn": "High Mountain Four Seasons Pure Tea",
+      "aliases": [
+        "蜜雪纯茶",
+        "高山四季春"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mixue_pure_tea_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(600mL)",
+            "volumeMl": 600,
+            "temperature": "iced",
+            "beanOption": "原叶现泡纯茶汤（去冰约400mL）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 80,
+          "caffeineRangeMg": [
+            56,
+            112
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "600mL 加冰纯茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_pure_brewed_100ml",
+                  "quantity": 4,
+                  "unit": "100ml_tea"
+                }
+              ],
+              "formulaText": "扣除冰量约 400mL 纯茶汤（4 × 20 mg = 80 mg，区间 56–112 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mixue_pure_sijichun_tea_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(600mL)",
+            "volumeMl": 600,
+            "temperature": "hot",
+            "beanOption": "原叶现泡纯茶汤（去冰约400mL）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 92,
+          "caffeineRangeMg": [
+            64,
+            129
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "大杯(600mL)(约600mL) / 热 / 原叶现泡纯茶汤（去冰约400mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_pure_brewed_100ml",
+                  "quantity": 4.6,
+                  "unit": "100ml_tea"
+                }
+              ],
+              "formulaText": "大杯(600mL)热饮按茶底/抹茶实际投料比例估算 92 mg（区间 64–129 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mixue_americano_latte",
+      "productName": "蜜雪·现磨美式 / 拿铁咖啡",
+      "productNameEn": "MIXUE Freshly Ground Americano / Latte",
+      "aliases": [
+        "蜜雪美式",
+        "蜜雪拿铁"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mixue_coffee_reg_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡现磨浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "480mL 冰 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mixue_americano_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡现磨浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mixue_cn_menu",
+            "applicableSpec": "大杯(480mL)(约480mL) / 热 / 阿拉比卡现磨浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(480mL)热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

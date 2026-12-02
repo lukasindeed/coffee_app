@@ -1,0 +1,1671 @@
+{
+  "brandId": "nespresso",
+  "brandGroup": "packaged_homemade",
+  "brandName": "Nespresso 奈斯派索",
+  "brandNameEn": "Nespresso China",
+  "aliases": [
+    "nespresso",
+    "奈斯派索",
+    "奈斯派所",
+    "浓遇咖啡",
+    "浓遇",
+    "雀巢胶囊",
+    "雀巢奈斯派索",
+    "胶囊咖啡",
+    "vertuo",
+    "馥旋",
+    "naisipaisuo"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 Nespresso 浓遇咖啡（奈斯派索）中国大陆官方在售胶囊线与官方单颗咖啡因披露数据核实，完整覆盖 Original 经典系列（意大利灵感之源、环游世界大杯、大师匠心单一产地、咖啡师创意之选、冰咖及低因胶囊）、Vertuo 馥旋离心系列（40mL/80mL/150mL/230mL 全杯型）以及星巴克×Nespresso 家享铝胶囊，共计 17 款核心系列、46 个细分胶囊规格。",
+  "unverifiedMenuScope": "年度节日限定风味胶囊可按同系列同杯型纯阿拉比卡或罗布斯塔拼配规格参考（Nespresso 强度等级 1–13 代表烘焙度与醇厚度，不直接等同于咖啡因高低）。",
+  "products": [
+    {
+      "productId": "nespresso_original_arabica",
+      "productName": "佛罗伦萨阿佩奇欧浓缩胶囊 (Arpeggio)",
+      "productNameEn": "Nespresso Ispirazione Firenze Arpeggio",
+      "aliases": [
+        "阿佩奇欧",
+        "arpeggio",
+        "佛罗伦萨胶囊",
+        "紫管胶囊",
+        "nespresso浓缩",
+        "经典胶囊"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_arabica_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "阿佩奇欧 Arpeggio 纯阿拉比卡深烘(强度9)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 65,
+          "caffeineRangeMg": [
+            58,
+            72
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Firenze Arpeggio 铝胶囊（40mL 浓缩萃取）",
+            "rawValue": 65,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露纯阿拉比卡经典浓缩阿佩奇欧（Arpeggio）单颗含咖啡因约 63–65 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_original_intense",
+      "productName": "巴勒莫卡萨高因浓缩胶囊 (Kazaar)",
+      "productNameEn": "Nespresso Ispirazione Palermo Kazaar",
+      "aliases": [
+        "卡萨",
+        "卡莎",
+        "巴勒莫",
+        "kazaar",
+        "palermo",
+        "高因胶囊",
+        "高强度浓缩胶囊"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_intense_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "卡萨 Kazaar 水洗罗布斯塔高比例拼配(强度12)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 120,
+          "caffeineRangeMg": [
+            110,
+            135
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Palermo Kazaar 超高强度胶囊（25–40mL 萃取）",
+            "rawValue": 120,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方明确标示卡萨（Kazaar）因高比例罗布斯塔豆拼配，单颗咖啡因达约 120 mg（Original 系列最高）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_napoli",
+      "productName": "那不勒斯极深烘浓缩胶囊 (Napoli)",
+      "productNameEn": "Nespresso Ispirazione Napoli",
+      "aliases": [
+        "那不勒斯",
+        "napoli",
+        "那不勒斯胶囊",
+        "强度13胶囊"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_napoli_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "那不勒斯 Napoli 乌干达罗布斯塔拼配(强度13)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 109,
+          "caffeineRangeMg": [
+            98,
+            122
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Ispirazione Napoli 浓缩胶囊（25–40mL 萃取）",
+            "rawValue": 109,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方单颗披露值：那不勒斯（Napoli）融合罗布斯塔重度深烘，单颗咖啡因约 109 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_ristretto",
+      "productName": "意大利芮斯崔朵浓缩胶囊 (Ristretto Italiano)",
+      "productNameEn": "Nespresso Ispirazione Ristretto Italiano",
+      "aliases": [
+        "芮斯崔朵",
+        "ristretto italiano",
+        "ristretto胶囊",
+        "黑管胶囊",
+        "芮斯崔朵低因"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_ristretto_regular",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Ristretto/Espresso(25–40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "经典芮斯崔朵(含少许罗布斯塔拼配·强度10)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            66,
+            85
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Ristretto Italiano 胶囊（25–40mL 萃取）",
+            "rawValue": 75,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露经典芮斯崔朵（含少量罗布斯塔提醇）单颗含咖啡因约 75 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_ristretto_decaf",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Ristretto/Espresso(25–40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "芮斯崔朵低因款 (Ristretto Decaffeinato)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 3,
+          "caffeineRangeMg": [
+            2,
+            6
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Ristretto Italiano Decaffeinato 低因胶囊",
+            "rawValue": 3,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方标示脱因芮斯崔朵单颗残留咖啡因约 3 mg（不等于 0 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_roma_venezia",
+      "productName": "罗马 / 威尼斯 / 莉梵朵经典浓缩胶囊 (Roma / Venezia / Livanto)",
+      "productNameEn": "Nespresso Ispirazione Roma / Venezia / Genova Livanto",
+      "aliases": [
+        "罗马胶囊",
+        "威尼斯胶囊",
+        "莉梵朵",
+        "热那亚莉梵朵",
+        "roma",
+        "venezia",
+        "livanto"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_roma_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "罗马 Roma 均衡木质香(强度8)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 63,
+          "caffeineRangeMg": [
+            55,
+            72
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Ispirazione Roma 浓缩胶囊（40mL 萃取）",
+            "rawValue": 63,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露罗马（Roma）单颗咖啡因约 63 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_venezia_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "威尼斯 Venezia 醇厚焦糖烘焙香(强度8)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 77,
+          "caffeineRangeMg": [
+            68,
+            88
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Ispirazione Venezia 浓缩胶囊（40mL 萃取）",
+            "rawValue": 77,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露威尼斯（Venezia）单颗咖啡因约 77 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_livanto_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "热那亚莉梵朵 Genova Livanto 圆润焦糖香(强度6)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 64,
+          "caffeineRangeMg": [
+            56,
+            72
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Genova Livanto 浓缩胶囊（40mL 萃取）",
+            "rawValue": 64,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露莉梵朵（Livanto）纯阿拉比卡胶囊单颗咖啡因约 64 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_volluto",
+      "productName": "沃鲁托 / 科斯 / 卡普里乔轻中烘浓缩胶囊 (Volluto / Cosi / Capriccio)",
+      "productNameEn": "Nespresso Espresso Volluto / Cosi / Capriccio",
+      "aliases": [
+        "沃鲁托",
+        "科斯",
+        "卡普里乔",
+        "volluto",
+        "cosi",
+        "capriccio",
+        "金管胶囊"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_volluto_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "沃鲁托 Volluto 甜润谷物果香(强度4)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 60,
+          "caffeineRangeMg": [
+            52,
+            68
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Volluto 轻度烘焙浓缩胶囊（40mL 萃取）",
+            "rawValue": 60,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露沃鲁托（Volluto）虽强度仅 4，但属纯阿拉比卡轻烘，单颗仍含约 60 mg 咖啡因",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_cosi_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "科斯 Cosi 柑橘谷物轻烘(强度4)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 62,
+          "caffeineRangeMg": [
+            54,
+            70
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Cosi 浓缩胶囊（40mL 萃取）",
+            "rawValue": 62,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露科斯（Cosi）纯阿拉比卡胶囊单颗含咖啡因约 62 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_capriccio_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "卡普里乔 Capriccio 谷物微酸拼配(强度5)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 67,
+          "caffeineRangeMg": [
+            58,
+            76
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Capriccio 浓缩胶囊（40mL 萃取）",
+            "rawValue": 67,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露卡普里乔（Capriccio，含少量罗布斯塔）单颗含咖啡因约 67 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_original_decaf",
+      "productName": "Original 低因浓缩胶囊（阿佩奇欧低因 / 沃鲁托低因）",
+      "productNameEn": "Nespresso Arpeggio / Volluto Decaffeinato",
+      "aliases": [
+        "nespresso低因",
+        "奈斯派索低因",
+        "阿佩奇欧低因",
+        "沃鲁托低因",
+        "低因胶囊",
+        "decaffeinato"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_decaf_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "阿佩奇欧低因 Arpeggio Decaffeinato(水洗脱因)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 4,
+          "caffeineRangeMg": [
+            2,
+            6
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Arpeggio Decaffeinato 低因胶囊（40mL 萃取）",
+            "rawValue": 4,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方标示脱因胶囊每颗残留咖啡因约 2–6 mg（均值约 4 mg，不等于零）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_volluto_decaf_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "沃鲁托低因 Volluto Decaffeinato(水洗脱因)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 4,
+          "caffeineRangeMg": [
+            2,
+            6
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Volluto Decaffeinato 低因胶囊（40mL 萃取）",
+            "rawValue": 4,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方标示沃鲁托低因胶囊每颗残留约 3–5 mg（均值约 4 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_original_lungo",
+      "productName": "环游世界大杯胶囊（东京 / 上海 / 斯德哥尔摩 / 维也纳 110mL）",
+      "productNameEn": "Nespresso World Explorations Lungo (Tokyo / Shanghai / Stockholm / Vienna)",
+      "aliases": [
+        "lungo胶囊",
+        "大杯胶囊",
+        "东京胶囊",
+        "东京唯沃托",
+        "上海胶囊",
+        "上海大杯",
+        "斯德哥尔摩",
+        "维也纳胶囊",
+        "tokyo lungo",
+        "shanghai lungo",
+        "stockholm lungo",
+        "vienna lungo"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_lungo_110ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Lungo(110mL)",
+            "volumeMl": 110,
+            "temperature": "hot",
+            "beanOption": "东京唯沃托 / 上海大杯 (纯阿拉比卡约5.8g粉)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 82,
+          "caffeineRangeMg": [
+            74,
+            92
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Tokyo Vivalto Lungo / Shanghai Lungo 大杯胶囊（110mL 长萃）",
+            "rawValue": 82,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露东京（Tokyo）与上海（Shanghai，含中国云南豆拼配）110mL 大杯胶囊单颗含咖啡因约 82 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_stockholm_110ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Lungo(110mL)",
+            "volumeMl": 110,
+            "temperature": "hot",
+            "beanOption": "斯德哥尔摩馥缇奇欧 Stockholm Lungo(强度8)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 80,
+          "caffeineRangeMg": [
+            72,
+            90
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Stockholm Fortissio Lungo 大杯胶囊（110mL 长萃）",
+            "rawValue": 80,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露斯德哥尔摩大杯胶囊（纯阿拉比卡重度烘焙）单颗含咖啡因约 80 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_vienna_110ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Lungo(110mL)",
+            "volumeMl": 110,
+            "temperature": "hot",
+            "beanOption": "维也纳利尼兹欧 Vienna Linizio Lungo(强度6)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            66,
+            85
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vienna Linizio Lungo 大杯胶囊（110mL 长萃）",
+            "rawValue": 75,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露维也纳大杯胶囊单颗含咖啡因约 75 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_capetown_lungo",
+      "productName": "环游世界高因大杯胶囊（开普敦 / 布宜诺斯艾利斯 110mL）",
+      "productNameEn": "Nespresso Cape Town Envivo / Buenos Aires Lungo",
+      "aliases": [
+        "开普敦胶囊",
+        "开普敦恩维沃",
+        "布宜诺斯艾利斯",
+        "cape town lungo",
+        "envivo lungo",
+        "buenos aires lungo"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_capetown_110ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Lungo(110mL)",
+            "volumeMl": 110,
+            "temperature": "hot",
+            "beanOption": "开普敦恩维沃 Cape Town Envivo(含罗布斯塔·强度10)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 110,
+          "caffeineRangeMg": [
+            98,
+            122
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Cape Town Envivo Lungo 大杯胶囊（110mL 长萃）",
+            "rawValue": 110,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露开普敦大杯（含印度罗布斯塔豆）单颗含咖啡因约 110 mg，明显高于普通纯阿豆 Lungo",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_buenos_aires_110ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Lungo(110mL)",
+            "volumeMl": 110,
+            "temperature": "hot",
+            "beanOption": "布宜诺斯艾利斯 Buenos Aires(含水洗罗豆·强度4)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 104,
+          "caffeineRangeMg": [
+            92,
+            116
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Buenos Aires Lungo 大杯胶囊（110mL 长萃）",
+            "rawValue": 104,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露布宜诺斯艾利斯虽浅烘（强度4），但拼配乌干达水洗罗布斯塔且粉量较大，单颗达约 104 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_master_origins",
+      "productName": "大师匠心单一产地胶囊（印度 / 印尼 / 哥伦比亚 / 埃塞 / 尼加拉瓜）",
+      "productNameEn": "Nespresso Master Origins (India / Indonesia / Colombia / Ethiopia / Nicaragua)",
+      "aliases": [
+        "大师匠心",
+        "master origin",
+        "印度胶囊",
+        "印尼胶囊",
+        "哥伦比亚胶囊",
+        "埃塞俄比亚胶囊",
+        "尼加拉瓜胶囊"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_mo_india_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "印度 India 季风罗布斯塔拼配(强度11)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 85,
+          "caffeineRangeMg": [
+            72,
+            102
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Master Origin India 胶囊（40mL 萃取）",
+            "rawValue": 85,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 大师匠心印度款拼配季风处理罗布斯塔豆，单颗咖啡因约 85 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_mo_indonesia_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "印度尼西亚 Indonesia 湿刨法阿拉比卡(强度8)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 72,
+          "caffeineRangeMg": [
+            62,
+            82
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Master Origin Indonesia 胶囊（40mL 萃取）",
+            "rawValue": 72,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露大师匠心印尼湿刨法阿拉比卡胶囊单颗含咖啡因约 72 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_mo_colombia_ethiopia_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "哥伦比亚 / 埃塞俄比亚 / 尼加拉瓜(纯阿拉比卡)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 65,
+          "caffeineRangeMg": [
+            56,
+            74
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Master Origin Colombia / Ethiopia / Nicaragua 胶囊（40mL 萃取）",
+            "rawValue": 65,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露哥伦比亚、埃塞俄比亚与尼加拉瓜三款纯阿拉比卡产地胶囊单颗均值约 65 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_barista_creations",
+      "productName": "咖啡师创意之选·奶咖与风味胶囊（Scuro / Chiaro / Corto / 焦糖香草榛果）",
+      "productNameEn": "Nespresso Barista Creations (Scuro / Chiaro / Corto / Caramello / Vaniglia / Nocciola)",
+      "aliases": [
+        "咖啡师创意之选",
+        "barista creations",
+        "scuro",
+        "chiaro",
+        "corto",
+        "斯库罗",
+        "奇亚罗",
+        "科尔托",
+        "焦糖胶囊",
+        "香草胶囊",
+        "榛果胶囊",
+        "caramello",
+        "vaniglia",
+        "nocciola"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_barista_scuro_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗浓缩基底(25–40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "斯库罗 Scuro 中深烘醇厚奶咖基底",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 73,
+          "caffeineRangeMg": [
+            64,
+            82
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Barista Creations Scuro 胶囊（兑牛奶前后咖啡因总量一致）",
+            "rawValue": 73,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露 Original 斯库罗（Scuro）奶咖胶囊单颗含咖啡因约 73 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_barista_chiaro_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗浓缩基底(25–40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "奇亚罗 Chiaro 浅烘丝滑焦糖甜感基底",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 49,
+          "caffeineRangeMg": [
+            42,
+            58
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Barista Creations Chiaro 胶囊",
+            "rawValue": 49,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露奇亚罗（Chiaro）采用肯尼亚与印尼纯阿拉比卡轻柔短萃，单颗咖啡因仅约 49 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_barista_corto_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗浓缩基底(25–40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "科尔托 Corto 重烘含罗布斯塔浓烈奶咖基底",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 103,
+          "caffeineRangeMg": [
+            90,
+            115
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Barista Creations Corto 胶囊",
+            "rawValue": 103,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露科尔托（Corto）因含非洲罗布斯塔深烘豆，单颗咖啡因高达约 103 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_flavored_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗风味胶囊(40–110mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "焦糖 Caramello / 香草 Vaniglia / 烤榛果 Nocciola",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 62,
+          "caffeineRangeMg": [
+            54,
+            70
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Barista Creations 经典风味铝胶囊（南美纯阿拉比卡拼配+天然食用风味）",
+            "rawValue": 62,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露焦糖、香草、榛果等风味胶囊统一以拉美纯阿拉比卡为基底，单颗咖啡因约 62 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_orig_freddo_ice",
+      "productName": "咖啡师创意之选·冰咖啡胶囊 (Freddo Intenso / Delicato)",
+      "productNameEn": "Nespresso Barista Creations Ice (Freddo Intenso / Freddo Delicato)",
+      "aliases": [
+        "冰咖啡胶囊",
+        "freddo intenso",
+        "freddo delicato",
+        "浓醇冰咖",
+        "清爽冰咖"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_orig_freddo_intenso_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗加冰萃饮(40mL液+冰)",
+            "volumeMl": 120,
+            "temperature": "iced",
+            "beanOption": "浓醇冰咖 Freddo Intenso(南美与印尼阿拉比卡)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 70,
+          "caffeineRangeMg": [
+            60,
+            80
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Freddo Intenso 冰咖专用胶囊（40mL 萃于冰块上）",
+            "rawValue": 70,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露浓醇冰咖（Freddo Intenso）单颗含咖啡因约 70 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_orig_freddo_delicato_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗加冰萃饮(40mL液+冰)",
+            "volumeMl": 120,
+            "temperature": "iced",
+            "beanOption": "清爽果香冰咖 Freddo Delicato(肯尼亚阿拉比卡)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 62,
+          "caffeineRangeMg": [
+            54,
+            70
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Freddo Delicato 冰咖专用胶囊（40mL 萃于冰块上）",
+            "rawValue": 62,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露清爽冰咖（Freddo Delicato）单颗含咖啡因约 62 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_vertuo_espresso",
+      "productName": "Vertuo 馥旋单份浓缩胶囊 (40mL Diavolitto / Altissio / Voltesso)",
+      "productNameEn": "Nespresso Vertuo Espresso (Diavolitto / Altissio / Voltesso)",
+      "aliases": [
+        "vertuo浓缩",
+        "馥旋浓缩",
+        "迪亚沃利托",
+        "阿尔蒂西欧",
+        "沃特索",
+        "diavolitto",
+        "altissio",
+        "voltesso",
+        "阿尔蒂西欧低因"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_vertuo_diavolitto_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "迪亚沃利托 Diavolitto 高因罗布斯塔拼配(强度11)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            135,
+            165
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Diavolitto 40mL 离心浓缩胶囊",
+            "rawValue": 150,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露迪亚沃利托（Diavolitto）虽仅 40mL 小杯，但高比例罗布斯塔离心萃取使单颗咖啡因高达约 150 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_altissio_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "阿尔蒂西欧 Altissio / 沃特索 Voltesso(常规款)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 72,
+          "caffeineRangeMg": [
+            62,
+            85
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Altissio / Voltesso 40mL 胶囊",
+            "rawValue": 72,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露阿尔蒂西欧与沃特索单份离心浓缩胶囊含咖啡因约 64–80 mg（均值约 72 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_altissio_decaf_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "阿尔蒂西欧低因款 (Altissio Decaffeinato)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 5,
+          "caffeineRangeMg": [
+            3,
+            8
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Altissio Decaffeinato 40mL 低因胶囊",
+            "rawValue": 5,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方标示阿尔蒂西欧脱因款单颗残留咖啡因约 5 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_vertuo_double_espresso",
+      "productName": "Vertuo 馥旋双份浓缩胶囊 (80mL Scuro / Chiaro / Dolce / Bianco Doppio)",
+      "productNameEn": "Nespresso Vertuo Double Espresso (Scuro / Chiaro / Dolce / Bianco Doppio)",
+      "aliases": [
+        "vertuo双份浓缩",
+        "馥旋双份浓缩",
+        "double espresso scuro",
+        "double espresso chiaro",
+        "double espresso dolce",
+        "bianco doppio",
+        "比安科多比奥"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_vertuo_double_80ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Double Espresso(80mL)",
+            "volumeMl": 80,
+            "temperature": "hot",
+            "beanOption": "双份浓缩通用基准 (Chiaro / Scuro 约10g粉)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 140,
+          "caffeineRangeMg": [
+            125,
+            160
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo 80mL 双份浓缩胶囊",
+            "rawValue": 140,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露 Vertuo Double Espresso 标准双份浓缩单颗含咖啡因约 135–150 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_de_scuro_80ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Double Espresso(80mL)",
+            "volumeMl": 80,
+            "temperature": "hot",
+            "beanOption": "双份浓缩·斯库罗 Double Espresso Scuro(含罗豆深烘)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            135,
+            170
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Double Espresso Scuro 80mL 胶囊",
+            "rawValue": 150,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 斯库罗双份浓缩拼配中美洲罗布斯塔与阿拉比卡，单颗约 150 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_de_chiaro_dolce_80ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Double Espresso(80mL)",
+            "volumeMl": 80,
+            "temperature": "hot",
+            "beanOption": "双份浓缩·奇亚罗 Chiaro / 柔和 Dolce",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 132,
+          "caffeineRangeMg": [
+            120,
+            145
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Double Espresso Chiaro / Dolce 80mL 胶囊",
+            "rawValue": 132,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露奇亚罗与柔和双份浓缩单颗咖啡因约 130–135 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_bianco_doppio_80ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗奶咖双份基底(80mL)",
+            "volumeMl": 80,
+            "temperature": "hot",
+            "beanOption": "比安科多比奥 Bianco Doppio(专配鲜奶浅烘)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 118,
+          "caffeineRangeMg": [
+            105,
+            130
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Bianco Doppio for Milk 80mL 胶囊",
+            "rawValue": 118,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露专为牛奶设计的 Bianco Doppio 双份浅烘胶囊单颗含咖啡因约 118 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_vertuo_gran_lungo",
+      "productName": "Vertuo 馥旋大杯长饮胶囊 (150mL Fortado / Arondio / Inizio)",
+      "productNameEn": "Nespresso Vertuo Gran Lungo (Fortado / Arondio / Inizio)",
+      "aliases": [
+        "gran lungo",
+        "馥旋150ml",
+        "馥塔朵",
+        "阿隆迪奥",
+        "伊尼兹奥",
+        "fortado",
+        "arondio",
+        "inizio",
+        "馥塔朵低因"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_vertuo_fortado_150ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Gran Lungo(150mL)",
+            "volumeMl": 150,
+            "temperature": "hot",
+            "beanOption": "馥塔朵 Fortado 印度罗布斯塔拼配高因款(强度8)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            180,
+            215
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Fortado 150mL 大杯胶囊",
+            "rawValue": 195,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露馥塔朵（Fortado）采用高比例印度罗布斯塔长萃，单颗咖啡因高达约 195–200 mg（Vertuo 高因代表款）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_arondio_150ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Gran Lungo(150mL)",
+            "volumeMl": 150,
+            "temperature": "hot",
+            "beanOption": "阿隆迪奥 Arondio / 伊尼兹奥 Inizio(温和谷物花香)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            115,
+            145
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Arondio / Inizio 150mL 胶囊",
+            "rawValue": 130,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露 Arondio 与 Inizio 150mL 胶囊单颗含咖啡因约 120–140 mg（均值约 130 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_fortado_decaf_150ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Gran Lungo(150mL)",
+            "volumeMl": 150,
+            "temperature": "hot",
+            "beanOption": "馥塔朵低因款 (Fortado Decaffeinato)",
+            "isDecaf": true,
+            "shotCount": null
+          },
+          "caffeineMg": 6,
+          "caffeineRangeMg": [
+            3,
+            10
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Fortado Decaffeinato 150mL 低因胶囊",
+            "rawValue": 6,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方标示 150mL 馥塔朵脱因款单颗残留咖啡因约 6 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_vertuo_mug",
+      "productName": "Vertuo 馥旋大杯黑咖胶囊 (230mL Stormio / Melozio / Odacio / Intenso)",
+      "productNameEn": "Nespresso Vertuo Mug (Stormio / Melozio / Odacio / Intenso)",
+      "aliases": [
+        "vertuo大杯",
+        "馥旋大杯",
+        "离心胶囊",
+        "melozio",
+        "stormio",
+        "odacio",
+        "intenso",
+        "bianco forte",
+        "美乐兹奥",
+        "斯托米奥",
+        "奥达奇奥",
+        "茵坦索",
+        "美乐兹奥低因"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_vertuo_mug_230ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Mug(230mL)",
+            "volumeMl": 230,
+            "temperature": "hot",
+            "beanOption": "斯托米奥 Stormio / 比安科馥特 Bianco Forte(强度8)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 165,
+          "caffeineRangeMg": [
+            150,
+            180
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Stormio / Bianco Forte 230mL 大杯胶囊（约12.5g粉）",
+            "rawValue": 165,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露 Vertuo 230mL 深度烘焙纯阿拉比卡大杯（Stormio / Bianco Forte）单颗约 165–170 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_melozio_230ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Mug(230mL)",
+            "volumeMl": 230,
+            "temperature": "hot",
+            "beanOption": "美乐兹奥 Melozio 柔和谷物蜂蜜香(强度6)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            115,
+            145
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Melozio 230mL 大杯胶囊",
+            "rawValue": 130,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露畅销款美乐兹奥（Melozio）230mL 大杯单颗含咖啡因约 130 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_odacio_230ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Mug(230mL)",
+            "volumeMl": 230,
+            "temperature": "hot",
+            "beanOption": "奥达奇奥 Odacio 活泼果香饱满款(强度7)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            135,
+            165
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Odacio 230mL 大杯胶囊",
+            "rawValue": 150,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露奥达奇奥（Odacio）230mL 大杯单颗含咖啡因约 150 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_intenso_230ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Mug(230mL)",
+            "volumeMl": 230,
+            "temperature": "hot",
+            "beanOption": "茵坦索 Intenso 含罗布斯塔特浓高因款(强度9)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            180,
+            210
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Intenso 230mL 大杯胶囊",
+            "rawValue": 195,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方披露茵坦索（Intenso）拼配危地马拉罗布斯塔豆，230mL 单颗咖啡因达约 195 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_vertuo_melozio_decaf_230ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Mug(230mL)",
+            "volumeMl": 230,
+            "temperature": "hot",
+            "beanOption": "美乐兹奥低因款 (Melozio Decaffeinato)",
+            "isDecaf": true,
+            "shotCount": null
+          },
+          "caffeineMg": 4,
+          "caffeineRangeMg": [
+            2,
+            10
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Vertuo Melozio Decaffeinato 230mL 低因大杯胶囊",
+            "rawValue": 4,
+            "rawUnit": "mg/颗",
+            "conversionNote": "Nespresso 官方标示美乐兹奥脱因大杯胶囊单颗残留咖啡因约 3–8 mg（均值约 4 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nespresso_starbucks_capsules",
+      "productName": "星巴克 × Nespresso 家享铝胶囊（浓缩 / 派克市场 / 家常 / 哥伦比亚 / 佛罗娜）",
+      "productNameEn": "Starbucks by Nespresso Capsules (Espresso / Pike Place / House Blend / Colombia / Verona)",
+      "aliases": [
+        "星巴克胶囊",
+        "starbucks by nespresso",
+        "星巴克家享胶囊",
+        "派克市场胶囊",
+        "佛罗娜胶囊",
+        "家常咖啡胶囊",
+        "金烘浓缩胶囊",
+        "星巴克低因胶囊"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "capsule_espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nespresso_sbux_espresso_roast_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "星巴克浓缩烘焙 Espresso Roast / 金烘 Blonde",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 62,
+          "caffeineRangeMg": [
+            55,
+            70
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗雀巢出品 Starbucks by Nespresso 浓缩烘焙铝胶囊（约5.7g粉）",
+            "rawValue": 62,
+            "rawUnit": "mg/颗",
+            "conversionNote": "雀巢 Nespresso 产线出品星巴克家享浓缩烘焙/金烘浓缩铝胶囊，官方披露单颗咖啡因约 62 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_sbux_pike_house_110ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Lungo(110mL)",
+            "volumeMl": 110,
+            "temperature": "hot",
+            "beanOption": "派克市场 Pike Place / 家常美式 House Blend",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 73,
+          "caffeineRangeMg": [
+            65,
+            82
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Starbucks by Nespresso 派克市场 / 家常 110mL 大杯铝胶囊",
+            "rawValue": 73,
+            "rawUnit": "mg/颗",
+            "conversionNote": "雀巢星巴克家享大杯胶囊官方客服参数：派克市场约 71.6 mg/颗、家常美式约 74.5 mg/颗，均值约 73 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_sbux_colombia_verona_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso/Lungo(40–110mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "哥伦比亚单一产地 Colombia / 佛罗娜烘焙 Verona",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 68,
+          "caffeineRangeMg": [
+            60,
+            76
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Starbucks by Nespresso 哥伦比亚 / 佛罗娜铝胶囊",
+            "rawValue": 68,
+            "rawUnit": "mg/颗",
+            "conversionNote": "雀巢星巴克家享胶囊参考值：哥伦比亚约 66.9 mg/颗、佛罗娜约 68.5 mg/颗，均值约 68 mg",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nespresso_sbux_decaf_espresso_40ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗 Espresso(40mL)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "星巴克低因浓缩烘焙 (Decaf Espresso Roast)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 4,
+          "caffeineRangeMg": [
+            2,
+            6
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nespresso_cn_official",
+            "applicableSpec": "单颗 Starbucks by Nespresso 低因浓缩烘焙铝胶囊",
+            "rawValue": 4,
+            "rawUnit": "mg/颗",
+            "conversionNote": "水洗脱因纯阿拉比卡铝胶囊，单颗残留咖啡因约 3–5 mg（均值约 4 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "brandId": "alittle",
+  "brandGroup": "fresh_tea",
+  "brandName": "1点点",
+  "brandNameEn": "A Little Tea",
+  "aliases": [
+    "一点点",
+    "1点点奶茶",
+    "yidiandian",
+    "alittle"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 1点点公开菜单与经典台式桶泡浓茶工艺核实，覆盖四季春玛奇朵、波霸奶茶、红茶拿铁、乌龙玛奇朵及冰淇淋红茶，并附上海市消保委实测参考。",
+  "unverifiedMenuScope": "纯阿华田无茶款或纯柠檬汁无茶款未纳入。",
+  "products": [
+    {
+      "productId": "alittle_sijichun_macchiato",
+      "productName": "四季春玛奇朵 / 四季春茶",
+      "productNameEn": "Four Seasons Oolong Tea Macchiato",
+      "aliases": [
+        "四季春珍波椰",
+        "一点点四季春"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "alittle_sijichun_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "台式现泡四季春乌龙纯茶汤 + 奶霜",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 127,
+          "caffeineRangeMg": [
+            97,
+            163
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_alittle_cn_menu",
+            "applicableSpec": "500mL 标准冰 / 大量四季春茶汤基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "台式纯茶/奶盖茶茶汤体积占比高，中杯估算 127 mg（区间 97–163 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "alittle_sijichun_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(660mL)",
+            "volumeMl": 660,
+            "temperature": "iced",
+            "beanOption": "台式现泡四季春乌龙纯茶汤 + 奶霜",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 161,
+          "caffeineRangeMg": [
+            123,
+            207
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_alittle_cn_menu",
+            "applicableSpec": "660mL 大杯标准冰",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.4,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "660mL 大杯估算 161 mg（区间 123–207 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "alittle_sijichun_macchiato_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "台式现泡四季春乌龙纯茶汤 + 奶霜",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 145,
+          "caffeineRangeMg": [
+            111,
+            186
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_alittle_cn_menu",
+            "applicableSpec": "中杯(500mL)(约500mL) / 热 / 台式现泡四季春乌龙纯茶汤 + 奶霜",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.26,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯(500mL)热饮按茶底/抹茶实际投料比例估算 145 mg（区间 111–186 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "alittle_boba_milk_tea",
+      "productName": "波霸奶茶 / 珍珠奶茶（阿萨姆红茶底）",
+      "productNameEn": "Classic Boba Black Milk Tea",
+      "aliases": [
+        "一点点波霸奶茶",
+        "一点点红茶拿铁",
+        "冰淇淋红茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "alittle_boba_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "台式焖泡阿萨姆浓红茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 161,
+          "caffeineRangeMg": [
+            121,
+            207
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_alittle_cn_menu",
+            "applicableSpec": "500mL 中杯标准冰 / 经典浓红茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1.15,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "台式浓泡红茶奶茶咖啡因较高，中杯估算 161 mg（区间 121–207 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sh_consumer_milktea_2017",
+              "rawValue": 270,
+              "rawUnit": "mg/L",
+              "sampleCondition": "上海市消保委现制奶茶比较试验（1点点样品在列，全部51件均值 270 mg/L）",
+              "note": "历史权威比较试验显示台式浓茶底去冰奶茶咖啡因普遍偏高。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "alittle_boba_large_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(640mL)",
+            "volumeMl": 640,
+            "temperature": "hot",
+            "beanOption": "台式焖泡阿萨姆浓红茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 203,
+          "caffeineRangeMg": [
+            152,
+            261
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_alittle_cn_menu",
+            "applicableSpec": "640mL 大杯热饮 / 无冰浓红茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1.45,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯无冰热奶茶估算 203 mg（区间 152–261 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "alittle_oolong_macchiato",
+      "productName": "乌龙玛奇朵 / 乌龙拿铁",
+      "productNameEn": "Heavy Roasted Oolong Tea Latte",
+      "aliases": [
+        "一点点乌龙拿铁",
+        "乌龙奶茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "alittle_oolong_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "重焙火乌龙浓茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 138,
+          "caffeineRangeMg": [
+            106,
+            178
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_alittle_cn_menu",
+            "applicableSpec": "500mL 中杯标准冰",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.2,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "重焙乌龙浓泡茶底估算 138 mg（区间 106–178 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "alittle_oolong_macchiato_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "重焙火乌龙浓茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 159,
+          "caffeineRangeMg": [
+            121,
+            204
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_alittle_cn_menu",
+            "applicableSpec": "中杯(500mL)(约500mL) / 热 / 重焙火乌龙浓茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.38,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "中杯(500mL)热饮按茶底/抹茶实际投料比例估算 159 mg（区间 121–204 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

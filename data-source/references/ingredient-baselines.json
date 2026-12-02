@@ -1,0 +1,236 @@
+{
+  "version": "2026.12.2",
+  "baselines": [
+    {
+      "baselineId": "espresso_standard_shot_arabica",
+      "name": "100%阿拉比卡标准单份意式浓缩 (Single Espresso Shot, ~30mL)",
+      "sourceType": "espresso",
+      "unit": "shot",
+      "caffeineMgPerUnit": 75,
+      "rangeMgPerUnit": [62, 88],
+      "allowVolumeScaling": false,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "综合 EFSA (2015) 意式浓缩参考值 (~80 mg/份) 与 USDA FoodData Central (63 mg/fl oz) 及国内商业连锁 18–20g 双份粉碗标准萃取（双份约 130–175 mg，折单份 75 mg，合理波动 62–88 mg）。仅用于已核实浓缩份数的配方估算，严禁按杯子总容量放大。"
+    },
+    {
+      "baselineId": "espresso_ristretto_shot",
+      "name": "精萃短萃浓缩单份 (Single Ristretto Shot, ~20–22mL)",
+      "sourceType": "ristretto",
+      "unit": "shot",
+      "caffeineMgPerUnit": 65,
+      "rangeMgPerUnit": [54, 76],
+      "allowVolumeScaling": false,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "精萃浓缩截取前中段萃取液，水粉接触时间短于标准浓缩，单份咖啡因释放量约低 10%–15%（如星巴克馥芮白、COSTA 醇艺白、麦咖啡奶铁、Manner/皮爷澳白与 Dirty 所用短萃基底）。"
+    },
+    {
+      "baselineId": "espresso_mocha_italia_shot",
+      "name": "含罗布斯塔拼配意式浓缩单份 (Classic Robusta-Blend Shot, ~30mL)",
+      "sourceType": "espresso",
+      "unit": "shot",
+      "caffeineMgPerUnit": 88,
+      "rangeMgPerUnit": [75, 105],
+      "allowVolumeScaling": false,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "含一定比例罗布斯塔豆的经典商业意式拼配（如 COSTA 摩卡意大利、Lavazza 大地传统拼配；罗布斯塔生豆咖啡因含量约为阿拉比卡的 1.7–2 倍），单份浓缩咖啡因高于纯阿拉比卡拼配。"
+    },
+    {
+      "baselineId": "espresso_decaf_shot",
+      "name": "低因意式浓缩单份 (Decaf Espresso Shot, ~30mL)",
+      "sourceType": "espresso",
+      "unit": "shot",
+      "caffeineMgPerUnit": 6,
+      "rangeMgPerUnit": [3, 12],
+      "allowVolumeScaling": false,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "脱因工艺通常去除约 97% 咖啡因而非绝对为零；参照 USDA FoodData Central 低因浓缩参考值，单份仍保留约 3–12 mg 残留咖啡因，严禁默认按 0 mg 处理。"
+    },
+    {
+      "baselineId": "drip_filter_coffee_100ml",
+      "name": "现磨滴滤鲜萃黑咖纯液 (Filter / Brewed Coffee, 每 100mL 纯滤泡液)",
+      "sourceType": "drip_brew",
+      "unit": "100ml_brew",
+      "caffeineMgPerUnit": 45,
+      "rangeMgPerUnit": [36, 55],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "参照 EFSA (2015) 滴滤咖啡 200mL 约含 90 mg 咖啡因（即 45 mg/100mL 纯滤泡咖啡液）。适用于热滴滤或扣除冰块体积后的纯滤泡净液。"
+    },
+    {
+      "baselineId": "cold_brew_arabica_100ml",
+      "name": "商业慢萃冷萃黑咖净液 (Cold Brew Coffee, 每 100mL 去冰净液)",
+      "sourceType": "cold_brew",
+      "unit": "100ml_cold_brew",
+      "caffeineMgPerUnit": 62,
+      "rangeMgPerUnit": [48, 78],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "综合 USDA FoodData Central 冷萃参考值与商业连锁 12–16 小时低温慢萃标准饮用液浓度（扣除约 35%–40% 冰块体积后的去冰净液每 100mL 约含 62 mg，宽幅波动 48–78 mg）。"
+    },
+    {
+      "baselineId": "pour_over_arabica_gram",
+      "name": "精品手冲/挂耳/浸泡咖啡粉 (100%阿拉比卡研磨豆, 每 1g 干粉萃出)",
+      "sourceType": "drip_brew",
+      "unit": "g_coffee",
+      "caffeineMgPerUnit": 10,
+      "rangeMgPerUnit": [8, 12],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "阿拉比卡熟豆含约 1.1%–1.3% 咖啡因，标准手冲/挂耳/法压萃取水溶释放率约 80%–88%，每 1g 干粉释放约 10 mg（波动 8–12 mg）；如 10g 挂耳包约 100 mg，15g 手冲单品约 150 mg。"
+    },
+    {
+      "baselineId": "freeze_dried_arabica_gram",
+      "name": "超即溶冻干纯阿拉比卡咖啡粉 (每 1g 纯冻干粉)",
+      "sourceType": "instant_coffee",
+      "unit": "g_powder",
+      "caffeineMgPerUnit": 42,
+      "rangeMgPerUnit": [34, 50],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "100% 阿拉比卡高倍浓缩冻干咖啡纯粉完全溶解饮用，每 1g 含约 42 mg 咖啡因（波动 34–50 mg；如 3g 小罐约 126 mg，2g 装约 84 mg）。"
+    },
+    {
+      "baselineId": "freeze_dried_decaf_gram",
+      "name": "瑞士水法/超临界脱因冻干咖啡粉 (每 1g 纯粉)",
+      "sourceType": "instant_coffee",
+      "unit": "g_powder",
+      "caffeineMgPerUnit": 2,
+      "rangeMgPerUnit": [1, 4],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "脱因速溶/冻干纯粉去除 97% 以上咖啡因，每 1g 仍含约 1–4 mg 微量天然残留，严禁按 0 mg 处理。"
+    },
+    {
+      "baselineId": "instant_robusta_blend_gram",
+      "name": "商业拼配速溶纯黑咖啡粉 (含罗布斯塔拼配, 每 1g 纯粉)",
+      "sourceType": "instant_coffee",
+      "unit": "g_powder",
+      "caffeineMgPerUnit": 35,
+      "rangeMgPerUnit": [28, 43],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "参照 USDA 商业速溶咖啡粉参考值（如 1.8g 纯黑速溶条装约 63 mg）。"
+    },
+    {
+      "baselineId": "coffee_concentrate_liquid_10ml",
+      "name": "便携闪萃/鲜萃浓缩咖啡液 (每 10g/10mL 浓缩液)",
+      "sourceType": "espresso",
+      "unit": "10ml_conc",
+      "caffeineMgPerUnit": 34,
+      "rangeMgPerUnit": [28, 42],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "主流 10–12 倍便携浓缩咖啡液（如 18g–25g 胶囊条装），每 10g 约含 34 mg 咖啡因。"
+    },
+    {
+      "baselineId": "frappe_roast_coffee_base_serving",
+      "name": "现制咖啡沙冰/星冰乐/雪冰专用咖啡基底 (标准中杯 1 份)",
+      "sourceType": "blended_base",
+      "unit": "serving",
+      "caffeineMgPerUnit": 85,
+      "rangeMgPerUnit": [65, 110],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "商业咖啡冰沙/星冰乐/天乐雪/雪冰专用速溶烘焙咖啡液基底，标准中大杯单份约 85 mg（小/中杯按泵数 0.75 份、超大杯约 1.3 份）。"
+    },
+    {
+      "baselineId": "mocha_cocoa_sauce_serving",
+      "name": "标准摩卡巧克力酱/可可粉单杯配料 (约 20–25g 摩卡酱)",
+      "sourceType": "cocoa",
+      "unit": "serving",
+      "caffeineMgPerUnit": 12,
+      "rangeMgPerUnit": [8, 20],
+      "allowVolumeScaling": false,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "可可固形物天然含有少量咖啡因（及可可碱）；参照 EFSA 巧克力/可可参考值与 USDA 可可糖浆数据，单杯摩卡酱贡献约 8–20 mg 咖啡因，估算摩卡/可可咖啡时必须叠加计入。"
+    },
+    {
+      "baselineId": "matcha_powder_gram",
+      "name": "现调饮品纯抹茶粉 (Matcha Powder, 每 1g 纯粉)",
+      "sourceType": "matcha",
+      "unit": "g_matcha",
+      "caffeineMgPerUnit": 30,
+      "rangeMgPerUnit": [24, 36],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_usda_fdc_coffee",
+      "notes": "纯正遮阴碾茶研磨抹茶粉整粉入饮，每 1g 纯抹茶粉含约 30 mg 咖啡因（常规抹茶拿铁投粉约 3–4g 即 90–120 mg）。"
+    },
+    {
+      "baselineId": "tea_base_jasmine_green_150ml",
+      "name": "现制茶咖绿茶/茉莉花茶标准茶汤基底 (约 150mL)",
+      "sourceType": "tea",
+      "unit": "serving",
+      "caffeineMgPerUnit": 35,
+      "rangeMgPerUnit": [25, 50],
+      "allowVolumeScaling": false,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "参照 EFSA (2015) 茶饮约 50 mg/220mL 折算，适用于意式浓缩拼配约 150mL 鲜萃茉莉花茶/绿茶汤的茶咖特调。"
+    },
+    {
+      "baselineId": "tea_base_black_oolong_150ml",
+      "name": "现制茶咖红茶/乌龙茶标准茶汤基底 (约 150mL)",
+      "sourceType": "tea",
+      "unit": "serving",
+      "caffeineMgPerUnit": 42,
+      "rangeMgPerUnit": [30, 58],
+      "allowVolumeScaling": false,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "参照 EFSA (2015) 红茶约 50 mg/220mL 及现制鸳鸯红茶/乌龙茶汤基底数据，适用于红茶鸳鸯/伯爵茶拿铁咖啡等复合茶咖。"
+    },
+    {
+      "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+      "name": "新中式原叶轻乳茶·茉莉雪芽/绿茶浓萃茶底 (中杯标准份 ~220mL 原叶茶汤)",
+      "sourceType": "tea",
+      "unit": "serving",
+      "caffeineMgPerUnit": 92,
+      "rangeMgPerUnit": [72, 118],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "结合国内头部轻乳茶公开测评与 EFSA 茶饮基准，高压/高茶水比鲜萃绿茶或茉莉花茶轻乳茶中杯单份约 92 mg（大杯约 1.25 份即 ~115 mg）。"
+    },
+    {
+      "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+      "name": "新中式轻乳茶/宝藏茶·乌龙/鸭屎香单丛/铁观音浓茶底 (中杯标准份)",
+      "sourceType": "tea",
+      "unit": "serving",
+      "caffeineMgPerUnit": 115,
+      "rangeMgPerUnit": [88, 148],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "凤凰单丛（鸭屎香）、铁观音、岩茶等高香乌龙茶在现制奶茶闷泡工艺下咖啡因溶出较高，中杯单份约 115 mg（大杯约 1.25 份即 ~144 mg）。"
+    },
+    {
+      "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+      "name": "现制鲜奶茶/台式奶茶·红茶/普洱浓茶底 (中杯标准份)",
+      "sourceType": "tea",
+      "unit": "serving",
+      "caffeineMgPerUnit": 140,
+      "rangeMgPerUnit": [105, 180],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "参照上海市消保委现制奶茶实测均值与全发酵锡兰红茶/熟普高投茶量萃取特性，标准中杯浓红茶奶茶约 140 mg（大杯约 1.25–1.35 份即 175–190 mg）。"
+    },
+    {
+      "baselineId": "tea_fruit_tea_light_base_cup",
+      "name": "现制鲜果茶·轻萃绿茶/四季春茶汤基底 (鲜果冰沙调制标准杯 1 份)",
+      "sourceType": "tea",
+      "unit": "serving",
+      "caffeineMgPerUnit": 42,
+      "rangeMgPerUnit": [26, 62],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "鲜果茶（如多肉葡萄、芝士莓莓、果茶柠檬茶）以鲜果肉与冰沙为主，茶汤占比约为轻乳茶的 40%–50%，单杯约 42 mg（对应喜茶绿灯/低黄灯区间）。"
+    },
+    {
+      "baselineId": "tea_pure_brewed_100ml",
+      "name": "原叶纯茶汤/无糖茶饮净液 (每 100mL 纯茶汤)",
+      "sourceType": "tea",
+      "unit": "100ml_tea",
+      "caffeineMgPerUnit": 20,
+      "rangeMgPerUnit": [14, 28],
+      "allowVolumeScaling": true,
+      "referenceSourceId": "src_efsa_caffeine_2015",
+      "notes": "参照 EFSA (2015) 纯茶约 22 mg/100mL 与国内无糖瓶装/现泡纯茶实测均值（如 500mL 乌龙茶/茉莉纯茶约 90–110 mg）。"
+    }
+  ]
+}

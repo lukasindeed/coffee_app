@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+reports/diff-*.json
+reports/diff-*.md
+*.log
+
+# Android 构建缓存与本机路径配置
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore/*.jks
+android/keystore/*.keystore
+android/keystore/*.properties
+dist/*.apk
+dist/ota/

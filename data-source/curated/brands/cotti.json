@@ -1,0 +1,1186 @@
+{
+  "brandId": "cotti",
+  "brandName": "库迪咖啡",
+  "brandNameEn": "COTTI COFFEE",
+  "aliases": [
+    "库迪",
+    "cotti"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于库迪咖啡官网（cotticoffee.com）及公开菜单核实，全面覆盖经典美式/加浓美式、生椰/燕麦/五常米乳拿铁、生酪拿铁、橙C/柚见/柠C果咖、摩卡及茶咖系列。",
+  "unverifiedMenuScope": "库迪点单小程序内部分联名限定饮品、茶饮非咖线（纯果茶/纯奶茶）及门店测试大容量杯型未公开具体浓缩克重，未纳入估算。",
+  "products": [
+    {
+      "productId": "cotti_americano",
+      "productName": "经典美式",
+      "productNameEn": "Classic Americano",
+      "aliases": [
+        "库迪美式",
+        "冰美式",
+        "americano"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "库迪标准大杯冰美式采用 2 份意式浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，库迪在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_americano_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 标准双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "库迪标准大杯热美式采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_latte",
+      "productName": "经典拿铁",
+      "productNameEn": "Classic Latte",
+      "aliases": [
+        "库迪拿铁",
+        "冰拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 标准双份浓缩 + 牛乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌均值参照，库迪在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 标准双份浓缩 + 牛乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_coconut_latte",
+      "productName": "生椰拿铁",
+      "productNameEn": "Coconut Latte",
+      "aliases": [
+        "库迪生椰",
+        "生椰"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_coconut_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 厚椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯生椰拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_coconut_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 厚椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热生椰拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_orange_americano",
+      "productName": "橙C美式",
+      "productNameEn": "Orange Americano",
+      "aliases": [
+        "库迪橙c",
+        "鲜橙美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_orange_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "慧星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 橙汁基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "橙C美式采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_orange_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "慧星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 慧星金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_grapefruit_americano",
+      "productName": "柚见美式",
+      "productNameEn": "Grapefruit Americano",
+      "aliases": [
+        "西柚美式",
+        "柚c美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_grapefruit_americano_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "慧星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 柚子果汁基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "柚见美式采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_grapefruit_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "慧星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 慧星金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_rice_milk_latte",
+      "productName": "五常米乳拿铁",
+      "productNameEn": "Wuchang Rice Milk Latte",
+      "aliases": [
+        "米乳拿铁",
+        "米咖"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_rice_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份浓缩 + 五常米乳植物基",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "米乳拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg；米乳本身不含咖啡因）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_rice_latte_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份浓缩 + 五常米乳植物基",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "冰米乳拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_mocha",
+      "productName": "摩卡咖啡",
+      "productNameEn": "Caffè Mocha",
+      "aliases": [
+        "库迪摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_mocha_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 双份意式浓缩 + 可可摩卡酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份意式浓缩（150 mg）+ 可可摩卡酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 天狼星深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_pampas_blue_jasmine_latte",
+      "productName": "潘帕斯蓝生酪茉莉鸳鸯拿铁（季节限定）",
+      "productNameEn": "Pampas Blue Cheese Jasmine Tea Coffee Latte",
+      "aliases": [
+        "潘帕斯蓝",
+        "蓝椰拿铁",
+        "生酪茉莉"
+      ],
+      "category": "tea_coffee",
+      "caffeineSources": [
+        "espresso",
+        "tea"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "seasonal",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_pampas_jasmine_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星金奖浓缩 + 茉莉花茶底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 185,
+          "caffeineRangeMg": [
+            149,
+            226
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 双份意式浓缩 + 约150mL茉莉茶底 + 生酪乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_jasmine_green_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "含双份意式浓缩（150 mg）叠加茉莉花茶底（35 mg），复合咖啡因估算 185 mg（区间 149–226 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_pampas_blue_jasmine_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星金奖浓缩 + 茉莉花茶底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 185,
+          "caffeineRangeMg": [
+            149,
+            226
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 天狼星金奖浓缩 + 茉莉花茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_jasmine_green_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 185 mg（区间 149–226 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_extra_americano",
+      "productName": "加浓美式",
+      "productNameEn": "Extra Shot Americano",
+      "aliases": [
+        "库迪加浓美式",
+        "特浓美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_extra_americano_large_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 3份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯加浓美式含 3 份意式浓缩（225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_extra_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 天狼星金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 225 mg（区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_oat_latte",
+      "productName": "星尘燕麦拿铁",
+      "productNameEn": "Oat Latte",
+      "aliases": [
+        "库迪燕麦拿铁",
+        "燕麦拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_oat_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰燕麦拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_oat_latte_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热燕麦拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_cheese_latte",
+      "productName": "马斯卡彭生酪拿铁",
+      "productNameEn": "Cheese Latte",
+      "aliases": [
+        "库迪生酪拿铁",
+        "生酪拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_cheese_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 生酪厚乳 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯生酪拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_cheese_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 天狼星金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_lemon_sparkling_americano",
+      "productName": "柠C气泡冰萃",
+      "productNameEn": "Lemon Sparkling Americano",
+      "aliases": [
+        "柠檬气泡美式",
+        "库迪气泡美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_lemon_sparkling_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / 柠檬汁气泡水 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_flat_white",
+      "productName": "澳白",
+      "productNameEn": "Flat White",
+      "aliases": [
+        "库迪澳白",
+        "醇萃白"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_flat_white_medium_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "双份精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "中杯(约360mL) / 热 / 双份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "采用双份精萃浓缩（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "cotti_flat_white_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "双份精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "中杯(约360mL) / 冰 / 双份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯冰饮与同规格采用相同浓缩基底，估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "cotti_cappuccino",
+      "productName": "卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "库迪卡布奇诺"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "cotti_cappuccino_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "天狼星金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_cotti_cn_menu",
+            "applicableSpec": "大杯 / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

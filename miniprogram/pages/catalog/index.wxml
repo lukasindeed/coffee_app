@@ -1,0 +1,353 @@
+<view class="page-shell catalog-page">
+  <!-- 1. 搜索栏与多维过滤芯片 -->
+  <view class="search-box-card card">
+    <view class="search-input-row">
+      <input
+        class="search-input"
+        placeholder="搜饮品/品牌/首字母：生椰、伯牙绝弦、byjx、低因…"
+        value="{{keyword}}"
+        bindinput="onSearchInput"
+      />
+      <view class="clear-kw" wx:if="{{keyword}}" bindtap="onClearKeyword">清除</view>
+    </view>
+
+    <!-- 饮品品类快速筛选 -->
+    <scroll-view scroll-x="true" class="filter-scroll" enable-flex="true" wx:if="{{categories.length > 0}}">
+      <view class="filter-row">
+        <view
+          class="filter-chip {{selectedCategory === 'all' ? 'active' : ''}}"
+          data-cat="all"
+          bindtap="onSelectCategory"
+        >全部品类</view>
+        <view
+          wx:for="{{categories}}"
+          wx:key="categoryId"
+          class="filter-chip {{selectedCategory === item.categoryId ? 'active' : ''}}"
+          data-cat="{{item.categoryId}}"
+          bindtap="onSelectCategory"
+        >{{item.categoryLabel}}</view>
+      </view>
+    </scroll-view>
+
+    <!-- 证据等级与收藏过滤芯片 -->
+    <scroll-view scroll-x="true" class="filter-scroll filter-scroll-sub" enable-flex="true">
+      <view class="filter-row">
+        <view
+          class="filter-chip {{favoritesOnly ? 'active' : ''}}"
+          bindtap="onToggleFavFilter"
+        >★ 已收藏</view>
+        <view
+          wx:for="{{evidenceFilters}}"
+          wx:key="value"
+          class="filter-chip {{evidenceType === item.value ? 'active' : ''}}"
+          data-val="{{item.value}}"
+          bindtap="onSelectEvidenceFilter"
+        >{{item.label}}</view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 2. 四大饮用场景分组栏 -->
+  <scroll-view scroll-x="true" class="group-scroll" enable-flex="true" wx:if="{{brandGroups.length > 0}}">
+    <view class="brand-row">
+      <view
+        class="group-pill {{selectedGroupId === 'all' ? 'active' : ''}}"
+        data-group="all"
+        bindtap="onSelectGroup"
+      >全部场景 ({{brands.length}})</view>
+      <view
+        wx:for="{{brandGroups}}"
+        wx:key="groupId"
+        class="group-pill {{selectedGroupId === item.groupId ? 'active' : ''}}"
+        data-group="{{item.groupId}}"
+        bindtap="onSelectGroup"
+      >{{item.groupLabel}} ({{item.brandCount}})</view>
+    </view>
+  </scroll-view>
+
+  <!-- 3. 品牌横向筛选栏 -->
+  <scroll-view scroll-x="true" class="brand-scroll" enable-flex="true">
+    <view class="brand-row">
+      <view
+        class="brand-pill {{selectedBrandId === 'all' ? 'active' : ''}}"
+        data-brand="all"
+        bindtap="onSelectBrand"
+      >全部 {{visibleBrands.length}} 品牌</view>
+      <view
+        wx:for="{{visibleBrands}}"
+        wx:key="brandId"
+        class="brand-pill {{selectedBrandId === item.brandId ? 'active' : ''}}"
+        data-brand="{{item.brandId}}"
+        bindtap="onSelectBrand"
+      >{{item.brandName}} ({{item.productCount}})</view>
+    </view>
+  </scroll-view>
+
+  <!-- 4. 选中单一品牌时展示核实范围与覆盖率 -->
+  <view class="card brand-scope-card" wx:if="{{activeBrandMeta}}">
+    <view class="scope-head" bindtap="onToggleScopeExpand">
+      <view class="drink-title-wrap">
+        <text class="scope-brand">{{activeBrandMeta.brandName}}（{{activeBrandMeta.brandGroupLabel || '中国大陆'}}）</text>
+        <text class="scope-stats num-tabular">
+          已核实 {{activeBrandMeta.productCount}} 款 · 数值覆盖 {{activeBrandMeta.coveredVariantCount}}/{{activeBrandMeta.variantCount}} 规格
+        </text>
+      </view>
+      <text class="scope-toggle">{{scopeExpanded ? '收起 ▲' : '核实说明 ▼'}}</text>
+    </view>
+    <view class="scope-details" wx:if="{{scopeExpanded}}">
+      <view class="scope-p"><text class="scope-k">已核实范围：</text>{{activeBrandMeta.verifiedMenuScope}}</view>
+      <view class="scope-p"><text class="scope-k">补充说明：</text>{{activeBrandMeta.unverifiedMenuScope}}</view>
+      <view class="scope-p num-tabular"><text class="scope-k">核实日期：</text>{{activeBrandMeta.collectedAt}}</view>
+    </view>
+  </view>
+
+  <!-- 5. 检索结果计数与自定义快捷条 -->
+  <view class="result-meta-bar num-tabular">
+    <text>共匹配 {{products.length}} 款饮品</text>
+    <text class="custom-link" bindtap="openCustomFromCatalog">未收录？自定义记录 ›</text>
+  </view>
+
+  <!-- 6. 饮品列表 -->
+  <block wx:if="{{products.length > 0}}">
+    <view
+      wx:for="{{products}}"
+      wx:key="productId"
+      class="card product-card"
+      data-id="{{item.productId}}"
+      bindtap="onOpenProductDetail"
+    >
+      <view class="prod-top">
+        <view class="prod-title-col drink-title-wrap">
+          <view class="prod-brand-line">
+            <text class="prod-brand">{{item.brandName}}</text>
+            <text class="cat-tag">{{item.categoryLabel}}</text>
+            <text class="seasonal-tag" wx:if="{{item.isSeasonal}}">季节限定 · {{item.saleStatusLabel}}</text>
+            <text class="fav-star" wx:if="{{item.hasFavorite}}">★</text>
+          </view>
+          <view class="prod-name">{{item.productName}}</view>
+          <view class="prod-en" wx:if="{{item.productNameEn}}">{{item.productNameEn}}</view>
+        </view>
+
+        <view class="prod-right num-tabular">
+          <block wx:if="{{item.defaultVariant.caffeineMg !== null}}">
+            <view class="prod-mg">
+              {{item.defaultVariant.caffeineMg}}<text class="prod-unit"> mg/份</text>
+            </view>
+          </block>
+          <block wx:else>
+            <view class="prod-missing-text">待补充</view>
+          </block>
+          <view class="evidence-badge badge-{{item.defaultVariant.evidenceType}} prod-badge">
+            {{item.defaultVariant.evidenceLabel}}
+          </view>
+        </view>
+      </view>
+
+      <view class="prod-bottom">
+        <view class="prod-spec-hint drink-title-wrap">
+          默认参考：{{item.defaultVariant.cupSize}} / {{item.defaultVariant.temperatureLabel}} / {{item.defaultVariant.beanOption}}
+          <text wx:if="{{item.variants.length > 1}}">（共 {{item.variants.length}} 种规格可选）</text>
+        </view>
+        <view
+          class="quick-log-pill"
+          data-id="{{item.productId}}"
+          catchtap="onQuickLogProduct"
+        >记一杯</view>
+      </view>
+    </view>
+  </block>
+
+  <view wx:else class="card empty-catalog-card">
+    <view class="empty-title">未找到匹配的已收录饮品</view>
+    <view class="empty-sub">可重置筛选条件、尝试拼音首字母或英文别名，或直接添加自定义饮品。</view>
+    <view class="empty-btn-row">
+      <button class="btn-outline empty-custom-btn" bindtap="onResetAllFilters">重置筛选条件</button>
+      <button class="btn-amber empty-custom-btn" bindtap="openCustomFromCatalog">＋ 自定义记录</button>
+    </view>
+  </view>
+
+  <!-- 7. 饮品规格切换与来源溯源详情抽屉 -->
+  <view class="detail-mask" wx:if="{{detailProduct}}" bindtap="closeDetail">
+    <view class="detail-sheet" catchtap="noop">
+      <view class="detail-header">
+        <view class="drink-title-wrap">
+          <view class="detail-brand">{{detailProduct.brandName}} · {{detailProduct.categoryLabel}}</view>
+          <view class="detail-name">{{detailProduct.productName}}</view>
+        </view>
+        <view class="detail-close" bindtap="closeDetail">✕</view>
+      </view>
+
+      <scroll-view scroll-y="true" class="detail-body">
+        <!-- 规格选择器 -->
+        <view class="spec-group" wx:if="{{detailOptions.cupSizes.length > 1}}">
+          <view class="spec-label">杯型 / 规格</view>
+          <view class="spec-chips">
+            <view
+              wx:for="{{detailOptions.cupSizes}}"
+              wx:key="*this"
+              class="spec-chip {{detailVariant.cupSize === item ? 'active' : ''}}"
+              data-dim="cupSize"
+              data-val="{{item}}"
+              bindtap="onSwitchDetailSpec"
+            >{{item}}</view>
+          </view>
+        </view>
+
+        <view class="spec-group" wx:if="{{detailOptions.temperatures.length > 1}}">
+          <view class="spec-label">温度 / 形态</view>
+          <view class="spec-chips">
+            <view
+              wx:for="{{detailOptions.temperatures}}"
+              wx:key="value"
+              class="spec-chip {{detailVariant.temperature === item.value ? 'active' : ''}}"
+              data-dim="temperature"
+              data-val="{{item.value}}"
+              bindtap="onSwitchDetailSpec"
+            >{{item.label}}</view>
+          </view>
+        </view>
+
+        <view class="spec-group" wx:if="{{detailOptions.beanOptions.length > 1}}">
+          <view class="spec-label">咖啡豆 / 茶底 / 基底</view>
+          <view class="spec-chips">
+            <view
+              wx:for="{{detailOptions.beanOptions}}"
+              wx:key="*this"
+              class="spec-chip {{detailVariant.beanOption === item ? 'active' : ''}}"
+              data-dim="beanOption"
+              data-val="{{item}}"
+              bindtap="onSwitchDetailSpec"
+            >{{item}}</view>
+          </view>
+        </view>
+
+        <!-- 当前规格咖啡因结果卡片 -->
+        <view class="detail-caffeine-card num-tabular">
+          <view class="dc-top">
+            <view>
+              <view class="dc-spec-line">
+                {{detailVariant.cupSize}}
+                <text wx:if="{{detailVariant.volumeMl}}">（约{{detailVariant.volumeMl}}mL）</text>
+                · {{detailVariant.temperatureLabel}} · {{detailVariant.beanOption}}
+                <text wx:if="{{detailVariant.shotCount}}"> · {{detailVariant.shotCount}}份浓缩</text>
+              </view>
+              <block wx:if="{{detailVariant.caffeineMg !== null}}">
+                <view class="dc-mg-row">
+                  <text class="dc-mg">{{detailVariant.caffeineMg}}</text>
+                  <text class="dc-unit">mg / 份</text>
+                </view>
+                <view class="dc-range" wx:if="{{detailVariant.caffeineRangeMg}}">
+                  有依据参考范围：{{detailVariant.caffeineRangeMg[0]}}–{{detailVariant.caffeineRangeMg[1]}} mg
+                </view>
+              </block>
+              <block wx:else>
+                <view class="dc-missing-title">含量待补充（暂未计入数值估算）</view>
+              </block>
+            </view>
+            <view class="evidence-badge badge-{{detailVariant.evidenceType}}">
+              {{detailVariant.evidenceLabel}}
+            </view>
+          </view>
+
+          <view class="seasonal-meta" wx:if="{{detailProduct.isSeasonal}}">
+            季节限定状态：{{detailProduct.saleStatusLabel}} · 菜单采集核实日期 {{detailProduct.collectedAt}}
+          </view>
+        </view>
+
+        <!-- 数据来源、单位换算与配方依据详情 -->
+        <view class="provenance-box">
+          <view class="prov-sec-title">数据溯源与计算依据</view>
+
+          <view class="prov-row">
+            <text class="prov-k">来源名称：</text>
+            <text class="prov-v">{{detailVariant.provenance.sourceTitle}}</text>
+          </view>
+          <view class="prov-row num-tabular">
+            <text class="prov-k">来源日期：</text>
+            <text class="prov-v">
+              {{detailVariant.provenance.publishedAt}}
+              <text class="hist-flag" wx:if="{{detailVariant.provenance.isHistoricalSample}}">（历史抽样参考）</text>
+            </text>
+          </view>
+          <view class="prov-row" wx:if="{{detailVariant.provenance.applicableSpec}}">
+            <text class="prov-k">适用规格：</text>
+            <text class="prov-v">{{detailVariant.provenance.applicableSpec}}</text>
+          </view>
+          <view class="prov-row num-tabular" wx:if="{{detailVariant.provenance.rawValue !== null}}">
+            <text class="prov-k">原始标示：</text>
+            <text class="prov-v">
+              {{detailVariant.provenance.rawValue}} {{detailVariant.provenance.rawUnit}}
+              <text wx:if="{{detailVariant.provenance.sampleMassG}}">（样品净重 {{detailVariant.provenance.sampleMassG}}g）</text>
+            </text>
+          </view>
+          <view class="prov-row" wx:if="{{detailVariant.provenance.calculationNote}}">
+            <text class="prov-k">换算/估算：</text>
+            <text class="prov-v">{{detailVariant.provenance.calculationNote}}</text>
+          </view>
+          <view class="prov-row" wx:if="{{detailVariant.provenance.missingReason}}">
+            <text class="prov-k">待补充说明：</text>
+            <text class="prov-v">{{detailVariant.provenance.missingReason}}</text>
+          </view>
+
+          <view class="copy-url-row" wx:if="{{detailVariant.provenance.sourceUrl}}">
+            <view class="url-preview">{{detailVariant.provenance.sourceUrl}}</view>
+            <view
+              class="copy-btn"
+              data-url="{{detailVariant.provenance.sourceUrl}}"
+              bindtap="onCopyUrl"
+            >复制来源链接</view>
+          </view>
+        </view>
+
+        <!-- 若附带消委会检测参考，独立展示不混淆 -->
+        <view class="provenance-box lab-ref-box" wx:if="{{detailVariant.provenance.supplementaryLabRef}}">
+          <view class="prov-sec-title">补充抽检参考（未直接折算每杯毫克数）</view>
+          <view class="prov-row">
+            <text class="prov-k">报告来源：</text>
+            <text class="prov-v">{{detailVariant.provenance.supplementaryLabRef.title}}（{{detailVariant.provenance.supplementaryLabRef.publishedAt}}）</text>
+          </view>
+          <view class="prov-row num-tabular">
+            <text class="prov-k">检测结果：</text>
+            <text class="prov-v">{{detailVariant.provenance.supplementaryLabRef.rawValue}} {{detailVariant.provenance.supplementaryLabRef.rawUnit}}</text>
+          </view>
+          <view class="prov-row">
+            <text class="prov-k">样品条件：</text>
+            <text class="prov-v">{{detailVariant.provenance.supplementaryLabRef.sampleCondition}}</text>
+          </view>
+          <view class="prov-row">
+            <text class="prov-k">单位说明：</text>
+            <text class="prov-v">{{detailVariant.provenance.supplementaryLabRef.note}}</text>
+          </view>
+          <view class="copy-url-row" wx:if="{{detailVariant.provenance.supplementaryLabRef.url}}">
+            <view class="url-preview">{{detailVariant.provenance.supplementaryLabRef.url}}</view>
+            <view
+              class="copy-btn"
+              data-url="{{detailVariant.provenance.supplementaryLabRef.url}}"
+              bindtap="onCopyUrl"
+            >复制检测报告链接</view>
+          </view>
+        </view>
+      </scroll-view>
+
+      <view class="detail-footer">
+        <button class="btn-outline fav-btn" bindtap="onToggleFavoriteVariant">
+          {{detailFavorited ? '★ 已收藏规格' : '☆ 收藏规格'}}
+        </button>
+        <button class="btn-amber log-btn" bindtap="onLogFromDetail">
+          以此规格记录饮用
+        </button>
+      </view>
+    </view>
+  </view>
+
+  <intake-editor
+    visible="{{editorVisible}}"
+    mode="{{editorMode}}"
+    product="{{editorProduct}}"
+    defaultDateStr="{{catalogDate}}"
+    initialVariantId="{{editorVariantId}}"
+    catalogVersion="{{catalogVersion}}"
+    bind:close="closeEditor"
+    bind:submit="onSubmitEditor"
+  />
+</view>

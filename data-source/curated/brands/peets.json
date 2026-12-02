@@ -1,0 +1,1256 @@
+{
+  "brandId": "peets",
+  "brandName": "皮爷咖啡",
+  "brandNameEn": "Peet's Coffee China",
+  "aliases": [
+    "peets",
+    "peet's",
+    "皮爷"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于皮爷咖啡中国公开菜单、深烘意式出品规则（创世巨星拼配与SOE）、巴里迪慢萃冷萃与门店手冲单品参数核实，结合深圳市消委会2024比较试验参考。",
+  "unverifiedMenuScope": "仅限个别臻选概念店季节快闪甜品套餐未计入；绝不直接照搬美国 Peet's 官网超大容量营养表冒充中国官方公布数据。",
+  "products": [
+    {
+      "productId": "peets_flat_white",
+      "productName": "澳白",
+      "productNameEn": "Flat White",
+      "aliases": [
+        "皮爷澳白",
+        "黑金澳白",
+        "flat white"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_flat_white_regular_hot_espresso_forte_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配（精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约300mL) / 热 / 双份精萃 Ristretto",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "皮爷澳白采用双份精萃短萃（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_flat_white_regular_iced_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 300,
+            "temperature": "iced",
+            "beanOption": "SOE单一产地（精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约300mL) / 冰 / SOE双份精萃",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "SOE 冰澳白采用双份精萃短萃（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_flat_white_reg_hot_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "SOE单一产地（精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约300mL) / 热 / SOE单一产地（精萃）（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热澳白切换「SOE单一产地（精萃）」（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_flat_white_reg_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 300,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配（精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约300mL) / 冰 / 创世巨星深烘拼配（精萃）（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰澳白切换「创世巨星深烘拼配（精萃）」（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_latte",
+      "productName": "巨星拿铁",
+      "productNameEn": "Caffè Latte",
+      "aliases": [
+        "皮爷拿铁",
+        "冰拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_latte_regular_iced_forte_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯巨星拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌均值参照，皮爷咖啡在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_latte_large_hot_forte_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 热 / 常规双份浓缩（不随杯容量放大）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热拿铁同为 2 份浓缩（150 mg，区间 124–176 mg），不按杯量放大"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_latte_regular_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因深烘浓缩豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 2 份水洗法低因浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份低因浓缩残留咖啡因估算 12 mg（区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_latte_reg_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因深烘浓缩豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 低因深烘浓缩豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰巨星拿铁切换「低因深烘浓缩豆」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "低因深烘浓缩豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 热 / 低因深烘浓缩豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热巨星拿铁切换「低因深烘浓缩豆」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_latte_reg_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 创世巨星深烘拼配（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热巨星拿铁切换「创世巨星深烘拼配」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_americano",
+      "productName": "美式咖啡",
+      "productNameEn": "Americano",
+      "aliases": [
+        "皮爷美式",
+        "冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_americano_regular_iced_forte_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 2 份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰美式含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，皮爷咖啡在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_americano_large_iced_forte_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 3 份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯美式含 3 份浓缩（225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 创世巨星深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_americano_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_americano_large_iced_decaf_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 3
+          },
+          "caffeineMg": 18,
+          "caffeineRangeMg": [
+            9,
+            36
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 冰 / 低因意式浓缩豆 (Decaf)（3份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰美式咖啡切换「低因意式浓缩豆 (Decaf)」（3 × 6 mg = 18 mg，区间 9–36 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_americano_reg_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热美式咖啡切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_dark_mocha",
+      "productName": "黑巧摩卡",
+      "productNameEn": "Dark Chocolate Mocha",
+      "aliases": [
+        "皮爷摩卡",
+        "甜摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_mocha_regular_hot_forte_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 2 份浓缩 + 黑巧摩卡酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份浓缩（150 mg）+ 黑巧可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_dark_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 创世巨星深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_cold_brew",
+      "productName": "经典冷萃咖啡",
+      "productNameEn": "Baridi Cold Brew",
+      "aliases": [
+        "皮爷冷萃"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_cold_brew_regular_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "cold_brew",
+            "beanOption": "巴里迪冷萃拼配 (Baridi Blend)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 149,
+          "caffeineRangeMg": [
+            115,
+            187
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 12小时低温慢萃加冰（去冰净液约 240mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.4,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "标准杯扣除冰量后约含 240mL 冷萃净液（2.4 × 62 mg = 149 mg，区间 115–187 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_cold_brew_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "巴里迪冷萃拼配 (Baridi Blend)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 192,
+          "caffeineRangeMg": [
+            149,
+            242
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 去冰净液约 310mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 3.1,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "大杯冷萃净液约 310mL（3.1 × 62 mg = 192 mg，区间 149–242 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_dirty",
+      "productName": "Dirty（分子污咖啡）",
+      "productNameEn": "Dirty Coffee",
+      "aliases": [
+        "皮爷dirty",
+        "黑金dirty"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_dirty_regular_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(220mL)",
+            "volumeMl": 220,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘（双份精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 冰博克牛乳 + 双份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "采用双份精萃短萃（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_oat_latte",
+      "productName": "燕麦拿铁",
+      "productNameEn": "Oat Latte",
+      "aliases": [
+        "皮爷燕麦拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_oat_latte_regular_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_oat_latte_regular_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_oat_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_oat_latte_reg_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰燕麦拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_caramel_macchiato",
+      "productName": "焦糖玛奇朵",
+      "productNameEn": "Caramel Macchiato",
+      "aliases": [
+        "皮爷玛奇朵"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_macchiato_regular_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "peets_caramel_macchiato_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 创世巨星深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_cappuccino",
+      "productName": "卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "皮爷卡布"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_cappuccino_regular_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_citrus_sparkling_americano",
+      "productName": "柑橘气泡美式",
+      "productNameEn": "Citrus Sparkling Americano",
+      "aliases": [
+        "皮爷果咖",
+        "柚香美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_citrus_americano_regular_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "创世巨星深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 柑橘汁气泡水 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "peets_pour_over_v60",
+      "productName": "手工冲煮单品咖啡 (V60)",
+      "productNameEn": "Pour-Over Single Origin",
+      "aliases": [
+        "皮爷手冲",
+        "创世巨星手冲",
+        "v60"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "peets_pour_over_regular_hot_16g",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准壶(约240mL)",
+            "volumeMl": 240,
+            "temperature": "hot",
+            "beanOption": "门店手冲单品豆(约16g粉)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 160,
+          "caffeineRangeMg": [
+            128,
+            192
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_peets_cn_menu",
+            "applicableSpec": "吧台 V60 手冲标准约 16g 研磨豆 / 1:15 粉水比",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 16,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "按商业手冲吧台约 16g 阿拉比卡豆萃取计算（16 × 10 mg = 160 mg，区间 128–192 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

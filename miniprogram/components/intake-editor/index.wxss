@@ -1,0 +1,270 @@
+.editor-mask {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(44, 26, 18, 0.48);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.editor-sheet {
+  background-color: #FAF6F0;
+  border-top-left-radius: 32rpx;
+  border-top-right-radius: 32rpx;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.sheet-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28rpx 32rpx 20rpx;
+  border-bottom: 1rpx solid #E9DFD3;
+}
+
+.sheet-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #2C1A12;
+}
+
+.close-btn {
+  padding: 8rpx 16rpx;
+  font-size: 30rpx;
+  color: #8A7263;
+}
+
+.source-tabs {
+  display: flex;
+  margin: 20rpx 32rpx 0;
+  background-color: #EFE8DE;
+  border-radius: 16rpx;
+  padding: 6rpx;
+}
+
+.source-tab {
+  flex: 1;
+  text-align: center;
+  padding: 12rpx 0;
+  font-size: 25rpx;
+  border-radius: 12rpx;
+  color: #6B5344;
+}
+
+.source-tab.active {
+  background-color: #FFFDF9;
+  color: #2C1A12;
+  font-weight: 600;
+}
+
+.sheet-body {
+  padding: 20rpx 32rpx;
+  max-height: 62vh;
+}
+
+.selected-drink-box {
+  background-color: #FFFDF9;
+  border: 1rpx solid #E9DFD3;
+  border-radius: 20rpx;
+  padding: 22rpx;
+  margin-bottom: 24rpx;
+}
+
+.drink-head-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.brand-tag {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #B45309;
+  margin-right: 10rpx;
+}
+
+.drink-name {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #2C1A12;
+}
+
+.spec-summary {
+  margin-top: 10rpx;
+  font-size: 24rpx;
+  color: #6B5344;
+}
+
+.prov-note {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #8E7768;
+  line-height: 1.4;
+}
+
+.field-block {
+  margin-bottom: 24rpx;
+}
+
+.field-label {
+  font-size: 25rpx;
+  font-weight: 600;
+  color: #5C4436;
+  margin-bottom: 12rpx;
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.opt-chip {
+  padding: 12rpx 22rpx;
+  border-radius: 14rpx;
+  background-color: #FFFDF9;
+  border: 1rpx solid #DFD3C3;
+  font-size: 25rpx;
+  color: #5C4436;
+}
+
+.opt-chip.active {
+  background-color: #FEF3C7;
+  border-color: #D97706;
+  color: #92400E;
+  font-weight: 600;
+}
+
+.text-input {
+  width: 100%;
+  min-height: 76rpx;
+  padding: 16rpx 22rpx;
+  background-color: #FFFDF9;
+  border: 1rpx solid #DFD3C3;
+  border-radius: 16rpx;
+  font-size: 27rpx;
+  color: #2C1A12;
+}
+
+.datetime-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16rpx;
+  margin-top: 14rpx;
+}
+
+.picker-pill {
+  padding: 14rpx 24rpx;
+  background-color: #FFFDF9;
+  border: 1rpx solid #DFD3C3;
+  border-radius: 14rpx;
+  font-size: 26rpx;
+  color: #2C1A12;
+  font-weight: 600;
+}
+
+.dose-preview-box {
+  padding: 22rpx;
+  border-radius: 18rpx;
+  background-color: #FEF7E8;
+  border: 1rpx solid #F3D9A4;
+  margin-bottom: 12rpx;
+}
+
+.dose-preview-box.uncounted {
+  background-color: #F2EDE7;
+  border: 1rpx dashed #C4B5A7;
+}
+
+.preview-label {
+  font-size: 26rpx;
+  color: #6B5344;
+}
+
+.preview-mg {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #B45309;
+}
+
+.preview-range {
+  font-size: 23rpx;
+  color: #7A6254;
+}
+
+.uncounted-warn {
+  font-size: 24rpx;
+  color: #6B5344;
+  line-height: 1.45;
+}
+
+.sheet-footer {
+  display: flex;
+  gap: 20rpx;
+  padding: 20rpx 32rpx 28rpx;
+  border-top: 1rpx solid #E9DFD3;
+}
+
+.footer-cancel {
+  flex: 1;
+}
+
+.footer-submit {
+  flex: 2;
+}
+
+.recipe-builder-box {
+  padding: 18rpx 20rpx;
+  background-color: #FFFDF9;
+  border: 1rpx solid #E8DEC9;
+  border-radius: 18rpx;
+}
+
+.mini-recipe-chip {
+  padding: 10rpx 16rpx;
+  font-size: 23rpx;
+}
+
+.recipe-formula-hint {
+  margin-top: 12rpx;
+  font-size: 22rpx;
+  color: #92400E;
+  line-height: 1.45;
+}
+
+.save-tpl-row {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+  margin-top: 14rpx;
+  padding: 8rpx 4rpx;
+}
+
+.tpl-check {
+  font-size: 28rpx;
+  color: #8A7263;
+}
+
+.tpl-check.checked {
+  color: #D97706;
+}
+
+.tpl-label {
+  font-size: 24rpx;
+  color: #5C4436;
+}
+
+.soe-tag-row {
+  margin-bottom: 12rpx;
+}
+
+.mini-soe-chip {
+  padding: 8rpx 16rpx;
+  font-size: 22rpx;
+  border-style: dashed;
+}

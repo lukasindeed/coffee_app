@@ -1,0 +1,167 @@
+/**
+ * miniprogram/app.wxss
+ * 「咖啡余量」全局视觉主题：奶油白背景 + 深咖色文字 + 琥珀色曲线与重点强调
+ * 兼顾 320px 窄屏、超长饮品名自动折行、大字号弹性行高及底部安全区留白
+ */
+
+page {
+  --bg-cream: #FAF6F0;
+  --bg-card: #FFFDF9;
+  --bg-subtle: #F3ECE2;
+  --border-warm: #E9DFD3;
+  --text-espresso: #2C1A12;
+  --text-secondary: #6B5344;
+  --text-muted: #988274;
+  --amber-primary: #D97706;
+  --amber-deep: #B45309;
+  --amber-soft: #FEF3C7;
+  --danger-text: #A63A2B;
+  --danger-bg: #FDECE9;
+
+  background-color: #FAF6F0;
+  color: #2C1A12;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 28rpx;
+  line-height: 1.5;
+  box-sizing: border-box;
+}
+
+view,
+text,
+button,
+input,
+textarea,
+scroll-view {
+  box-sizing: border-box;
+}
+
+.page-shell {
+  min-height: 100vh;
+  padding: 24rpx 24rpx calc(36rpx + env(safe-area-inset-bottom));
+  background-color: #FAF6F0;
+}
+
+.card {
+  background-color: #FFFDF9;
+  border: 1rpx solid #E9DFD3;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 6rpx 20rpx rgba(44, 26, 18, 0.04);
+}
+
+/* 突出时间与毫克数的等宽数字样式 */
+.num-tabular {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+.mg-hero {
+  font-size: 72rpx;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #2C1A12;
+  font-variant-numeric: tabular-nums;
+}
+
+.mg-unit {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #6B5344;
+  margin-left: 8rpx;
+}
+
+/* 四类数据证据标签 + 自定义标签 */
+.evidence-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4rpx 14rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  font-weight: 600;
+  line-height: 1.35;
+  flex-shrink: 0;
+}
+
+.badge-official {
+  background-color: #E6F4EC;
+  color: #1B653E;
+}
+
+.badge-tested {
+  background-color: #E7EFF8;
+  color: #1F5288;
+}
+
+.badge-estimated {
+  background-color: #FEF3C7;
+  color: #92400E;
+}
+
+.badge-missing {
+  background-color: #EFEAE4;
+  color: #766458;
+  border: 1rpx dashed #C5B6AA;
+}
+
+.badge-custom {
+  background-color: #F2E9E1;
+  color: #5C4033;
+}
+
+/* 按钮体系 */
+.btn-amber {
+  background-color: #D97706;
+  color: #FFFDF9;
+  border-radius: 18rpx;
+  font-size: 28rpx;
+  font-weight: 600;
+  padding: 20rpx 28rpx;
+  border: none;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.btn-amber:active {
+  background-color: #B45309;
+}
+
+.btn-outline {
+  background-color: #FFFDF9;
+  color: #2C1A12;
+  border: 1rpx solid #D8C9B8;
+  border-radius: 18rpx;
+  font-size: 26rpx;
+  font-weight: 500;
+  padding: 18rpx 24rpx;
+  text-align: center;
+  line-height: 1.35;
+}
+
+.btn-outline:active {
+  background-color: #F3ECE2;
+}
+
+.btn-danger-ghost {
+  background-color: #FDECE9;
+  color: #A63A2B;
+  border: 1rpx solid #F5C8C0;
+  border-radius: 18rpx;
+  font-size: 26rpx;
+  font-weight: 600;
+  padding: 18rpx 24rpx;
+  text-align: center;
+}
+
+/* 长饮品名称安全换行防挤压 */
+.drink-title-wrap {
+  min-width: 0;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.muted-note {
+  font-size: 23rpx;
+  color: #8E7768;
+  line-height: 1.45;
+}

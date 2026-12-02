@@ -1,0 +1,285 @@
+{
+  "version": "2026.12.3",
+  "profiles": {
+    "luckin": {
+      "sourceId": "src_luckin_official_web",
+      "allowOfficial": true,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "IIAC金奖拼配",
+      "soeBean": "SOE耶加雪菲（小黑杯）",
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约480mL)", "volumeMl": 480, "shots": 2, "teaScale": 1.15 },
+        { "id": "xl", "cupSize": "超大杯(约640mL)", "volumeMl": 640, "shots": 3, "teaScale": 1.35 }
+      ]
+    },
+    "starbucks": {
+      "sourceId": "src_starbucks_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "经典意式浓缩",
+      "soeBean": "金烘浓缩",
+      "cups": [
+        { "id": "tall", "cupSize": "中杯(355mL)", "volumeMl": 355, "shots": 1, "americanoShots": 2, "teaScale": 1 },
+        { "id": "grande", "cupSize": "大杯(473mL)", "volumeMl": 473, "shots": 2, "americanoShots": 3, "teaScale": 1.25 },
+        { "id": "venti", "cupSize": "超大杯(592mL)", "volumeMl": 592, "shots": 2, "americanoShots": 4, "icedShots": 3, "teaScale": 1.45 }
+      ]
+    },
+    "cotti": {
+      "sourceId": "src_cotti_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "天狼星金奖深烘拼配",
+      "soeBean": "100%阿拉比卡铂金豆",
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约480mL)", "volumeMl": 480, "shots": 2, "teaScale": 1.15 },
+        { "id": "xl", "cupSize": "超大杯(约640mL)", "volumeMl": 640, "shots": 3, "teaScale": 1.35 }
+      ]
+    },
+    "manner": {
+      "sourceId": "src_manner_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "意式坚果拼配",
+      "soeBean": "SOE单一产地豆",
+      "cups": [
+        { "id": "small", "cupSize": "小杯(237mL)", "volumeMl": 237, "shots": 1, "americanoShots": 2, "teaScale": 0.85 },
+        { "id": "large", "cupSize": "大杯(355mL)", "volumeMl": 355, "shots": 2, "americanoShots": 2, "teaScale": 1 },
+        { "id": "xl", "cupSize": "超大杯(473mL)", "volumeMl": 473, "shots": 3, "americanoShots": 2, "teaScale": 1.25 }
+      ]
+    },
+    "mstand": {
+      "sourceId": "src_mstand_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "坚果黑巧意式拼配",
+      "soeBean": "花香果酸 SOE",
+      "cups": [
+        { "id": "reg", "cupSize": "标准杯(约360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 },
+        { "id": "xl", "cupSize": "大杯(约470mL)", "volumeMl": 470, "shots": 2, "teaScale": 1.2 }
+      ]
+    },
+    "peets": {
+      "sourceId": "src_peets_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "创世巨星深烘拼配",
+      "soeBean": "SOE 单一产地浓缩",
+      "cups": [
+        { "id": "med", "cupSize": "中杯(355mL)", "volumeMl": 355, "shots": 2, "teaScale": 1 },
+        { "id": "large", "cupSize": "大杯(473mL)", "volumeMl": 473, "shots": 2, "teaScale": 1.25 }
+      ]
+    },
+    "costa": {
+      "sourceId": "src_costa_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_mocha_italia_shot",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "摩卡意大利拼配",
+      "soeBean": null,
+      "cups": [
+        { "id": "medio", "cupSize": "中杯 Medio(360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 },
+        { "id": "massimo", "cupSize": "大杯 Massimo(480mL)", "volumeMl": 480, "shots": 3, "teaScale": 1.25 }
+      ]
+    },
+    "tims": {
+      "sourceId": "src_tims_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "100%阿拉比卡意式豆",
+      "soeBean": null,
+      "cups": [
+        { "id": "med", "cupSize": "中杯(约355mL)", "volumeMl": 355, "shots": 2, "teaScale": 1 },
+        { "id": "large", "cupSize": "大杯(约473mL)", "volumeMl": 473, "shots": 2, "teaScale": 1.25 }
+      ]
+    },
+    "mccafe": {
+      "sourceId": "src_mccafe_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "卢旺达/埃塞等四拼铂金豆",
+      "soeBean": null,
+      "cups": [
+        { "id": "med", "cupSize": "中杯(约360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 },
+        { "id": "large", "cupSize": "大杯(约480mL)", "volumeMl": 480, "shots": 3, "teaScale": 1.25 }
+      ]
+    },
+    "kcoffee": {
+      "sourceId": "src_kcoffee_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "100%阿拉比卡意式豆",
+      "soeBean": null,
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约450mL)", "volumeMl": 450, "shots": 2, "teaScale": 1.1 }
+      ]
+    },
+    "luckycup": {
+      "sourceId": "src_luckycup_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "经典意式拼配豆",
+      "soeBean": null,
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约480mL)", "volumeMl": 480, "shots": 2, "teaScale": 1.15 }
+      ]
+    },
+    "nowwa": {
+      "sourceId": "src_nowwa_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "IIAC金奖深烘拼配",
+      "soeBean": null,
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约480mL)", "volumeMl": 480, "shots": 2, "teaScale": 1.15 }
+      ]
+    },
+    "arabica": {
+      "sourceId": "src_arabica_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "% 综合拼配豆",
+      "soeBean": "SOE 单一产地豆",
+      "cups": [
+        { "id": "12oz", "cupSize": "12oz 大杯(约355mL)", "volumeMl": 355, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "lavazza": {
+      "sourceId": "src_lavazza_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_mocha_italia_shot",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "经典大地意式拼配",
+      "soeBean": "金牌100%阿拉比卡",
+      "cups": [
+        { "id": "reg", "cupSize": "标准杯(约360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "seesaw": {
+      "sourceId": "src_seesaw_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "长颈鹿/斑马精品拼配",
+      "soeBean": "SOE 单一产地豆",
+      "cups": [
+        { "id": "reg", "cupSize": "标准杯(约360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "grid": {
+      "sourceId": "src_grid_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "SOE 单一产地浓缩",
+      "soeBean": null,
+      "cups": [
+        { "id": "reg", "cupSize": "标准杯(360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "parcafe": {
+      "sourceId": "src_parcafe_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "100%阿拉比卡豆",
+      "soeBean": null,
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "convenience": {
+      "sourceId": "src_convenience_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "现磨阿拉比卡拼配",
+      "soeBean": null,
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约360mL)", "volumeMl": 360, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "chagee": {
+      "sourceId": "src_chagee_official_calc",
+      "allowOfficial": true,
+      "isTeaPrimary": true,
+      "defaultBean": "原叶鲜萃茶汤",
+      "cups": [
+        { "id": "med", "cupSize": "中杯(约470mL)", "volumeMl": 470, "shots": 2, "teaScale": 1 },
+        { "id": "large", "cupSize": "大杯(约650mL)", "volumeMl": 650, "shots": 2, "teaScale": 1.25 }
+      ]
+    },
+    "heytea": {
+      "sourceId": "src_heytea_official_light",
+      "allowOfficial": true,
+      "isTeaPrimary": true,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "defaultBean": "原叶定制茶底",
+      "cups": [
+        { "id": "reg", "cupSize": "标准杯(约500mL)", "volumeMl": 500, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "nayuki": {
+      "sourceId": "src_nayuki_cn_menu",
+      "allowOfficial": false,
+      "isTeaPrimary": true,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "defaultBean": "原叶鲜泡茶底",
+      "cups": [
+        { "id": "reg", "cupSize": "标准大杯(约500mL)", "volumeMl": 500, "shots": 2, "teaScale": 1 }
+      ]
+    },
+    "goodme": {
+      "sourceId": "src_goodme_cn_menu",
+      "allowOfficial": false,
+      "isTeaPrimary": true,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "defaultBean": "原叶茶底 / 现磨意式豆",
+      "cups": [
+        { "id": "med", "cupSize": "中杯(约500mL)", "volumeMl": 500, "shots": 2, "teaScale": 1 },
+        { "id": "large", "cupSize": "大杯(约660mL)", "volumeMl": 660, "shots": 2, "teaScale": 1.25 }
+      ]
+    },
+    "chapanda": {
+      "sourceId": "src_chapanda_cn_menu",
+      "allowOfficial": false,
+      "isTeaPrimary": true,
+      "defaultBean": "原叶鲜萃茶底",
+      "cups": [
+        { "id": "med", "cupSize": "中杯(约500mL)", "volumeMl": 500, "shots": 2, "teaScale": 1 },
+        { "id": "large", "cupSize": "大杯(约660mL)", "volumeMl": 660, "shots": 2, "teaScale": 1.25 }
+      ]
+    },
+    "alittle": {
+      "sourceId": "src_alittle_cn_menu",
+      "allowOfficial": false,
+      "isTeaPrimary": true,
+      "defaultBean": "现泡原叶茶汤",
+      "cups": [
+        { "id": "med", "cupSize": "中杯(约500mL)", "volumeMl": 500, "shots": 2, "teaScale": 1 },
+        { "id": "large", "cupSize": "大杯(约660mL)", "volumeMl": 660, "shots": 2, "teaScale": 1.3 }
+      ]
+    },
+    "mixue": {
+      "sourceId": "src_mixue_cn_menu",
+      "allowOfficial": false,
+      "isTeaPrimary": true,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "defaultBean": "原叶茶汤 / 现磨咖啡豆",
+      "cups": [
+        { "id": "large", "cupSize": "大杯(约500mL)", "volumeMl": 500, "shots": 2, "teaScale": 1 }
+      ]
+    }
+  }
+}

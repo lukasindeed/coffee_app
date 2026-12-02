@@ -1,0 +1,475 @@
+{
+  "brandId": "homemade",
+  "brandGroup": "packaged_homemade",
+  "brandName": "手冲与自制基准",
+  "brandNameEn": "Pour-over & Homemade",
+  "aliases": [
+    "自制咖啡",
+    "手冲",
+    "v60",
+    "挂耳",
+    "摩卡壶",
+    "法压壶",
+    "自制冷萃",
+    "半自动意式"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 USDA FoodData Central、EFSA (2015) 与 SCA 金杯萃取标准整理，供居家/办公室自冲 V60 手冲、挂耳包、半自动咖啡机、摩卡壶、法压壶及自制冷萃直接选用。",
+  "unverifiedMenuScope": "不同烘焙度与研磨粗细会产生合理波动，均已体现在参考区间中。",
+  "products": [
+    {
+      "productId": "home_pour_over_v60",
+      "productName": "手冲单品咖啡 (V60 / 滤杯)",
+      "productNameEn": "Pour-Over Filter Coffee (15g / 20g)",
+      "aliases": [
+        "自制手冲",
+        "v60手冲",
+        "手冲黑咖"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "home_v60_15g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单人壶(15g粉 / 约225mL)",
+            "volumeMl": 225,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡单品熟豆(1:15粉水比)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            120,
+            180
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_usda_fdc_coffee",
+            "applicableSpec": "15g 研磨咖啡粉标准手冲",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 15,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "15g 阿拉比卡豆手冲释放约 15 × 10 mg = 150 mg（区间 120–180 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "home_v60_20g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "分享壶(20g粉 / 约300mL)",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡单品熟豆(1:15粉水比)",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 200,
+          "caffeineRangeMg": [
+            160,
+            240
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_usda_fdc_coffee",
+            "applicableSpec": "20g 研磨咖啡粉手冲整壶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 20,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "20g 阿拉比卡豆手冲释放约 200 mg（区间 160–240 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "home_drip_bag_10g",
+      "productName": "通用挂耳手冲咖啡包 (10g)",
+      "productNameEn": "Standard Drip Coffee Bag (10g)",
+      "aliases": [
+        "自冲挂耳",
+        "办公室挂耳",
+        "10g挂耳"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "home_drip_bag_10g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准挂耳包(10g粉)",
+            "volumeMl": 160,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡挂耳粉",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 100,
+          "caffeineRangeMg": [
+            80,
+            120
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_usda_fdc_coffee",
+            "applicableSpec": "10g 挂耳包热冲 150–180mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 10,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "10g 挂耳粉释放约 100 mg（区间 80–120 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "home_drip_bag_12g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大粉量挂耳包(12g粉)",
+            "volumeMl": 180,
+            "temperature": "hot",
+            "beanOption": "12g 加量装挂耳粉",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 120,
+          "caffeineRangeMg": [
+            96,
+            144
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_usda_fdc_coffee",
+            "applicableSpec": "12g 加量装挂耳包热冲",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 12,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "12g 挂耳粉释放约 120 mg（区间 96–144 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "home_semi_auto_espresso",
+      "productName": "家用半自动意式机自萃（美式/拿铁基底）",
+      "productNameEn": "Home Espresso Machine (Single / Double Basket)",
+      "aliases": [
+        "自制拿铁",
+        "自制美式",
+        "18g双份粉碗"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "home_espresso_double_18g",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "双份粉碗(18g粉 -> 36g液)",
+            "volumeMl": 40,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡意式豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_efsa_caffeine_2015",
+            "applicableSpec": "58mm 标准 18g 双份粉碗萃取（兑水或兑奶咖啡因总量不变）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准双份粉碗萃取约 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "home_espresso_single_9g",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单份粉碗(9g粉 -> 18g液)",
+            "volumeMl": 25,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡意式豆",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_efsa_caffeine_2015",
+            "applicableSpec": "单份浓缩萃取",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "单份浓缩萃取约 75 mg（区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "home_moka_pot",
+      "productName": "摩卡壶自煮咖啡（比乐蒂双阀/普通摩卡壶）",
+      "productNameEn": "Moka Pot Stovetop Coffee",
+      "aliases": [
+        "摩卡壶",
+        "比乐蒂",
+        "bialetti"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "home_moka_pot_2cup",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "2人份壶(约12–14g粉)",
+            "volumeMl": 90,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡中深烘细粉",
+            "isDecaf": false,
+            "shotCount": 1.8
+          },
+          "caffeineMg": 135,
+          "caffeineRangeMg": [
+            112,
+            158
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_efsa_caffeine_2015",
+            "applicableSpec": "比乐蒂 2份双阀壶装粉约 13g 全壶饮用",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1.8,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "2人份摩卡壶单人喝完约相当于 1.8 份浓缩，估算 135 mg（区间 112–158 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "home_moka_pot_3cup",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "3人份壶(约18g粉)",
+            "volumeMl": 130,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡中深烘细粉",
+            "isDecaf": false,
+            "shotCount": 2.4
+          },
+          "caffeineMg": 180,
+          "caffeineRangeMg": [
+            149,
+            211
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_efsa_caffeine_2015",
+            "applicableSpec": "3份摩卡壶装粉约 18g 高温蒸汽全萃",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2.4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "3人份摩卡壶高温长萃释放较高，整壶估算 180 mg（区间 149–211 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "home_cold_brew_diy",
+      "productName": "居家冷藏自制冷萃黑咖",
+      "productNameEn": "Homemade Cold Brew (1:12 Steeped)",
+      "aliases": [
+        "自制冷萃",
+        "冷泡咖啡"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "home_cold_brew_200ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单杯净液(200mL)",
+            "volumeMl": 200,
+            "temperature": "cold_brew",
+            "beanOption": "1:12 粉水比冷藏浸泡 12–16 小时滤出净液",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 124,
+          "caffeineRangeMg": [
+            96,
+            156
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_usda_fdc_coffee",
+            "applicableSpec": "200mL 去冰纯冷萃液",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "200mL 自制冷萃净液估算 2 × 62 mg = 124 mg（区间 96–156 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "home_matcha_whisked",
+      "productName": "自制现刷纯抹茶 / 抹茶拿铁 (3g粉)",
+      "productNameEn": "Homemade Whisked Matcha (3g)",
+      "aliases": [
+        "自制抹茶",
+        "五十铃抹茶",
+        "青岚抹茶"
+      ],
+      "category": "matcha_drink",
+      "caffeineSources": [
+        "matcha"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "home_matcha_3g_bowl",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准茶杓2勺(约3g纯粉)",
+            "volumeMl": 200,
+            "temperature": "hot",
+            "beanOption": "纯碾茶抹茶粉（无糖）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 90,
+          "caffeineRangeMg": [
+            72,
+            108
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_usda_fdc_coffee",
+            "applicableSpec": "3g 纯抹茶粉点茶或兑牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 3,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "3g 纯抹茶粉整粉摄入，含咖啡因约 3 × 30 mg = 90 mg（区间 72–108 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

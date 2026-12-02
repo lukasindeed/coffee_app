@@ -1,0 +1,330 @@
+{
+  "brandId": "goodme",
+  "brandGroup": "fresh_tea",
+  "brandName": "古茗",
+  "brandNameEn": "GoodMe",
+  "aliases": [
+    "goodme",
+    "guming",
+    "古茗茶饮",
+    "古茗咖啡"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于古茗茶饮公开菜单核实，涵盖云岭茉莉白、龙井香轻乳茶、超A芝士葡萄、百香双重柠以及古茗现磨生椰拿铁与大橘美式。",
+  "unverifiedMenuScope": "纯牛奶麻薯等无茶无咖甜品饮未纳入。",
+  "products": [
+    {
+      "productId": "goodme_yunling_jasmine",
+      "productName": "云岭茉莉白 / 茉莉轻乳茶",
+      "productNameEn": "Yunling Jasmine White Light Milk Tea",
+      "aliases": [
+        "古茗云岭茉莉白",
+        "古茗轻乳茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "goodme_jasmine_milk_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "双窨茉莉绿茶/白茶拼配原叶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 92,
+          "caffeineRangeMg": [
+            72,
+            118
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_goodme_cn_menu",
+            "applicableSpec": "500mL 冰 / 原叶鲜萃轻乳茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "原叶茉莉茶底轻乳茶估算 92 mg（区间 72–118 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "goodme_yunling_jasmine_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "双窨茉莉绿茶/白茶拼配原叶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 106,
+          "caffeineRangeMg": [
+            83,
+            136
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_goodme_cn_menu",
+            "applicableSpec": "大杯(500mL)(约500mL) / 热 / 双窨茉莉绿茶/白茶拼配原叶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.15,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯(500mL)热饮按茶底/抹茶实际投料比例估算 106 mg（区间 83–136 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "goodme_longjing_milk_tea",
+      "productName": "龙井香青团 / 乌龙鲜奶茶",
+      "productNameEn": "Longjing / Oolong Fresh Milk Tea",
+      "aliases": [
+        "古茗龙井奶茶",
+        "古茗大叔奶茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "goodme_oolong_milk_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "浓香乌龙/红茶拼配茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 121,
+          "caffeineRangeMg": [
+            92,
+            155
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_goodme_cn_menu",
+            "applicableSpec": "500mL 冰 / 浓茶底奶茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.05,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "浓萃乌龙奶茶底估算 121 mg（区间 92–155 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "goodme_longjing_milk_tea_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "浓香乌龙/红茶拼配茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 139,
+          "caffeineRangeMg": [
+            106,
+            179
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_goodme_cn_menu",
+            "applicableSpec": "大杯(500mL)(约500mL) / 热 / 浓香乌龙/红茶拼配茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1.21,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯(500mL)热饮按茶底/抹茶实际投料比例估算 139 mg（区间 106–179 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "goodme_cheese_grape_passion",
+      "productName": "超A芝士葡萄 / 百香双重柠",
+      "productNameEn": "Cheese Grape / Passion Fruit Double Lemon Tea",
+      "aliases": [
+        "超a芝士葡萄",
+        "百香双重柠",
+        "一杯满百香"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "goodme_fruit_tea_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500–650mL)",
+            "volumeMl": 550,
+            "temperature": "iced",
+            "beanOption": "茉莉毛尖绿茶果茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 46,
+          "caffeineRangeMg": [
+            29,
+            68
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_goodme_cn_menu",
+            "applicableSpec": "鲜果与绿茶汤调制标准杯",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fruit_tea_light_base_cup",
+                  "quantity": 1.1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "鲜果绿茶汤基底估算 46 mg（区间 29–68 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "goodme_coconut_latte_orange_americano",
+      "productName": "古茗·闪萃生椰拿铁 / 大橘美式",
+      "productNameEn": "GoodMe Coconut Latte / Tangerine Americano",
+      "aliases": [
+        "古茗生椰拿铁",
+        "古茗大橘美式",
+        "古茗冰美式"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "goodme_coffee_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "IIAC金奖意式浓缩双份",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_goodme_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 双份高压现萃意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "古茗现磨咖啡线标准大杯含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "goodme_coconut_latte_orange_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "IIAC金奖意式浓缩双份",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_goodme_cn_menu",
+            "applicableSpec": "大杯(500mL)(约500mL) / 热 / IIAC金奖意式浓缩双份",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(500mL)热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

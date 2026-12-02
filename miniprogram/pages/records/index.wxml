@@ -1,0 +1,107 @@
+<view class="page-shell">
+  <!-- 日期切换顶栏 -->
+  <view class="card date-nav-card">
+    <view class="date-nav-row num-tabular">
+      <view class="nav-arrow" bindtap="onPrevDay">◀ 前一天</view>
+      <picker mode="date" value="{{selectedDate}}" bindchange="onPickDate">
+        <view class="date-center">
+          <text class="date-text">{{selectedDate}}</text>
+          <text class="today-badge" wx:if="{{isToday}}">今日</text>
+        </view>
+      </picker>
+      <view class="nav-arrow" bindtap="onNextDay">后一天 ▶</view>
+    </view>
+
+    <view class="back-today-row" wx:if="{{!isToday}}">
+      <view class="back-today-pill" bindtap="onBackToday">回到今天（{{todayDate}}）</view>
+    </view>
+
+    <view class="day-stats-row num-tabular">
+      <view class="stat-item">
+        <text class="stat-label">当日摄入合计：</text>
+        <text class="stat-strong">{{dayTotalMg}} mg</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-label">已计入 {{countedCount}} 条</text>
+        <text class="stat-uncounted" wx:if="{{uncountedCount > 0}}"> · 未计入估算 {{uncountedCount}} 条</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 新增与补记操作条 -->
+  <view class="action-bar-row">
+    <button class="btn-amber action-btn-main" bindtap="goCatalogToPick">
+      ＋ 从咖啡库{{isToday ? '新增' : '补记'}}
+    </button>
+    <button class="btn-outline action-btn-sub" bindtap="openCustomBackfill">
+      自定义{{isToday ? '记录' : '补记'}}
+    </button>
+  </view>
+
+  <!-- 记录明细卡片列表 -->
+  <block wx:if="{{records.length > 0}}">
+    <view wx:for="{{records}}" wx:key="id" class="card record-card">
+      <view class="rec-top">
+        <view class="rec-time-pill num-tabular">{{item.timeText}}</view>
+        <view class="evidence-badge badge-{{item.evidenceType}}">
+          {{item.snapshot.evidenceLabel || '已记录'}}
+        </view>
+        <view class="rec-mg-box num-tabular">
+          <block wx:if="{{item.countedInEstimate}}">
+            <text class="rec-mg-num">{{item.caffeineMg}}</text>
+            <text class="rec-mg-unit">mg</text>
+          </block>
+          <block wx:else>
+            <text class="rec-uncounted-tag">未计入估算</text>
+          </block>
+        </view>
+      </view>
+
+      <view class="rec-title drink-title-wrap">
+        <text class="rec-brand">{{item.snapshot.brandName}}</text>
+        <text class="rec-product">{{item.snapshot.productName}}</text>
+      </view>
+
+      <view class="rec-spec num-tabular">
+        规格快照：{{item.snapshot.cupSize}} · {{item.snapshot.temperatureLabel || '标准'}} · {{item.snapshot.beanOption}}
+        <text wx:if="{{item.snapshot.shotCount}}"> · {{item.snapshot.shotCount}}份浓缩</text>
+      </view>
+
+      <view class="rec-portion num-tabular">
+        饮用份量：{{item.servings}} 份 × {{item.ratioPercent}}% 杯量
+        <text wx:if="{{item.caffeineRangeMg}}">（区间 {{item.caffeineRangeMg[0]}}–{{item.caffeineRangeMg[1]}} mg）</text>
+      </view>
+
+      <view class="rec-note" wx:if="{{item.note}}">备注：{{item.note}}</view>
+
+      <view class="rec-actions">
+        <view class="rec-act-btn primary" data-idx="{{index}}" bindtap="onRepeatSame">
+          再次记录同款
+        </view>
+        <view class="rec-act-btn" data-idx="{{index}}" bindtap="onEditRecord">
+          编辑
+        </view>
+        <view class="rec-act-btn danger" data-id="{{item.id}}" bindtap="onDeleteRecord">
+          删除
+        </view>
+      </view>
+    </view>
+  </block>
+
+  <view wx:else class="card empty-state-card">
+    <view class="empty-title">{{selectedDate}} 暂无饮用记录</view>
+    <view class="empty-desc">
+      支持补记历史任意时刻饮用过的咖啡，跨午夜残留会自动叠加进后续代谢曲线。
+    </view>
+  </view>
+
+  <intake-editor
+    visible="{{editorVisible}}"
+    mode="{{editorMode}}"
+    presetSnapshot="{{editorPresetSnapshot}}"
+    editingRecord="{{editingRecord}}"
+    defaultDateStr="{{selectedDate}}"
+    bind:close="closeEditor"
+    bind:submit="onSubmitEditor"
+  />
+</view>

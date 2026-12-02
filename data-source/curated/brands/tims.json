@@ -1,0 +1,968 @@
+{
+  "brandId": "tims",
+  "brandName": "Tims 天好咖啡",
+  "brandNameEn": "Tims China",
+  "aliases": [
+    "tims",
+    "天好咖啡",
+    "tim hortons"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 Tims 天好咖啡中国官网（timschina.com）公开菜单核实，涵盖招牌现磨滴滤鲜萃黑咖、经典意式美式/拿铁、生椰/燕麦奶铁、浓醇摩卡及冷萃系列。",
+  "unverifiedMenuScope": "Tims 中国小程序限定天乐雪（Iced Capp）冷冻咖啡沙冰基底及季节暖食套餐联名特饮未公开中国本土配方克重；绝不直接套用加拿大 Tim Hortons 营养表。",
+  "products": [
+    {
+      "productId": "tims_brewed_coffee",
+      "productName": "鲜萃黑咖",
+      "productNameEn": "Original Blend Brewed Coffee",
+      "aliases": [
+        "农夫鲜萃",
+        "鲜萃咖啡",
+        "滴滤黑咖",
+        "daily brew"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_brewed_regular_hot_arabica",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(约300mL)",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 135,
+          "caffeineRangeMg": [
+            108,
+            165
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "标准杯热饮(约300mL纯滴滤黑咖液，无冰稀释)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 3,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "整杯为纯滴滤鲜萃咖啡液（3 × 45 mg/100mL = 135 mg，区间 108–165 mg；滴滤液不同于意式浓缩兑水）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_brewed_large_hot_arabica",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约420mL)",
+            "volumeMl": 420,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 189,
+          "caffeineRangeMg": [
+            151,
+            231
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯热饮(约420mL纯滴滤黑咖液，无冰稀释)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 4.2,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "整杯为 420mL 纯滴滤鲜萃咖啡液（4.2 × 45 mg/100mL = 189 mg，区间 151–231 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_brewed_large_iced_arabica",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 126,
+          "caffeineRangeMg": [
+            101,
+            154
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 急冷冰鲜萃（扣除冰量后纯滴滤净液约 280mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 2.8,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "大杯冰鲜萃扣除冰块后约含 280mL 纯滴滤液（2.8 × 45 mg = 126 mg，区间 101–154 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_americano",
+      "productName": "经典美式",
+      "productNameEn": "Americano",
+      "aliases": [
+        "tims美式",
+        "冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_americano_regular_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 400,
+            "temperature": "iced",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "Tims 标准杯美式采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，Tims在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_americano_regular_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "Tims 标准杯热美式采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_latte",
+      "productName": "经典拿铁",
+      "productNameEn": "Caffè Latte",
+      "aliases": [
+        "tims拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_latte_regular_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 400,
+            "temperature": "iced",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份意式浓缩 + 牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌均值参照，Tims在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_latte_regular_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份意式浓缩 + 牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热拿铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_coconut_naitie",
+      "productName": "生椰奶铁",
+      "productNameEn": "Coconut Milk Coffee",
+      "aliases": [
+        "tims生椰",
+        "生椰拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_coconut_naitie_large_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 双份意式浓缩 + 生椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "生椰奶铁采用 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_coconut_naitie_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / 意式浓缩拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_mocha",
+      "productName": "浓醇摩卡",
+      "productNameEn": "Mocha",
+      "aliases": [
+        "tims摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_mocha_regular_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份浓缩 + 摩卡可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份浓缩（150 mg）+ 摩卡可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 400,
+            "temperature": "iced",
+            "beanOption": "意式浓缩拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "标准杯(约400mL) / 冰 / 意式浓缩拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_coconut_cold_brew",
+      "productName": "生椰冷萃",
+      "productNameEn": "Coconut Cold Brew",
+      "aliases": [
+        "tims冷萃"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_coconut_cold_brew_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "16小时慢萃冷萃豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 124,
+          "caffeineRangeMg": [
+            96,
+            156
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 冷萃加冰及生椰乳（冷萃净液约 200mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "生椰冷萃由约 200mL 慢萃冷萃净液搭配生椰乳与冰块调制（2 × 62 mg = 124 mg，区间 96–156 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_double_double_brewed",
+      "productName": "经典农夫鲜萃奶咖",
+      "productNameEn": "Original Double Double Brewed Coffee",
+      "aliases": [
+        "双份奶糖鲜萃",
+        "double double",
+        "鲜萃拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_double_double_regular_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 131,
+          "caffeineRangeMg": [
+            104,
+            160
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "中杯(355mL) / 热 / 约290mL滴滤鲜萃液 + 双份奶与糖",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 2.9,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "扣除双份奶量后约含 290mL 鲜萃滴滤液（2.9 × 45 mg = 131 mg，区间 104–160 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_double_double_brewed_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 131,
+          "caffeineRangeMg": [
+            104,
+            160
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "中杯(约355mL) / 冰 / 100%阿拉比卡滴滤豆",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 2.9,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "中杯冰饮与同规格采用相同浓缩基底，估算 131 mg（区间 104–160 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_oat_naitie",
+      "productName": "燕麦奶铁",
+      "productNameEn": "Oat Milk Latte",
+      "aliases": [
+        "tims燕麦拿铁",
+        "天好燕麦奶铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_oat_naitie_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "意式深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_oat_naitie_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "意式深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 热 / 意式深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_buffalo_milk_naitie",
+      "productName": "水牛乳奶铁",
+      "productNameEn": "Buffalo Milk Latte",
+      "aliases": [
+        "tims水牛乳拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_buffalo_naitie_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "意式深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯 / 热 / 水牛乳 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "tims_buffalo_milk_naitie_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "意式深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯(约473mL) / 冰 / 意式深烘拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_orange_americano",
+      "productName": "橙C冰萃美式",
+      "productNameEn": "Orange C Americano",
+      "aliases": [
+        "tims橙C美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_orange_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "意式深烘拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 鲜橙汁 + 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_pure_cold_brew",
+      "productName": "纯粹冷萃黑咖",
+      "productNameEn": "16H Pure Cold Brew",
+      "aliases": [
+        "tims冷萃"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_pure_cold_brew_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "16小时慢萃冷萃豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 186,
+          "caffeineRangeMg": [
+            144,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "大杯(473mL) / 去冰净液约 300mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 3,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "16小时慢萃冷萃黑咖净液约 300mL（3 × 62 mg = 186 mg，区间 144–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tims_iced_capp",
+      "productName": "经典天乐雪咖啡冰沙",
+      "productNameEn": "Original Iced Capp",
+      "aliases": [
+        "天乐雪",
+        "iced capp",
+        "tims沙冰"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "blended_base"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tims_iced_capp_regular_blended",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 355,
+            "temperature": "blended",
+            "beanOption": "天乐雪咖啡冰沙基底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 85,
+          "caffeineRangeMg": [
+            65,
+            110
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_tims_cn_menu",
+            "applicableSpec": "中杯(355mL) / 咖啡沙冰基底调制",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "frappe_roast_coffee_base_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "天乐雪咖啡冰沙按 1 标准份沙冰咖啡液基底估算 85 mg（区间 65–110 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "饮用记录",
+  "usingComponents": {
+    "intake-editor": "../../components/intake-editor/index"
+  }
+}

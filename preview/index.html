@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>咖啡余量 — 微信小程序本地预览模拟器</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <!-- 顶部模拟器调试条（窄屏视口下自动紧凑折叠，不影响手机画面测量） -->
+  <div class="sim-toolbar" id="simToolbar">
+    <div class="sim-brand">☕ 咖啡余量 · 小程序本地预览台</div>
+    <div class="sim-controls">
+      <button type="button" class="sim-chip active" data-vp="375">常规屏 375px</button>
+      <button type="button" class="sim-chip" data-vp="320">窄屏 320px</button>
+      <button type="button" class="sim-chip" id="btnLargeFont">大字号模式</button>
+      <button type="button" class="sim-chip active" id="btnSafeArea">底部安全区</button>
+      <span class="net-indicator" id="netIndicator">● 本机离线就绪</span>
+    </div>
+  </div>
+
+  <!-- 微信小程序壳体容器 -->
+  <div class="device-stage">
+    <div class="device-frame safe-area-on" id="deviceFrame" data-vp="375">
+      <!-- 微信顶部导航与胶囊栏 -->
+      <header class="wx-navbar">
+        <div class="wx-nav-title" id="wxNavTitle">咖啡余量</div>
+        <div class="wx-capsule" aria-hidden="true">
+          <span class="cap-dots">•••</span>
+          <span class="cap-sep"></span>
+          <span class="cap-ring">◎</span>
+        </div>
+      </header>
+
+      <!-- 页面滚动视口 -->
+      <main class="wx-page-scroll" id="wxPageScroll">
+        <div id="pageRoot" class="page-root"></div>
+      </main>
+
+      <!-- 底部四栏原生风格 TabBar -->
+      <nav class="wx-tabbar" id="wxTabBar">
+        <button type="button" class="wx-tab active" data-tab="today">
+          <img src="/assets/tabs/today-active.png" data-icon="today" alt="" class="wx-tab-icon" />
+          <span>今日</span>
+        </button>
+        <button type="button" class="wx-tab" data-tab="records">
+          <img src="/assets/tabs/records.png" data-icon="records" alt="" class="wx-tab-icon" />
+          <span>记录</span>
+        </button>
+        <button type="button" class="wx-tab" data-tab="catalog">
+          <img src="/assets/tabs/catalog.png" data-icon="catalog" alt="" class="wx-tab-icon" />
+          <span>咖啡库</span>
+        </button>
+        <button type="button" class="wx-tab" data-tab="mine">
+          <img src="/assets/tabs/mine.png" data-icon="mine" alt="" class="wx-tab-icon" />
+          <span>我的</span>
+        </button>
+      </nav>
+      <div class="ios-home-bar" id="iosHomeBar"></div>
+
+      <!-- 抽屉与弹窗挂载层 -->
+      <div id="modalRoot"></div>
+      <!-- 轻提示 Toast -->
+      <div id="toastEl" class="wx-toast" hidden></div>
+    </div>
+  </div>
+
+  <script src="/bundle.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

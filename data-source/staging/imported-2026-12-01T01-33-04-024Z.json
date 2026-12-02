@@ -1,0 +1,28 @@
+[
+  {
+    "variantId": "luckin_americano_large_iced_blend_2shot",
+    "brandId": "luckin",
+    "productName": "标准美式",
+    "cupSize": "大杯",
+    "temperature": "iced",
+    "beanOption": "IIAC金奖拼配",
+    "shotCount": 2,
+    "caffeineMg": 164,
+    "evidenceType": "official",
+    "sourceId": "src_luckin_official_web",
+    "applicableSpec": "大杯冰标准双份浓缩"
+  },
+  {
+    "variantId": "luckin_new_osmanthus_americano_large_iced",
+    "brandId": "luckin",
+    "productName": "桂花美式（候选新品）",
+    "cupSize": "大杯",
+    "temperature": "iced",
+    "beanOption": "IIAC金奖拼配",
+    "shotCount": 2,
+    "caffeineMg": 150,
+    "evidenceType": "estimated",
+    "sourceId": "src_luckin_official_web",
+    "applicableSpec": "大杯冰双份浓缩候选"
+  }
+]

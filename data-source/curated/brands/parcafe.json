@@ -1,0 +1,584 @@
+{
+  "brandId": "parcafe",
+  "brandGroup": "boutique_convenience",
+  "brandName": "全家湃客咖啡",
+  "brandNameEn": "FamilyMart Parcafe",
+  "aliases": [
+    "全家",
+    "湃客",
+    "湃客咖啡",
+    "familymart",
+    "parcafe"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于全家便利店 Parcafe 湃客咖啡中国大陆门店现磨菜单核实，覆盖冰/热美式、特浓美式、拿铁、厚椰拿铁、燕麦拿铁及欧盟脱因低因系列。",
+  "unverifiedMenuScope": "部分季节限定联名风味奶盖款未单独拆分。",
+  "products": [
+    {
+      "productId": "parcafe_americano",
+      "productName": "湃客经典美式",
+      "productNameEn": "Parcafe Americano",
+      "aliases": [
+        "全家美式",
+        "湃客冰美式",
+        "全家冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "parcafe_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 双份浓缩标准出品",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "全家大杯冰美式标配 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_americano_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(400mL)",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 热 / 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_americano_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "欧盟标准低因豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 双份低因浓缩（<40mg/杯）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份低因浓缩残留估算 12 mg（区间 6–24 mg，符合其低因标准）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_americano_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(400mL)",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "欧盟标准低因豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯(400mL)(约400mL) / 热 / 欧盟标准低因豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(400mL)热湃客经典美式切换「欧盟标准低因豆」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "parcafe_extra_americano",
+      "productName": "湃客特浓美式",
+      "productNameEn": "Extra Strong Americano",
+      "aliases": [
+        "全家加浓美式",
+        "湃客浓美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "parcafe_extra_americano_large_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 3份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "特浓美式按 3 份浓缩估算 225 mg（区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_extra_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯(480mL)(约480mL) / 热 / 100%阿拉比卡金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(480mL)热饮与同规格采用相同浓缩基底，估算 225 mg（区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "parcafe_latte",
+      "productName": "湃客经典拿铁",
+      "productNameEn": "Parcafe Latte",
+      "aliases": [
+        "全家拿铁",
+        "湃客冰拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "parcafe_latte_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(400mL)",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 热 / 鲜牛奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 鲜牛奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(400mL)",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "欧盟标准低因豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 热 / 双份低因浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "低因拿铁残留估算 12 mg（区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_latte_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "欧盟标准低因豆",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯(480mL)(约480mL) / 冰 / 欧盟标准低因豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(480mL)冰湃客经典拿铁切换「欧盟标准低因豆」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "parcafe_coconut_latte",
+      "productName": "湃客厚椰拿铁",
+      "productNameEn": "Coconut Latte",
+      "aliases": [
+        "全家生椰拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "parcafe_coconut_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 厚椰乳 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_coconut_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯(480mL)(约480mL) / 热 / 100%阿拉比卡金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(480mL)热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "parcafe_oat_latte",
+      "productName": "湃客燕麦拿铁",
+      "productNameEn": "Oat Latte",
+      "aliases": [
+        "全家燕麦拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "parcafe_oat_latte_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(400mL)",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯 / 热 / 燕麦奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "parcafe_oat_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(400mL)",
+            "volumeMl": 400,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_parcafe_cn_menu",
+            "applicableSpec": "大杯(400mL)(约400mL) / 冰 / 100%阿拉比卡金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(400mL)冰饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

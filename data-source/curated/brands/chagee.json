@@ -1,0 +1,688 @@
+{
+  "brandId": "chagee",
+  "brandGroup": "fresh_tea",
+  "brandName": "霸王茶姬",
+  "brandNameEn": "CHAGEE",
+  "aliases": [
+    "chagee",
+    "霸王",
+    "茶姬",
+    "bawangchaji",
+    "bwcj"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于霸王茶姬官方小程序「健康计算器」与产品身份证咖啡因公示核实，覆盖伯牙绝弦、轻因·伯牙绝弦、万里木兰、桂馥兰香、花田乌龙、青青糯山、醒时春山及去云南·玫瑰普洱（中杯约470mL / 大杯约650mL）。",
+  "unverifiedMenuScope": "不含茶叶的无咖啡因纯果饮未纳入；定制去冰或高温长泡可能使单杯咖啡因上浮约 10%–15%。",
+  "products": [
+    {
+      "productId": "chagee_boya_juexian",
+      "productName": "伯牙绝弦",
+      "productNameEn": "Jasmine Green Milk Tea (Boya Juexian)",
+      "aliases": [
+        "霸王茶姬伯牙绝弦",
+        "茉莉雪芽鲜奶茶",
+        "byjx"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_boya_large_iced_official",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "茉莉雪芽原叶茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 117,
+          "caffeineRangeMg": [
+            105,
+            138
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 标准冰 / 不另外加糖（官方2星中等咖啡因档）",
+            "rawValue": 117.2,
+            "rawUnit": "mg/杯",
+            "conversionNote": "霸王茶姬官方健康计算器与产品身份证披露大杯标准冰伯牙绝弦约 117.2 mg/杯（取整 117 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_boya_medium_iced_official",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(约470mL)",
+            "volumeMl": 470,
+            "temperature": "iced",
+            "beanOption": "茉莉雪芽原叶茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 103,
+          "caffeineRangeMg": [
+            90,
+            118
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "中杯 / 标准冰 / 不另外加糖",
+            "rawValue": 103,
+            "rawUnit": "mg/杯",
+            "conversionNote": "霸王茶姬官方健康计算器中杯伯牙绝弦参考值约 103 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_boya_large_hot_est",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约580mL)",
+            "volumeMl": 580,
+            "temperature": "hot",
+            "beanOption": "茉莉雪芽原叶茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 133,
+          "caffeineRangeMg": [
+            104,
+            171
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 热饮（无冰块稀释，茶汤净量高于标准冰）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.45,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯热饮无冰块占容，茉莉雪芽茶汤净液约 1.45 标准份，估算 133 mg（区间 104–171 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chagee_boya_light_caffeine",
+      "productName": "轻因·伯牙绝弦",
+      "productNameEn": "Light Caffeine Boya Juexian",
+      "aliases": [
+        "低因伯牙绝弦",
+        "轻因茉莉雪芽",
+        "qybyjx"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_boya_light_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "超临界脱因/控因茉莉雪芽茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 54,
+          "caffeineRangeMg": [
+            45,
+            65
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 标准冰 / 轻因系列（官方1星 ≤100mg 档，较常规款降约 50%）",
+            "rawValue": 54,
+            "rawUnit": "mg/杯",
+            "conversionNote": "霸王茶姬官方公示轻因·伯牙绝弦较常规款降低约 50% 咖啡因，大杯约 53–55 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_boya_light_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(约470mL)",
+            "volumeMl": 470,
+            "temperature": "iced",
+            "beanOption": "控因茉莉雪芽茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 45,
+          "caffeineRangeMg": [
+            38,
+            55
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "中杯 / 标准冰 / 轻因系列",
+            "rawValue": 45,
+            "rawUnit": "mg/杯",
+            "conversionNote": "中杯轻因·伯牙绝弦参考值约 45 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chagee_wanli_mulan",
+      "productName": "万里木兰",
+      "productNameEn": "Ceylon Black Milk Tea (Wanli Mulan)",
+      "aliases": [
+        "霸王茶姬万里木兰",
+        "锡兰红茶鲜奶茶",
+        "失眠木兰",
+        "wlml"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_mulan_large_iced_official",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "锡兰红茶拼配原叶浓茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 191,
+          "caffeineRangeMg": [
+            175,
+            220
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 标准冰（官方高咖啡因代表款，约 31.8mg/100mL）",
+            "rawValue": 191,
+            "rawUnit": "mg/杯",
+            "conversionNote": "官方披露每 100mL 约含 31.8 mg 咖啡因，标准冰大杯整杯约 184–200 mg（均值约 191 mg/杯）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_mulan_medium_iced_official",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(约470mL)",
+            "volumeMl": 470,
+            "temperature": "iced",
+            "beanOption": "锡兰红茶拼配原叶浓茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 145,
+          "caffeineRangeMg": [
+            130,
+            165
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "中杯 / 标准冰",
+            "rawValue": 145,
+            "rawUnit": "mg/杯",
+            "conversionNote": "官方健康计算器中杯万里木兰参考值约 140–150 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_mulan_large_hot_official",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约580mL)",
+            "volumeMl": 580,
+            "temperature": "hot",
+            "beanOption": "锡兰红茶拼配原叶浓茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 220,
+          "caffeineRangeMg": [
+            195,
+            240
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 热饮（官方4星 >200mg 高咖啡因档）",
+            "rawValue": 220,
+            "rawUnit": "mg/杯",
+            "conversionNote": "万里木兰大杯热饮无冰块稀释，官方计算器整杯可达约 210–235 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chagee_guifu_lanxiang",
+      "productName": "桂馥兰香",
+      "productNameEn": "Osmanthus Oolong Milk Tea (Guifu Lanxiang)",
+      "aliases": [
+        "桂花乌龙鲜奶茶",
+        "gflx"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_guifu_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "慢焙乌龙茶窨制桂花茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 105,
+          "caffeineRangeMg": [
+            90,
+            120
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 标准冰（约 22.5mg/100mL）",
+            "rawValue": 105,
+            "rawUnit": "mg/杯",
+            "conversionNote": "霸王茶姬官方公示桂馥兰香大杯咖啡因约 105 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_guifu_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(约470mL)",
+            "volumeMl": 470,
+            "temperature": "iced",
+            "beanOption": "慢焙乌龙茶窨制桂花茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 78,
+          "caffeineRangeMg": [
+            68,
+            92
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "中杯 / 标准冰",
+            "rawValue": 78,
+            "rawUnit": "mg/杯",
+            "conversionNote": "中杯桂馥兰香参考值约 78 mg/杯（1星 ≤100mg 档）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chagee_huatian_oolong",
+      "productName": "花田乌龙",
+      "productNameEn": "White Peach Oolong Milk Tea",
+      "aliases": [
+        "白桃乌龙鲜奶茶",
+        "htwl"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_huatian_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(约470mL)",
+            "volumeMl": 470,
+            "temperature": "iced",
+            "beanOption": "白桃香乌龙原叶茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 80,
+          "caffeineRangeMg": [
+            70,
+            92
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "中杯 / 标准冰",
+            "rawValue": 80,
+            "rawUnit": "mg/杯",
+            "conversionNote": "官方健康计算器中杯花田乌龙参考值约 80 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_huatian_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "白桃香乌龙原叶茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 102,
+          "caffeineRangeMg": [
+            88,
+            118
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 标准冰",
+            "rawValue": 102,
+            "rawUnit": "mg/杯",
+            "conversionNote": "大杯花田乌龙参考值约 102 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chagee_qingqing_nuoshan",
+      "productName": "青青糯山",
+      "productNameEn": "Sticky Rice Aroma Green Milk Tea",
+      "aliases": [
+        "糯香绿茶鲜奶茶",
+        "qqns"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_nuoshan_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "云南糯米香绿茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 88,
+          "caffeineRangeMg": [
+            75,
+            100
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 标准冰（官方温和1星档）",
+            "rawValue": 88,
+            "rawUnit": "mg/杯",
+            "conversionNote": "官方公示青青糯山属温和绿茶底，大杯约 85–90 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_nuoshan_medium_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯(约470mL)",
+            "volumeMl": 470,
+            "temperature": "iced",
+            "beanOption": "云南糯米香绿茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 72,
+          "caffeineRangeMg": [
+            60,
+            82
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "中杯 / 标准冰",
+            "rawValue": 72,
+            "rawUnit": "mg/杯",
+            "conversionNote": "中杯青青糯山参考值约 72 mg/杯",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chagee_xingshi_chunshan",
+      "productName": "醒时春山",
+      "productNameEn": "Longjing Green Milk Tea",
+      "aliases": [
+        "龙井鲜奶茶",
+        "xscs"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_chunshan_large_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "iced",
+            "beanOption": "钱塘龙井绿茶拼配原叶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 110,
+          "caffeineRangeMg": [
+            86,
+            142
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 标准冰 / 龙井绿茶原叶鲜奶茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.2,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯龙井绿茶鲜奶茶按 1.2 标准份浓萃绿茶底估算 110 mg（区间 86–142 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_xingshi_chunshan_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约650mL)",
+            "volumeMl": 650,
+            "temperature": "hot",
+            "beanOption": "钱塘龙井绿茶拼配原叶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 127,
+          "caffeineRangeMg": [
+            99,
+            163
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯(约650mL)(约650mL) / 热 / 钱塘龙井绿茶拼配原叶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_jasmine_green_cup",
+                  "quantity": 1.38,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯(约650mL)热饮按茶底/抹茶实际投料比例估算 127 mg（区间 99–163 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "chagee_rose_puer",
+      "productName": "去云南·玫瑰普洱",
+      "productNameEn": "Yunnan Rose Pu-erh Milk Tea",
+      "aliases": [
+        "玫瑰普洱鲜奶茶",
+        "云南普洱奶茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "chagee_rose_puer_large_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约580mL)",
+            "volumeMl": 580,
+            "temperature": "hot",
+            "beanOption": "陈香熟普拼配重瓣红玫瑰茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 161,
+          "caffeineRangeMg": [
+            121,
+            207
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯 / 热 / 普洱浓茶底鲜奶茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1.15,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "熟普茶底咖啡因释放较高，大杯估算 161 mg（区间 121–207 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "chagee_rose_puer_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(约580mL)",
+            "volumeMl": 580,
+            "temperature": "iced",
+            "beanOption": "陈香熟普拼配重瓣红玫瑰茶底",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 141,
+          "caffeineRangeMg": [
+            106,
+            182
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_chagee_official_calc",
+            "applicableSpec": "大杯(约580mL)(约580mL) / 冰 / 陈香熟普拼配重瓣红玫瑰茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1.01,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯(约580mL)冰饮按茶底/抹茶实际投料比例估算 141 mg（区间 106–182 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

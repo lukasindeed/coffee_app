@@ -1,0 +1,49 @@
+{
+  "pages": [
+    "pages/today/index",
+    "pages/records/index",
+    "pages/catalog/index",
+    "pages/mine/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "咖啡余量",
+    "navigationBarBackgroundColor": "#FAF6F0",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#FAF6F0",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8A7263",
+    "selectedColor": "#B45309",
+    "backgroundColor": "#FFFDF9",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/today/index",
+        "text": "今日",
+        "iconPath": "assets/tabs/today.png",
+        "selectedIconPath": "assets/tabs/today-active.png"
+      },
+      {
+        "pagePath": "pages/records/index",
+        "text": "记录",
+        "iconPath": "assets/tabs/records.png",
+        "selectedIconPath": "assets/tabs/records-active.png"
+      },
+      {
+        "pagePath": "pages/catalog/index",
+        "text": "咖啡库",
+        "iconPath": "assets/tabs/catalog.png",
+        "selectedIconPath": "assets/tabs/catalog-active.png"
+      },
+      {
+        "pagePath": "pages/mine/index",
+        "text": "我的",
+        "iconPath": "assets/tabs/mine.png",
+        "selectedIconPath": "assets/tabs/mine-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

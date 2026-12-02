@@ -1,0 +1,533 @@
+{
+  "brandId": "heytea",
+  "brandGroup": "fresh_tea",
+  "brandName": "喜茶",
+  "brandNameEn": "HEYTEA",
+  "aliases": [
+    "heytea",
+    "喜茶go",
+    "xicha"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于喜茶官方「配方原料揭秘」及「咖啡因红绿灯」分级（绿灯 <50mg、黄灯 50–100mg、红灯 >100mg）结合茶底/抹茶/浓缩基准核实。",
+  "unverifiedMenuScope": "烤黑糖波波真牛乳等官方标示「0咖啡因（无茶无咖）」甜品牛乳饮未计入咖啡因库。",
+  "products": [
+    {
+      "productId": "heytea_pure_lvyancha",
+      "productName": "纯绿妍茶后 / 芝芝绿妍茶后",
+      "productNameEn": "Pure / Cheese Jasmine Green Tea (Lvyan)",
+      "aliases": [
+        "绿妍",
+        "芝士绿妍",
+        "喜茶绿妍"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "heytea_lvyan_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "定制绿妍茉莉绿茶底（官方黄灯 50–100mg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 76,
+          "caffeineRangeMg": [
+            53,
+            106
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 标准冰 / 纯茶或芝士茶（约 380mL 绿妍纯茶汤）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_pure_brewed_100ml",
+                  "quantity": 3.8,
+                  "unit": "100ml_tea"
+                }
+              ],
+              "formulaText": "对应喜茶官方「黄灯（50–100mg/杯）」分级，380mL 绿妍茶汤估算 76 mg（区间 53–106 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "heytea_pure_lvyancha_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "定制绿妍茉莉绿茶底（官方黄灯 50–100mg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 87,
+          "caffeineRangeMg": [
+            61,
+            122
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "标准杯(500mL)(约500mL) / 热 / 定制绿妍茉莉绿茶底（官方黄灯 50–100mg）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_pure_brewed_100ml",
+                  "quantity": 4.37,
+                  "unit": "100ml_tea"
+                }
+              ],
+              "formulaText": "标准杯(500mL)热饮按茶底/抹茶实际投料比例估算 87 mg（区间 61–122 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "heytea_juicy_grape",
+      "productName": "多肉葡萄",
+      "productNameEn": "Succulent Grape Fruit Tea",
+      "aliases": [
+        "喜茶多肉葡萄",
+        "芝芝多肉葡萄"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "heytea_grape_reg_blended",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "blended",
+            "beanOption": "手剥巨峰葡萄冰沙 + 绿妍轻茶底（官方绿灯 <50mg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 42,
+          "caffeineRangeMg": [
+            26,
+            62
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 标准杯（官方绿灯低因鲜果茶）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fruit_tea_light_base_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "多肉葡萄以鲜果冰沙为主、绿妍茶汤占比较低，对应喜茶官方「绿灯（<50mg）」估算 42 mg（区间 26–62 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "heytea_cheese_strawberry",
+      "productName": "轻芝莓莓 / 芝芝莓莓",
+      "productNameEn": "Light Cheese Strawberry Green Tea",
+      "aliases": [
+        "芝芝莓莓",
+        "喜茶莓莓"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "heytea_strawberry_reg_blended",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "blended",
+            "beanOption": "鲜草莓冰沙 + 绿妍茶底（官方绿灯/低黄灯）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 42,
+          "caffeineRangeMg": [
+            26,
+            62
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 标准杯鲜果茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fruit_tea_light_base_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "鲜果冰沙搭配少量绿妍茶汤，估算 42 mg（区间 26–62 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "heytea_triple_matcha",
+      "productName": "三倍厚抹 / 浓抹牛乳茶",
+      "productNameEn": "Triple Thick Matcha Latte",
+      "aliases": [
+        "喜茶三倍厚抹",
+        "浓抹拿铁",
+        "厚抹"
+      ],
+      "category": "matcha_drink",
+      "caffeineSources": [
+        "matcha"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "heytea_triple_matcha_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "千目纯正碾茶抹茶粉（官方红灯 >100mg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 120,
+          "caffeineRangeMg": [
+            96,
+            144
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 标准冰 / 高倍纯抹茶粉调制（约 4g 纯抹茶粉）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 4,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "高浓抹茶产品属喜茶「红灯（>100mg）」高咖啡因款，按约 4g 纯抹茶粉估算 120 mg（区间 96–144 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "heytea_triple_matcha_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "千目纯正碾茶抹茶粉（官方红灯 >100mg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 138,
+          "caffeineRangeMg": [
+            110,
+            166
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "标准杯(500mL)(约500mL) / 热 / 千目纯正碾茶抹茶粉（官方红灯 >100mg）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 4.6,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "标准杯(500mL)热饮按茶底/抹茶实际投料比例估算 138 mg（区间 110–166 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "heytea_cloud_coconut_blue",
+      "productName": "抹云椰蓝",
+      "productNameEn": "Matcha Cloud Coconut Blue",
+      "aliases": [
+        "喜茶抹云椰蓝",
+        "椰蓝抹茶"
+      ],
+      "category": "matcha_drink",
+      "caffeineSources": [
+        "matcha"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "heytea_coconut_blue_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "顶部抹茶云顶 + 藻蓝生椰乳（官方黄灯）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            60,
+            90
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 冰饮 / 约 2.5g 纯抹茶粉调配云顶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 2.5,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "生椰乳与藻蓝蛋白无咖啡因，顶部抹茶含约 2.5g 纯抹茶粉，估算 75 mg（区间 60–90 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "heytea_dancong_milk_tea",
+      "productName": "鸭屎香单丛轻乳茶 / 水牛乳双拼",
+      "productNameEn": "Ya Shi Xiang Dancong Oolong Milk Tea",
+      "aliases": [
+        "喜茶轻乳茶",
+        "小奶茉",
+        "嫣红牛乳茶"
+      ],
+      "category": "fresh_milk_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "heytea_dancong_milk_reg_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "凤凰单丛乌龙浓萃茶底（官方红灯 >100mg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 115,
+          "caffeineRangeMg": [
+            88,
+            148
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 标准冰 / 单丛乌龙原叶浓茶底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_oolong_dancong_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "单丛浓茶底轻乳茶对应官方「红灯（>100mg）」，估算 115 mg（区间 88–148 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "heytea_yanhong_black_milk_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "经典嫣红红茶浓茶底（官方红灯 >100mg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 140,
+          "caffeineRangeMg": [
+            105,
+            180
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 热 / 嫣红红茶原叶牛乳茶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_fresh_milk_tea_black_puer_cup",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "嫣红红茶牛乳茶茶味浓厚，估算 140 mg（区间 105–180 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sh_consumer_milktea_2017",
+              "rawValue": 270,
+              "rawUnit": "mg/L",
+              "sampleCondition": "上海市消保委现制奶茶比较试验（51件样品均值 270 mg/L，喜茶在列）",
+              "note": "早期消保委比较试验佐证现制原叶浓茶底奶茶普遍在 100mg/杯以上。"
+            },
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "heytea_coconut_coffee",
+      "productName": "喜茶·生椰拿铁 / 冰美式",
+      "productNameEn": "HEYTEA Coconut Latte / Americano",
+      "aliases": [
+        "喜茶咖啡",
+        "喜茶冰美式",
+        "喜茶生椰拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "heytea_coffee_reg_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "iced",
+            "beanOption": "阿拉比卡双份意式浓缩（官方红灯 >100mg）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "500mL 冰 / 双份现磨意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰咖啡比较试验（喜茶现磨冰咖在列）",
+              "note": "仅作质量浓度参考，不直接乘杯容折算。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "heytea_coconut_coffee_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(500mL)",
+            "volumeMl": 500,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡双份意式浓缩（官方红灯 >100mg）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_heytea_official_light",
+            "applicableSpec": "标准杯(500mL)(约500mL) / 热 / 阿拉比卡双份意式浓缩（官方红灯 >100mg）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(500mL)热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

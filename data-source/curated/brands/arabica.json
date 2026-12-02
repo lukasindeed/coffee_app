@@ -1,0 +1,973 @@
+{
+  "brandId": "arabica",
+  "brandGroup": "boutique_convenience",
+  "brandName": "% Arabica",
+  "brandNameEn": "% Arabica China",
+  "aliases": [
+    "arabica",
+    "百分号咖啡",
+    "%咖啡",
+    "阿拉比卡"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 % Arabica 中国大陆门店公开菜单核实，覆盖西班牙拿铁、京都拿铁、经典拿铁、美式、小杯澳白、黑巧拿铁及抹茶拿铁（8oz小杯 / 12oz大杯）。",
+  "unverifiedMenuScope": "不含咖啡因的柠檬水气泡饮及门店手冲微批次竞标豆未单独逐批列出。",
+  "products": [
+    {
+      "productId": "arabica_spanish_latte",
+      "productName": "西班牙拿铁",
+      "productNameEn": "Spanish Latte",
+      "aliases": [
+        "炼乳拿铁",
+        "%西班牙拿铁",
+        "spanish latte"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "arabica_spanish_latte_12oz_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz(约355mL) / 冰 / 双份浓缩 + 鲜奶与炼乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 大杯西班牙拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_spanish_latte_8oz_hot_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "8oz 小杯",
+            "volumeMl": 240,
+            "temperature": "hot",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "8oz(约240mL) / 热 / 单份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "8oz 小杯含 1 份意式浓缩（75 mg，区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_spanish_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_spanish_latte_small_hot_decaf_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "8oz 小杯",
+            "volumeMl": 240,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 1
+          },
+          "caffeineMg": 6,
+          "caffeineRangeMg": [
+            3,
+            12
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "8oz 小杯(约240mL) / 热 / 低因意式浓缩豆 (Decaf)（1份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "8oz 小杯热西班牙拿铁切换「低因意式浓缩豆 (Decaf)」（1 × 6 mg = 6 mg，区间 3–12 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "arabica_kyoto_latte",
+      "productName": "京都拿铁",
+      "productNameEn": "Kyoto Latte",
+      "aliases": [
+        "%京都拿铁",
+        "kyoto latte"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "arabica_kyoto_latte_12oz_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz(约355mL) / 热 / 双份浓缩微甜配方",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 大杯京都拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_kyoto_latte_12oz_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz(约355mL) / 冰 / 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_kyoto_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_kyoto_latte_large_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯(约355mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 大杯冰京都拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "arabica_caffe_latte",
+      "productName": "咖啡拿铁",
+      "productNameEn": "Caffè Latte",
+      "aliases": [
+        "%拿铁",
+        "燕麦拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "arabica_latte_12oz_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz / 冰 / 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_latte_12oz_hot_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "SOE 单一产地豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz / 热 / SOE双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "SOE 大杯拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_caffe_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_caffe_latte_large_iced_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "SOE 单一产地豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯(约355mL) / 冰 / SOE 单一产地豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 大杯冰咖啡拿铁切换「SOE 单一产地豆」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_caffe_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯(约355mL) / 热 / % 综合拼配豆（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 大杯热咖啡拿铁切换「% 综合拼配豆」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_caffe_latte_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯(约355mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 大杯热咖啡拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "arabica_short_flat_white",
+      "productName": "澳白小拿铁 (Short Latte)",
+      "productNameEn": "Short Ristretto Latte / Flat White",
+      "aliases": [
+        "%澳白",
+        "short latte",
+        "flat white"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "arabica_latte_8oz_hot_ristretto_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "8oz 小杯(Short)",
+            "volumeMl": 240,
+            "temperature": "hot",
+            "beanOption": "双份短萃浓缩(澳白风味)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "8oz / 热 / 双份精萃短萃",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份短萃浓缩估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_short_flat_white_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "8oz 小杯(Short)",
+            "volumeMl": 240,
+            "temperature": "iced",
+            "beanOption": "双份短萃浓缩(澳白风味)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "8oz 小杯(Short)(约240mL) / 冰 / 双份短萃浓缩(澳白风味)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "8oz 小杯(Short)冰饮与同规格采用相同浓缩基底，估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "arabica_americano",
+      "productName": "美式咖啡",
+      "productNameEn": "Americano",
+      "aliases": [
+        "%美式",
+        "冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "arabica_americano_12oz_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz / 冰 / 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 冰美式含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_americano_12oz_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz / 热 / 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 热美式含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_americano_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯 / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_americano_large_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯(约355mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "12oz 大杯热美式咖啡切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "arabica_dark_latte",
+      "productName": "黑巧拿铁（摩卡）",
+      "productNameEn": "Dark Latte (Mocha)",
+      "aliases": [
+        "%摩卡",
+        "dark latte"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "arabica_dark_latte_12oz_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz / 热 / 双份浓缩 + 法芙娜风味黑巧酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份浓缩（150 mg）+ 黑巧可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_dark_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "% 综合拼配豆",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯(约355mL) / 冰 / % 综合拼配豆",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "12oz 大杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "arabica_matcha_latte",
+      "productName": "抹茶拿铁",
+      "productNameEn": "Matcha Latte",
+      "aliases": [
+        "%抹茶拿铁",
+        "宇治抹茶拿铁"
+      ],
+      "category": "matcha_drink",
+      "caffeineSources": [
+        "matcha"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "arabica_matcha_latte_12oz_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "京都宇治纯抹茶粉（无咖啡液）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 105,
+          "caffeineRangeMg": [
+            84,
+            126
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz / 冰 / 约3.5g纯抹茶粉 + 牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 3.5,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "含约 3.5g 纯抹茶粉（3.5 × 30 mg = 105 mg，区间 84–126 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "arabica_matcha_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "12oz 大杯",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "京都宇治纯抹茶粉（无咖啡液）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 121,
+          "caffeineRangeMg": [
+            96,
+            145
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_arabica_cn_menu",
+            "applicableSpec": "12oz 大杯(约355mL) / 热 / 京都宇治纯抹茶粉（无咖啡液）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "matcha_powder_gram",
+                  "quantity": 4.02,
+                  "unit": "g_matcha"
+                }
+              ],
+              "formulaText": "12oz 大杯热饮按茶底/抹茶实际投料比例估算 121 mg（区间 96–145 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

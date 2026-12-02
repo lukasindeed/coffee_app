@@ -1,0 +1,1091 @@
+{
+  "brandId": "mccafe",
+  "brandName": "麦咖啡",
+  "brandNameEn": "McCafé China",
+  "aliases": [
+    "mccafe",
+    "麦当劳咖啡",
+    "麦当劳麦咖啡"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于麦当劳中国官网 McCafé 专区（mcdonalds.com.cn/product/mccafe）核实，覆盖招牌奶铁系列（双份/三份精萃）、美式、拿铁、摩卡及雪冰季节款。",
+  "unverifiedMenuScope": "麦当劳早餐时段简单现煮黑咖（铂金早餐豆滴滤款）各餐厅杯量与粉量差异及季节限定雪冰特调未公布大陆官方咖啡因表；不套用海外麦当劳营养计算器。",
+  "products": [
+    {
+      "productId": "mccafe_naitie",
+      "productName": "招牌奶铁",
+      "productNameEn": "Signature Milk Coffee (Naitie)",
+      "aliases": [
+        "奶铁",
+        "浓香奶铁",
+        "麦咖啡奶铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_naitie_medium_hot_ristretto_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "M10拼配精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 热 / 标准双份精萃 Ristretto",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "麦咖啡中杯奶铁采用 2 份精萃浓缩（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_naitie_medium_iced_ristretto_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "M10拼配精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 冰 / 标准双份精萃 Ristretto",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯冰奶铁采用 2 份精萃浓缩（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_naitie_large_hot_ristretto_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "M10拼配精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯 / 热 / 3 份精萃 Ristretto",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "麦咖啡大杯奶铁按 3 份精萃浓缩计算（3 × 65 mg = 195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_naitie_large_iced_ristretto_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "M10拼配精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 3 份精萃 Ristretto",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰奶铁按 3 份精萃浓缩计算（195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_oat_naitie",
+      "productName": "燕麦奶铁",
+      "productNameEn": "Oat Milk Naitie",
+      "aliases": [
+        "麦咖啡燕麦拿铁",
+        "生椰奶铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_oat_naitie_medium_hot_ristretto_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "M10拼配精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 热 / 2 份精萃浓缩 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯燕麦奶铁含 2 份精萃浓缩（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_oat_naitie_large_iced_ristretto_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "M10拼配精萃浓缩",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 3 份精萃浓缩 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯冰燕麦奶铁含 3 份精萃浓缩（195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_americano",
+      "productName": "美式咖啡",
+      "productNameEn": "Americano",
+      "aliases": [
+        "麦当劳美式",
+        "麦咖啡冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_americano_medium_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "M10阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 冰 / 2 份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯美式含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，麦当劳在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_americano_large_iced_blend_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "M10阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 3 份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯美式含 3 份浓缩（225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "M10阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯(约360mL) / 热 / M10阿拉比卡拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_latte",
+      "productName": "拿铁",
+      "productNameEn": "Latte",
+      "aliases": [
+        "麦当劳拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_latte_medium_iced_blend_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "M10阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 冰 / 1 份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯传统拿铁含 1 份浓缩（75 mg，区间 62–88 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌均值参照，麦当劳在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_latte_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "M10阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯 / 热 / 2 份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯传统拿铁含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_mocha",
+      "productName": "摩卡",
+      "productNameEn": "Mocha",
+      "aliases": [
+        "麦咖啡摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_mocha_large_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "M10阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯 / 热 / 2 份浓缩 + 巧克力摩卡酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份浓缩（150 mg）+ 摩卡可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "M10阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 冰 / M10阿拉比卡拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "大杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_frappe_coffee",
+      "productName": "摩卡雪冰（季节沙冰款）",
+      "productNameEn": "Mocha Frappé",
+      "aliases": [
+        "咖啡雪冰"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "blended_base",
+        "cocoa"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "seasonal",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_mocha_frappe_medium_blended",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "blended",
+            "beanOption": "雪冰咖啡基底 + 可可摩卡酱",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 97,
+          "caffeineRangeMg": [
+            73,
+            130
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯(约360mL) / 沙冰 / 咖啡雪冰基底 + 摩卡可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "frappe_roast_coffee_base_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "含雪冰咖啡基底（85 mg）叠加摩卡可可配料（12 mg），合计估算 97 mg（区间 73–130 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_coconut_naitie",
+      "productName": "生椰奶铁",
+      "productNameEn": "Coconut Milk Latte",
+      "aliases": [
+        "麦咖啡生椰拿铁",
+        "生椰奶铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_coconut_naitie_medium_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "M10+金奖拼配（精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 冰 / 双份精萃浓缩 + 生椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯生椰奶铁采用 2 份精萃浓缩（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_coconut_naitie_large_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "M10+金奖拼配（精萃）",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 三份精萃浓缩 + 生椰乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯生椰奶铁升级 3 份精萃浓缩（195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_coconut_naitie_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "M10+金奖拼配（精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯(约360mL) / 热 / M10+金奖豆（双份精萃）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯热饮与同规格采用相同浓缩基底，估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_fresh_brewed_black",
+      "productName": "鲜煮黑咖啡（早餐滴滤）",
+      "productNameEn": "Freshly Brewed Coffee",
+      "aliases": [
+        "麦当劳鲜煮咖啡",
+        "早餐黑咖",
+        "铂金鲜煮咖啡"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_brewed_small_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯",
+            "volumeMl": 240,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 108,
+          "caffeineRangeMg": [
+            86,
+            132
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "早餐小杯(约240mL) / 热滴滤纯液",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 2.4,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "240mL 纯滴滤鲜煮咖啡液（2.4 × 45 mg = 108 mg，区间 86–132 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_brewed_medium_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 350,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 158,
+          "caffeineRangeMg": [
+            126,
+            193
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯(约350mL) / 热滴滤纯液",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 3.5,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "350mL 纯滴滤鲜煮咖啡液（3.5 × 45 mg = 158 mg，区间 126–193 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_fresh_brewed_black_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小杯",
+            "volumeMl": 240,
+            "temperature": "iced",
+            "beanOption": "100%阿拉比卡滴滤豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 108,
+          "caffeineRangeMg": [
+            86,
+            132
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "小杯(约240mL) / 冰 / 100%阿拉比卡滴滤豆",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "drip_filter_coffee_100ml",
+                  "quantity": 2.4,
+                  "unit": "100ml_brew"
+                }
+              ],
+              "formulaText": "小杯冰饮与同规格采用相同浓缩基底，估算 108 mg（区间 86–132 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_wakeup_americano",
+      "productName": "醒醒浓香美式",
+      "productNameEn": "Extra Strong Americano",
+      "aliases": [
+        "麦咖啡特浓美式",
+        "加浓美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_wakeup_americano_large_iced_4shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "M10+金奖拼配",
+            "isDecaf": false,
+            "shotCount": 4
+          },
+          "caffeineMg": 300,
+          "caffeineRangeMg": [
+            248,
+            352
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯加浓款 / 冰 / 4份浓缩高提神配置",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "高提神醒醒美式大杯按 4 份浓缩估算 300 mg（区间 248–352 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_wakeup_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "M10+金奖拼配",
+            "isDecaf": false,
+            "shotCount": 4
+          },
+          "caffeineMg": 300,
+          "caffeineRangeMg": [
+            248,
+            352
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "大杯(约480mL) / 热 / M10+金奖拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 4,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯热饮与同规格采用相同浓缩基底，估算 300 mg（区间 248–352 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_cappuccino",
+      "productName": "卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "麦咖啡卡布"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_cappuccino_medium_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "M10+金奖拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 热 / 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mccafe_vanilla_naitie",
+      "productName": "香草风味奶铁",
+      "productNameEn": "Vanilla Flavored Latte",
+      "aliases": [
+        "麦咖啡香草拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mccafe_vanilla_naitie_medium_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "M10+金奖豆（双份精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯 / 热 / 双份精萃浓缩 + 香草风味",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份精萃浓缩（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mccafe_vanilla_naitie_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "M10+金奖豆（双份精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mccafe_cn_menu",
+            "applicableSpec": "中杯(约360mL) / 冰 / M10+金奖豆（双份精萃）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯冰饮与同规格采用相同浓缩基底，估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

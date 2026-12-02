@@ -1,0 +1,880 @@
+{
+  "brandId": "lavazza",
+  "brandGroup": "boutique_convenience",
+  "brandName": "Lavazza 拉瓦萨",
+  "brandNameEn": "Lavazza China",
+  "aliases": [
+    "lavazza",
+    "拉瓦萨",
+    "lawasa"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 Lavazza 拉瓦萨中国大陆官方菜单核实，区分传统意式大地拼配（含罗布斯塔豆，提神更强）与金牌 100% 阿拉比卡豆出品。",
+  "unverifiedMenuScope": "部分旗舰店意式酒精特调（Espresso Martini）及甜点阿芙佳朵未单独计入常规饮品。",
+  "products": [
+    {
+      "productId": "lavazza_americano",
+      "productName": "经典意式美式",
+      "productNameEn": "Caffetteria Americano",
+      "aliases": [
+        "拉瓦萨美式",
+        "lavazza美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "lavazza_americano_reg_iced_tierra_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 2份传统含罗布斯塔意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "传统意式拼配含罗布斯塔豆，双份浓缩估算 2 × 88 mg = 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_americano_reg_hot_oro_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "金牌100%阿拉比卡 (Qualità Oro)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 2份纯阿拉比卡浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "金牌 100% 阿拉比卡双份浓缩估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_americano_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL) / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_americano_reg_iced_oro_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "金牌100%阿拉比卡 (Qualità Oro)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 冰 / 金牌100%阿拉比卡 (Qualità Oro)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)冰经典意式美式切换「金牌100%阿拉比卡 (Qualità Oro)」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_americano_reg_hot_tierra_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 热 / 大地经典意式拼配(含罗豆)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)热经典意式美式切换「大地经典意式拼配(含罗豆)」（2 × 88 mg = 176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_americano_reg_hot_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 热 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)热经典意式美式切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "lavazza_buffalo_latte",
+      "productName": "水牛乳拿铁",
+      "productNameEn": "Buffalo Milk Latte",
+      "aliases": [
+        "拉瓦萨水牛乳拿铁",
+        "醇香拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "lavazza_buffalo_latte_reg_hot_tierra_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份意式拼配浓缩 + 水牛乳",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份传统意式拼配浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_buffalo_latte_reg_iced_oro_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "金牌100%阿拉比卡",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份金牌阿拉比卡浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份纯阿拉比卡浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_buffalo_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL) / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_buffalo_latte_reg_hot_oro_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "金牌100%阿拉比卡",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 热 / 金牌100%阿拉比卡（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)热水牛乳拿铁切换「金牌100%阿拉比卡」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_buffalo_latte_reg_iced_tierra_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 冰 / 大地经典意式拼配(含罗豆)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)冰水牛乳拿铁切换「大地经典意式拼配(含罗豆)」（2 × 88 mg = 176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_buffalo_latte_reg_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)冰水牛乳拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "lavazza_latte",
+      "productName": "鲜奶拿铁",
+      "productNameEn": "Caffè Latte",
+      "aliases": [
+        "拉瓦萨拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "lavazza_latte_reg_hot_tierra_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份传统意式拼配浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份传统意式拼配浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 冰 / 大地经典意式拼配(含罗豆)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)冰饮与同规格采用相同浓缩基底，估算 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_latte_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL) / 切换 2 份低因浓缩（脱因残留约 3%）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "切换 2 份低因浓缩残留咖啡因估算（2 × 6 mg = 12 mg，区间 6–24 mg；低因不等于 0 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_latte_reg_iced_decaf_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "低因意式浓缩豆 (Decaf)",
+            "isDecaf": true,
+            "shotCount": 2
+          },
+          "caffeineMg": 12,
+          "caffeineRangeMg": [
+            6,
+            24
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 冰 / 低因意式浓缩豆 (Decaf)（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_decaf_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯(360mL)冰鲜奶拿铁切换「低因意式浓缩豆 (Decaf)」（2 × 6 mg = 12 mg，区间 6–24 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "lavazza_cappuccino",
+      "productName": "意式卡布奇诺",
+      "productNameEn": "Cappuccino",
+      "aliases": [
+        "拉瓦萨卡布"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "lavazza_cappuccino_reg_hot_tierra_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份意式拼配浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份传统意式拼配浓缩（176 mg，区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "lavazza_espresso",
+      "productName": "意式浓缩 Espresso",
+      "productNameEn": "Espresso Italiano",
+      "aliases": [
+        "拉瓦萨浓缩"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "lavazza_espresso_single_hot_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单份 Single",
+            "volumeMl": 30,
+            "temperature": "hot",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 88,
+          "caffeineRangeMg": [
+            75,
+            105
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "单份意式浓缩(30mL)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "单份含罗布斯塔拼配浓缩估算 88 mg（区间 75–105 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_espresso_double_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "双份 Doppio",
+            "volumeMl": 60,
+            "temperature": "hot",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 176,
+          "caffeineRangeMg": [
+            150,
+            210
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "双份意式浓缩(60mL)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "双份含罗布斯塔拼配浓缩估算 176 mg（区间 150–210 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_espresso_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单份 Single",
+            "volumeMl": 30,
+            "temperature": "iced",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 88,
+          "caffeineRangeMg": [
+            75,
+            105
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "单份 Single(约30mL) / 冰 / 大地经典意式拼配(含罗豆)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "单份 Single冰饮与同规格采用相同浓缩基底，估算 88 mg（区间 75–105 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "lavazza_mocha",
+      "productName": "可可摩卡",
+      "productNameEn": "Caffè Mocha",
+      "aliases": [
+        "拉瓦萨摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "lavazza_mocha_reg_hot_tierra_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 188,
+          "caffeineRangeMg": [
+            158,
+            230
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份意式浓缩 + 意大利可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份意式拼配浓缩（176 mg）+ 可可酱（12 mg）= 188 mg（区间 158–230 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "lavazza_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "大地经典意式拼配(含罗豆)",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 188,
+          "caffeineRangeMg": [
+            158,
+            230
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_lavazza_cn_menu",
+            "applicableSpec": "标准杯(360mL)(约360mL) / 冰 / 大地经典意式拼配(含罗豆)",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_mocha_italia_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯(360mL)冰饮与同规格采用相同浓缩基底，估算 188 mg（区间 158–230 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "brandId": "nescafe",
+  "brandGroup": "packaged_homemade",
+  "brandName": "雀巢咖啡",
+  "brandNameEn": "Nescafé China",
+  "aliases": [
+    "雀巢",
+    "nescafe",
+    "1+2",
+    "醇品",
+    "绝对深黑",
+    "丝滑拿铁"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于雀巢中国常见速溶条装、金牌冻干与 268mL 丝滑拿铁即饮瓶装规格核实。",
+  "unverifiedMenuScope": "特调果味速溶限定口味按纯咖啡粉添加比例折算。",
+  "products": [
+    {
+      "productId": "nescafe_chunpin_black",
+      "productName": "雀巢醇品黑咖啡 / 绝对深黑 (条装)",
+      "productNameEn": "Nescafé Pure Soluble Black Coffee (1.8g-2g)",
+      "aliases": [
+        "雀巢黑咖啡",
+        "雀巢醇品",
+        "绝对深黑",
+        "健身黑咖"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "instant_coffee"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nescafe_chunpin_1_8g_stick",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单条(1.8g纯粉)",
+            "volumeMl": 180,
+            "temperature": "hot",
+            "beanOption": "醇品商业速溶纯黑咖啡粉",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 63,
+          "caffeineRangeMg": [
+            50,
+            77
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nescafe_cn_official",
+            "applicableSpec": "常规 1.8g 独立小条装冲调",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "instant_robusta_blend_gram",
+                  "quantity": 1.8,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "1.8g 商业拼配速溶纯黑咖啡粉估算 1.8 × 35 mg = 63 mg（区间 50–77 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "nescafe_deep_black_2g_stick",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "深黑单条(2.0g纯粉)",
+            "volumeMl": 200,
+            "temperature": "iced",
+            "beanOption": "绝对深黑速溶咖啡粉",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 70,
+          "caffeineRangeMg": [
+            56,
+            86
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nescafe_cn_official",
+            "applicableSpec": "2.0g 绝对深黑条装冰/热冲调",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "instant_robusta_blend_gram",
+                  "quantity": 2,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "2.0g 纯速溶咖啡粉估算 70 mg（区间 56–86 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nescafe_1plus2_original",
+      "productName": "雀巢 1+2 原味 / 特浓三合一速溶",
+      "productNameEn": "Nescafé 1+2 Original / Extra Instant",
+      "aliases": [
+        "雀巢1+2",
+        "三合一速溶咖啡",
+        "雀巢原味"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "instant_coffee"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nescafe_1plus2_15g_stick",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单条(15g三合一)",
+            "volumeMl": 180,
+            "temperature": "hot",
+            "beanOption": "速溶咖啡粉 + 植脂末糖粉调配",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            60,
+            90
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nescafe_cn_official",
+            "applicableSpec": "经典 15g 单条装（内含约 1.8–2.2g 速溶纯咖啡粉）",
+            "rawValue": 75,
+            "rawUnit": "mg/条",
+            "conversionNote": "综合雀巢公开营养问答与港台消委会检测同款 1+2 条装数据，单条咖啡因约 75 mg（区间 60–90 mg）",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nescafe_gold_freeze_dried",
+      "productName": "雀巢金牌冻干纯黑咖啡 (2g)",
+      "productNameEn": "Nescafé Gold Blend Freeze-Dried",
+      "aliases": [
+        "雀巢金牌",
+        "金牌冻干"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "instant_coffee"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nescafe_gold_2g_serving",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准勺/单条(2g)",
+            "volumeMl": 200,
+            "temperature": "hot",
+            "beanOption": "阿拉比卡为主冻干颗粒",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 84,
+          "caffeineRangeMg": [
+            68,
+            100
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_nescafe_cn_official",
+            "applicableSpec": "单次冲调 2g 金牌冻干咖啡颗粒",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "freeze_dried_arabica_gram",
+                  "quantity": 2,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "2g 冻干纯咖啡颗粒估算 84 mg（区间 68–100 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "nescafe_silky_latte_bottle",
+      "productName": "雀巢丝滑拿铁（268mL即饮瓶装）",
+      "productNameEn": "Nescafé Smoovlatte RTD Bottle (268mL)",
+      "aliases": [
+        "丝滑拿铁",
+        "瓶装雀巢咖啡",
+        "丝滑摩卡"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "rtd_extract"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "nescafe_silky_latte_268ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "整瓶(268mL)",
+            "volumeMl": 268,
+            "temperature": "ambient",
+            "beanOption": "即饮瓶装咖啡调制乳饮品",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 68,
+          "caffeineRangeMg": [
+            55,
+            85
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_nescafe_cn_official",
+            "applicableSpec": "268mL 经典PET瓶装整瓶（咖啡因含量 ≥200 mg/kg）",
+            "rawValue": 68,
+            "rawUnit": "mg/瓶",
+            "conversionNote": "按国标即饮咖啡饮品标准与雀巢瓶装标示（约 25mg/100mL），268mL 整瓶约含 68 mg 咖啡因",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

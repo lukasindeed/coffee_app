@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "咖啡库",
+  "usingComponents": {
+    "intake-editor": "../../components/intake-editor/index"
+  }
+}

@@ -1,0 +1,43 @@
+<view class="chart-wrap">
+  <view class="chart-legend">
+    <view class="legend-item">
+      <view class="legend-line solid"></view>
+      <text>已发生</text>
+    </view>
+    <view class="legend-item">
+      <view class="legend-line dashed"></view>
+      <text>未来预计</text>
+    </view>
+    <view class="legend-item" wx:if="{{curve && curve.hasUncertaintyBand}}">
+      <view class="legend-band"></view>
+      <text>来源估算区间</text>
+    </view>
+    <view class="legend-hint">按住滑动查看时刻余量</view>
+  </view>
+
+  <view class="canvas-box" id="chartBox">
+    <canvas
+      type="2d"
+      id="metabolismCanvas"
+      class="chart-canvas"
+      disable-scroll="true"
+      bindtouchstart="handleTouch"
+      bindtouchmove="handleTouch"
+      bindtouchend="handleTouchEnd"
+      bindtouchcancel="handleTouchEnd"
+    ></canvas>
+  </view>
+
+  <view class="scrub-detail" wx:if="{{activeScrub}}">
+    <view class="scrub-main num-tabular">
+      <text class="scrub-time">{{activeScrub.timeLabel}}</text>
+      <text class="scrub-val">{{activeScrub.isFuture ? '预计剩余' : '当时剩余'}} {{activeScrub.remainingMg}} mg</text>
+      <text class="scrub-range" wx:if="{{activeScrub.rangeMg}}">（区间 {{activeScrub.rangeMg[0]}}–{{activeScrub.rangeMg[1]}} mg）</text>
+    </view>
+    <view class="scrub-marker-note" wx:if="{{activeScrub.snappedMarker}}">
+      饮用标记：{{activeScrub.snappedMarker.brandName}} {{activeScrub.snappedMarker.productName}}
+      <text wx:if="{{activeScrub.snappedMarker.countedInEstimate}}">（+{{activeScrub.snappedMarker.caffeineMg}} mg）</text>
+      <text wx:else>（待补充含量 · 未计入估算）</text>
+    </view>
+  </view>
+</view>

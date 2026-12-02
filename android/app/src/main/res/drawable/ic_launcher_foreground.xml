@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 杯身（奶油白） -->
+    <path
+        android:fillColor="#FAF6F0"
+        android:pathData="M31,42 L71,42 L68,64 C67,72 60,77 51,77 C42,77 35,72 34,64 Z" />
+    <!-- 杯把 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FAF6F0"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M70,47 C78,47 79,60 69,61" />
+    <!-- 琥珀色代谢衰减曲线 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F59E0B"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M36,53 C42,53 45,65 56,67 C61,68 64,68 66,68" />
+    <!-- 热气线条 -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#D97706"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M44,35 C44,31 47,30 47,26" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M56,35 C56,31 59,30 59,26" />
+</vector>

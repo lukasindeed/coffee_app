@@ -1,0 +1,368 @@
+{
+  "brandId": "convenience",
+  "brandGroup": "boutique_convenience",
+  "brandName": "7-Eleven / 罗森现磨",
+  "brandNameEn": "7-Coffee & Lawson Coffee",
+  "aliases": [
+    "711",
+    "7-11",
+    "7coffee",
+    "7咖啡",
+    "罗森",
+    "lawson",
+    "熬点咖啡",
+    "便利店咖啡"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于中国大陆 7-Eleven（7咖啡）与罗森（Lawson 熬点咖啡）便利店柜台全自动现磨咖啡机标准粉量与杯型核实。",
+  "unverifiedMenuScope": "各地区加盟体系季节限定风味糖浆款未逐一单列。",
+  "products": [
+    {
+      "productId": "conv_7coffee_americano",
+      "productName": "7咖啡·经典美式",
+      "productNameEn": "7-Coffee Americano",
+      "aliases": [
+        "711美式",
+        "711冰美式",
+        "7咖啡美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "conv_7coffee_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(460mL)",
+            "volumeMl": 460,
+            "temperature": "iced",
+            "beanOption": "全自动现磨阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 约17g粉双份浓缩当量",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "便利店大杯现磨冰美式按标准双份浓缩估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "conv_7coffee_americano_reg_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中大杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "全自动现磨阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "热美式 / 双份浓缩当量",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "conv_7coffee_latte",
+      "productName": "7咖啡·经典拿铁",
+      "productNameEn": "7-Coffee Latte",
+      "aliases": [
+        "711拿铁",
+        "711冰拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "conv_7coffee_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(460mL)",
+            "volumeMl": 460,
+            "temperature": "iced",
+            "beanOption": "全自动现磨阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 鲜牛奶 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "conv_7coffee_latte_reg_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中大杯(360mL)",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "全自动现磨阿拉比卡拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "热拿铁 / 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "conv_lawson_americano",
+      "productName": "罗森·现磨美式咖啡",
+      "productNameEn": "Lawson Americano",
+      "aliases": [
+        "罗森冰美式",
+        "罗森美式",
+        "熬点咖啡美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "conv_lawson_americano_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "深烘意式现磨拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 双份浓缩当量",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "按标准双份浓缩估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "conv_lawson_americano_large_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(400mL)",
+            "volumeMl": 400,
+            "temperature": "hot",
+            "beanOption": "深烘意式现磨拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "大杯 / 热 / 双份浓缩当量",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "按标准双份浓缩估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "conv_lawson_latte",
+      "productName": "罗森·现磨拿铁 / 生椰拿铁",
+      "productNameEn": "Lawson Latte / Coconut Latte",
+      "aliases": [
+        "罗森冰拿铁",
+        "罗森生椰拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "conv_lawson_latte_large_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "iced",
+            "beanOption": "深烘意式现磨拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "大杯 / 冰 / 牛奶或生椰乳 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "conv_lawson_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯(480mL)",
+            "volumeMl": 480,
+            "temperature": "hot",
+            "beanOption": "深烘意式现磨拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_convenience_cn_menu",
+            "applicableSpec": "大杯(480mL)(约480mL) / 热 / 深烘意式现磨拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯(480mL)热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

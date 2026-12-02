@@ -1,0 +1,1198 @@
+{
+  "brandId": "mstand",
+  "brandName": "M Stand",
+  "brandNameEn": "M Stand",
+  "aliases": [
+    "mstand",
+    "m stand"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于 M Stand 官网（mstand.cn）及核心现磨菜单核实，覆盖标准美式/拿铁、鲜椰冰咖、水泥芝士拿铁、燕麦曲奇拿铁、海盐芝士黑咖、黑巧摩卡及茶咖果咖。",
+  "unverifiedMenuScope": "M Stand「一店一设计」城市限定特调、可食用曲奇杯浓缩甜品杯及未公开茶底形态的茶咖特调保留缺失值。",
+  "products": [
+    {
+      "productId": "mstand_americano",
+      "productName": "标准美式",
+      "productNameEn": "Americano",
+      "aliases": [
+        "mstand美式",
+        "冰美式"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_americano_regular_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 双份精品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "M Stand 标准杯冰美式标配 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 429.9,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰美式（12品牌均值参照，M Stand在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_americano_regular_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 双份精品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "M Stand 标准杯热美式标配 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_americano_regular_iced_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "花香果酸 SOE",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / SOE双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "SOE 冰美式采用 2 份阿拉比卡浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_americano_reg_hot_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "花香果酸 SOE",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 花香果酸 SOE（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热标准美式切换「花香果酸 SOE」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_latte",
+      "productName": "标准拿铁",
+      "productNameEn": "Caffè Latte",
+      "aliases": [
+        "mstand拿铁"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_latte_regular_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份精品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰拿铁标配 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": {
+              "sourceId": "src_sz_consumer_council_2024",
+              "rawValue": 356.8,
+              "rawUnit": "mg/kg",
+              "sampleCondition": "2024-04 深圳市消委会现制冰拿铁（12品牌均值参照，M Stand在列）（不另外加糖，GB 5009.139-2014）",
+              "note": "原报告仅公布 mg/kg 质量浓度且未附含冰匀浆单杯实测克重，按规则不直接折算为每杯含量，仅作参考展示。"
+            },
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_latte_regular_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份精品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热拿铁标配 2 份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_latte_regular_iced_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "花香果酸 SOE",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 花香果酸 SOE（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰拿铁切换「花香果酸 SOE」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_latte_regular_hot_soe_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "花香果酸 SOE",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 花香果酸 SOE（2份浓缩）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热拿铁切换「花香果酸 SOE」（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_fresh_coconut_iced_coffee",
+      "productName": "鲜椰冰咖",
+      "productNameEn": "Fresh Coconut Iced Coffee",
+      "aliases": [
+        "整颗椰子咖啡",
+        "鲜椰美式"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_fresh_coconut_regular_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "整椰标准份",
+            "volumeMl": 400,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "鲜椰水基底 + 双份意式浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "鲜椰冰咖由鲜椰水搭配标准双份浓缩（150 mg，区间 124–176 mg；纯椰子水不含咖啡因）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_cement_cheese_latte",
+      "productName": "水泥芝士拿铁",
+      "productNameEn": "Cement Cheese Latte",
+      "aliases": [
+        "水泥拿铁",
+        "黑灰拿铁"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_cement_latte_regular_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 双份浓缩 + 竹炭芝士牛乳基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "水泥芝士拿铁采用双份意式浓缩（150 mg，区间 124–176 mg；植物炭粉与芝士乳不含咖啡因）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_cement_cheese_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 坚果黑巧意式拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_brown_sugar_oat_latte",
+      "productName": "黑糖燕麦拿铁",
+      "productNameEn": "Brown Sugar Oat Latte",
+      "aliases": [
+        "燕麦拿铁",
+        "燕麦曲奇拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_oat_latte_regular_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份浓缩 + 燕麦奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "黑糖燕麦拿铁标配双份浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_brown_sugar_oat_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 坚果黑巧意式拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_dark_mocha",
+      "productName": "黑巧摩卡",
+      "productNameEn": "Dark Mocha",
+      "aliases": [
+        "mstand摩卡"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_mocha_regular_hot_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份浓缩 + 黑巧可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份浓缩（150 mg）+ 黑巧可可基底（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_dark_mocha_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧意式拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 坚果黑巧意式拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯冰饮与同规格采用相同浓缩基底，估算 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_earl_grey_latte",
+      "productName": "伯爵茶拿铁咖啡",
+      "productNameEn": "Earl Grey Tea Coffee Latte",
+      "aliases": [
+        "伯爵拿铁",
+        "红茶拿铁咖啡"
+      ],
+      "category": "tea_coffee",
+      "caffeineSources": [
+        "espresso",
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_earl_grey_latte_regular_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧拼配 + 伯爵红茶基底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 192,
+          "caffeineRangeMg": [
+            154,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 双份意式浓缩 + 伯爵红茶浸出液",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "双份精品意式浓缩（150 mg）叠加伯爵红茶基底（42 mg），估算 192 mg（宽幅区间 154–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_earl_grey_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧拼配 + 伯爵红茶基底",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 192,
+          "caffeineRangeMg": [
+            154,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 冰 / 坚果黑巧拼配 + 伯爵红茶基底",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "tea_base_black_oolong_150ml",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "标准杯冰饮与同规格采用相同浓缩基底，估算 192 mg（区间 154–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_grapefruit_shaken_americano",
+      "productName": "冰摇西柚果香美式（季节限定）",
+      "productNameEn": "Iced Shaken Grapefruit Americano",
+      "aliases": [
+        "冰摇西柚美式"
+      ],
+      "category": "fruit_sparkling",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": true,
+      "saleStatus": "seasonal",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_grapefruit_americano_regular_iced_blend_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "花香果酸拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 2026在售核实 / 双份浓缩 + 西柚果汁冰摇",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "冰摇西柚美式采用双份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_flat_white",
+      "productName": "澳白 Flat White",
+      "productNameEn": "Flat White",
+      "aliases": [
+        "mstand澳白",
+        "小白咖啡"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_flat_white_regular_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧拼配（双份精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 热 / 双份精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "采用双份精萃短萃（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_flat_white_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 300,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧拼配（双份精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约300mL) / 冰 / 坚果黑巧拼配（双份精萃）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯冰饮与同规格采用相同浓缩基底，估算 130 mg（区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_dirty",
+      "productName": "Dirty",
+      "productNameEn": "Dirty Coffee",
+      "aliases": [
+        "mstand dirty",
+        "咸芝士dirty"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_dirty_regular_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯(220mL)",
+            "volumeMl": 220,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧拼配（双份精萃）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰鲜奶热浓缩分层",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "采用双份精萃浓缩（130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_oat_cookie_latte",
+      "productName": "燕麦曲奇拿铁",
+      "productNameEn": "Oat Cookie Cup Latte",
+      "aliases": [
+        "曲奇杯拿铁",
+        "可以吃的咖啡杯"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_cookie_latte_regular_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "曲奇杯标准份",
+            "volumeMl": 240,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "招牌燕麦曲奇杯 / 热 / 双份浓缩拿铁",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "曲奇杯拿铁采用标准双份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_oat_cookie_latte_auto_iced_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "曲奇杯标准份",
+            "volumeMl": 240,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "曲奇杯标准份(约240mL) / 冰 / 坚果黑巧拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "曲奇杯标准份冰饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_sea_salt_cheese_americano",
+      "productName": "海盐芝士黑咖",
+      "productNameEn": "Sea Salt Cheese Americano",
+      "aliases": [
+        "奶盖美式",
+        "mstand海盐黑咖"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_sea_salt_black_regular_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 海盐芝士奶盖 + 双份浓缩黑咖",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_sea_salt_cheese_americano_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 坚果黑巧拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "mstand_coconut_latte",
+      "productName": "生椰拿铁",
+      "productNameEn": "Coconut Latte",
+      "aliases": [
+        "mstand生椰拿铁"
+      ],
+      "category": "coconut_plant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "mstand_coconut_latte_regular_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "iced",
+            "beanOption": "坚果黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯 / 冰 / 生椰乳 + 双份浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "含 2 份意式浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "mstand_coconut_latte_auto_hot_std",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准杯",
+            "volumeMl": 360,
+            "temperature": "hot",
+            "beanOption": "坚果黑巧拼配",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_mstand_cn_menu",
+            "applicableSpec": "标准杯(约360mL) / 热 / 坚果黑巧拼配",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "标准杯热饮与同规格采用相同浓缩基底，估算 150 mg（区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ],
+  "brandGroup": "chain_coffee"
+}

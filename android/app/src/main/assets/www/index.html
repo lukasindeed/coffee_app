@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>咖啡余量</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <!-- 顶部原生风格标题栏 -->
+    <header class="app-navbar">
+      <div class="app-nav-title" id="appNavTitle">咖啡余量</div>
+      <button type="button" class="font-toggle-btn" id="btnLargeFont" aria-label="切换大字号">大字号</button>
+    </header>
+
+    <!-- 主页面滚动视口 -->
+    <main class="app-page-scroll" id="appPageScroll">
+      <div id="pageRoot" class="page-root"></div>
+    </main>
+
+    <!-- 底部四栏导航 -->
+    <nav class="app-tabbar" id="appTabBar">
+      <button type="button" class="app-tab active" data-tab="today">
+        <img src="./assets/tabs/today-active.png" data-icon="today" alt="" class="app-tab-icon" />
+        <span>今日</span>
+      </button>
+      <button type="button" class="app-tab" data-tab="records">
+        <img src="./assets/tabs/records.png" data-icon="records" alt="" class="app-tab-icon" />
+        <span>记录</span>
+      </button>
+      <button type="button" class="app-tab" data-tab="catalog">
+        <img src="./assets/tabs/catalog.png" data-icon="catalog" alt="" class="app-tab-icon" />
+        <span>咖啡库</span>
+      </button>
+      <button type="button" class="app-tab" data-tab="mine">
+        <img src="./assets/tabs/mine.png" data-icon="mine" alt="" class="app-tab-icon" />
+        <span>我的</span>
+      </button>
+    </nav>
+
+    <!-- 底部抽屉与确认框挂载层 -->
+    <div id="modalRoot"></div>
+    <div id="confirmRoot"></div>
+    <!-- 轻提示 Toast -->
+    <div id="toastEl" class="app-toast" hidden></div>
+  </div>
+
+  <script src="./bundle.js"></script>
+  <script src="./storage-adapter.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

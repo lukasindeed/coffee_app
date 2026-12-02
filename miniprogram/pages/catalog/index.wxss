@@ -1,0 +1,553 @@
+.search-box-card {
+  padding: 22rpx 24rpx;
+  margin-bottom: 18rpx;
+}
+
+.search-input-row {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+  background-color: #FAF6F0;
+  border: 1rpx solid #DFD3C3;
+  border-radius: 16rpx;
+  padding: 12rpx 20rpx;
+}
+
+.search-input {
+  flex: 1;
+  font-size: 27rpx;
+  color: #2C1A12;
+  min-height: 48rpx;
+}
+
+.clear-kw {
+  font-size: 24rpx;
+  color: #B45309;
+  font-weight: 600;
+  padding: 4rpx 8rpx;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.filter-scroll {
+  width: 100%;
+  white-space: nowrap;
+  margin-top: 16rpx;
+}
+
+.filter-scroll-sub {
+  margin-top: 12rpx;
+  padding-top: 12rpx;
+  border-top: 1rpx dashed #EFE6DA;
+}
+
+.group-scroll {
+  width: 100%;
+  white-space: nowrap;
+  margin-bottom: 14rpx;
+}
+
+.group-pill {
+  display: inline-block;
+  padding: 10rpx 20rpx;
+  border-radius: 999rpx;
+  background-color: #EFE7DC;
+  border: 1rpx solid #DED1C0;
+  font-size: 24rpx;
+  color: #5C4436;
+}
+
+.group-pill.active {
+  background-color: #B45309;
+  border-color: #B45309;
+  color: #FFFDF9;
+  font-weight: 700;
+}
+
+.filter-row {
+  display: inline-flex;
+  gap: 12rpx;
+}
+
+.filter-chip {
+  display: inline-block;
+  padding: 8rpx 18rpx;
+  border-radius: 999rpx;
+  font-size: 23rpx;
+  background-color: #F3ECE2;
+  color: #6B5344;
+}
+
+.filter-chip.active {
+  background-color: #FEF3C7;
+  color: #92400E;
+  font-weight: 700;
+  border: 1rpx solid #E5B254;
+}
+
+.brand-scroll {
+  width: 100%;
+  white-space: nowrap;
+  margin-bottom: 18rpx;
+}
+
+.brand-row {
+  display: inline-flex;
+  gap: 12rpx;
+  padding-bottom: 4rpx;
+}
+
+.brand-pill {
+  display: inline-block;
+  padding: 12rpx 22rpx;
+  border-radius: 16rpx;
+  background-color: #FFFDF9;
+  border: 1rpx solid #E5DACB;
+  font-size: 25rpx;
+  color: #5C4436;
+}
+
+.brand-pill.active {
+  background-color: #2C1A12;
+  border-color: #2C1A12;
+  color: #FAF6F0;
+  font-weight: 600;
+}
+
+.brand-scope-card {
+  padding: 20rpx 24rpx;
+  margin-bottom: 18rpx;
+  background-color: #FCF8F2;
+}
+
+.scope-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14rpx;
+}
+
+.scope-brand {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #2C1A12;
+  display: block;
+}
+
+.scope-stats {
+  font-size: 22rpx;
+  color: #8A7263;
+}
+
+.scope-toggle {
+  font-size: 22rpx;
+  color: #B45309;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.scope-details {
+  margin-top: 14rpx;
+  padding-top: 14rpx;
+  border-top: 1rpx dashed #E3D6C5;
+  font-size: 23rpx;
+  color: #6B5344;
+  line-height: 1.5;
+}
+
+.scope-p {
+  margin-bottom: 8rpx;
+}
+
+.scope-k {
+  font-weight: 600;
+  color: #2C1A12;
+}
+
+.result-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16rpx;
+  padding: 0 6rpx;
+  font-size: 23rpx;
+  color: #8A7263;
+}
+
+.custom-link {
+  color: #B45309;
+  font-weight: 600;
+}
+
+.product-card {
+  padding: 24rpx 26rpx;
+}
+
+.prod-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.prod-title-col {
+  flex: 1;
+}
+
+.prod-brand-line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10rpx;
+  margin-bottom: 4rpx;
+}
+
+.prod-brand {
+  font-size: 23rpx;
+  font-weight: 600;
+  color: #7A6254;
+}
+
+.cat-tag {
+  font-size: 20rpx;
+  padding: 2rpx 10rpx;
+  border-radius: 8rpx;
+  background-color: #F3ECE2;
+  color: #6B5344;
+}
+
+.seasonal-tag {
+  font-size: 20rpx;
+  padding: 2rpx 10rpx;
+  border-radius: 8rpx;
+  background-color: #F6ECE1;
+  color: #92400E;
+}
+
+.fav-star {
+  color: #D97706;
+  font-size: 24rpx;
+}
+
+.prod-name {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #2C1A12;
+  line-height: 1.35;
+}
+
+.prod-en {
+  font-size: 22rpx;
+  color: #988274;
+  margin-top: 2rpx;
+}
+
+.prod-right {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.prod-mg {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #B45309;
+}
+
+.prod-unit {
+  font-size: 21rpx;
+  font-weight: 500;
+  color: #7A6254;
+}
+
+.prod-missing-text {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #8A7263;
+}
+
+.prod-badge {
+  margin-top: 8rpx;
+}
+
+.prod-bottom {
+  margin-top: 16rpx;
+  padding-top: 14rpx;
+  border-top: 1rpx solid #F2E9DF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+
+.prod-spec-hint {
+  flex: 1;
+  font-size: 22rpx;
+  color: #8A7263;
+}
+
+.quick-log-pill {
+  padding: 10rpx 22rpx;
+  border-radius: 999rpx;
+  background-color: #FEF3C7;
+  color: #92400E;
+  font-size: 24rpx;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.empty-catalog-card {
+  text-align: center;
+  padding: 52rpx 32rpx;
+}
+
+.empty-title {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #2C1A12;
+}
+
+.empty-sub {
+  margin: 12rpx 0 28rpx;
+  font-size: 24rpx;
+  color: #8A7263;
+}
+
+.empty-btn-row {
+  display: flex;
+  gap: 16rpx;
+  justify-content: center;
+}
+
+.empty-custom-btn {
+  flex: 1;
+  max-width: 320rpx;
+  margin: 0;
+}
+
+/* 详情抽屉 */
+.detail-mask {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(44, 26, 18, 0.48);
+  z-index: 950;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.detail-sheet {
+  background-color: #FAF6F0;
+  border-top-left-radius: 32rpx;
+  border-top-right-radius: 32rpx;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.detail-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16rpx;
+  padding: 28rpx 32rpx 20rpx;
+  border-bottom: 1rpx solid #E9DFD3;
+}
+
+.detail-brand {
+  font-size: 23rpx;
+  color: #8A7263;
+}
+
+.detail-name {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C1A12;
+  margin-top: 4rpx;
+}
+
+.detail-close {
+  padding: 8rpx 14rpx;
+  font-size: 30rpx;
+  color: #8A7263;
+}
+
+.detail-body {
+  padding: 22rpx 32rpx;
+  max-height: 64vh;
+}
+
+.spec-group {
+  margin-bottom: 20rpx;
+}
+
+.spec-label {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #5C4436;
+  margin-bottom: 10rpx;
+}
+
+.spec-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.spec-chip {
+  padding: 10rpx 20rpx;
+  border-radius: 14rpx;
+  background-color: #FFFDF9;
+  border: 1rpx solid #DFD3C3;
+  font-size: 24rpx;
+  color: #5C4436;
+}
+
+.spec-chip.active {
+  background-color: #FEF3C7;
+  border-color: #D97706;
+  color: #92400E;
+  font-weight: 700;
+}
+
+.detail-caffeine-card {
+  background-color: #FFFDF9;
+  border: 1rpx solid #E5D6C3;
+  border-radius: 20rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.dc-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14rpx;
+}
+
+.dc-spec-line {
+  font-size: 24rpx;
+  color: #6B5344;
+}
+
+.dc-mg-row {
+  margin-top: 10rpx;
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+}
+
+.dc-mg {
+  font-size: 56rpx;
+  font-weight: 700;
+  color: #B45309;
+  line-height: 1.1;
+}
+
+.dc-unit {
+  font-size: 25rpx;
+  color: #6B5344;
+  font-weight: 600;
+}
+
+.dc-range {
+  margin-top: 6rpx;
+  font-size: 23rpx;
+  color: #92400E;
+}
+
+.dc-missing-title {
+  margin-top: 12rpx;
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #766458;
+}
+
+.seasonal-meta {
+  margin-top: 14rpx;
+  padding-top: 12rpx;
+  border-top: 1rpx dashed #EAE0D5;
+  font-size: 22rpx;
+  color: #8A7263;
+}
+
+.provenance-box {
+  background-color: #FFFDF9;
+  border: 1rpx solid #E9DFD3;
+  border-radius: 20rpx;
+  padding: 22rpx;
+  margin-bottom: 18rpx;
+}
+
+.lab-ref-box {
+  background-color: #F7F9FC;
+  border-color: #DAE4F0;
+}
+
+.prov-sec-title {
+  font-size: 26rpx;
+  font-weight: 700;
+  color: #2C1A12;
+  margin-bottom: 12rpx;
+}
+
+.prov-row {
+  font-size: 23rpx;
+  color: #5C4436;
+  margin-bottom: 8rpx;
+  line-height: 1.48;
+  word-break: break-word;
+}
+
+.prov-k {
+  font-weight: 600;
+  color: #2C1A12;
+}
+
+.hist-flag {
+  color: #B45309;
+  font-weight: 600;
+}
+
+.copy-url-row {
+  margin-top: 14rpx;
+  padding: 12rpx 16rpx;
+  background-color: #FAF6F0;
+  border-radius: 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14rpx;
+}
+
+.url-preview {
+  flex: 1;
+  min-width: 0;
+  font-size: 21rpx;
+  color: #8A7263;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.copy-btn {
+  font-size: 23rpx;
+  font-weight: 600;
+  color: #B45309;
+  flex-shrink: 0;
+}
+
+.detail-footer {
+  display: flex;
+  gap: 18rpx;
+  padding: 20rpx 32rpx 28rpx;
+  border-top: 1rpx solid #E9DFD3;
+}
+
+.fav-btn {
+  flex: 1;
+}
+
+.log-btn {
+  flex: 1.6;
+}

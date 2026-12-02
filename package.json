@@ -1,0 +1,21 @@
+{
+  "name": "caffeine-miniapp",
+  "version": "1.2.4",
+  "private": true,
+  "description": "咖啡余量 — 无需登录的咖啡因摄入记录与代谢曲线微信小程序",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "data:validate": "node scripts/data-validate.js",
+    "data:build": "node scripts/data-build.js",
+    "data:report": "node scripts/data-report.js",
+    "data:refresh": "node scripts/data-refresh.js",
+    "data:add": "node scripts/data-auto-sync.js --add",
+    "data:sync": "node scripts/data-auto-sync.js",
+    "preview": "node scripts/preview-server.js",
+    "android:sync": "node scripts/android-sync.js",
+    "android:build": "node scripts/android-build.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

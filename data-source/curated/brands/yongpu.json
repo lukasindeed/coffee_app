@@ -1,0 +1,281 @@
+{
+  "brandId": "yongpu",
+  "brandGroup": "packaged_homemade",
+  "brandName": "永璞 / 隅田川",
+  "brandNameEn": "Yongpu & Tasogare",
+  "aliases": [
+    "永璞",
+    "隅田川",
+    "闪萃咖啡液",
+    "飞碟冻干",
+    "yongpu",
+    "tasogare"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "基于永璞咖啡与隅田川咖啡官方包装明示规格核实，覆盖永璞 25g 闪萃浓缩液、飞碟冻干、隅田川 18g 胶囊液与 10g 标准挂耳咖啡。",
+  "unverifiedMenuScope": "限定风味茶咖液（如柠檬红茶浓缩液）可参考茶饮类目。",
+  "products": [
+    {
+      "productId": "yongpu_flash_liquid_25g",
+      "productName": "永璞·闪萃浓缩咖啡液 (25g无糖/榛果)",
+      "productNameEn": "Yongpu Espresso Liquid Capsule (25g)",
+      "aliases": [
+        "永璞咖啡液",
+        "闪萃咖啡液",
+        "飞碟咖啡液"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "yongpu_liquid_25g_official",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗(25g浓缩液)",
+            "volumeMl": 250,
+            "temperature": "ambient",
+            "beanOption": "10倍闪萃意式无糖/榛果风味浓缩液",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 85,
+          "caffeineRangeMg": [
+            70,
+            105
+          ],
+          "evidenceType": "official",
+          "provenance": {
+            "sourceId": "src_yongpu_tasogare",
+            "applicableSpec": "单颗 25g 便携浓缩咖啡液（兑水或奶约 250mL）",
+            "rawValue": 85,
+            "rawUnit": "mg/颗",
+            "conversionNote": "永璞官方产品客服与检测说明单颗 25g 经典闪萃咖啡液含咖啡因约 85 mg/颗",
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "yongpu_cocoa_liquid_25g",
+      "productName": "永璞·黑巧摩卡闪萃咖啡液 (25g)",
+      "productNameEn": "Yongpu Dark Cocoa Coffee Liquid",
+      "aliases": [
+        "永璞摩卡液",
+        "永璞可可咖啡液"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "yongpu_cocoa_liquid_25g_est",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗(25g浓缩液)",
+            "volumeMl": 250,
+            "temperature": "ambient",
+            "beanOption": "闪萃咖啡液 + 可可液配料",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 81,
+          "caffeineRangeMg": [
+            66,
+            102
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_yongpu_tasogare",
+            "applicableSpec": "单颗 25g 含可可风味浓缩液",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "coffee_concentrate_liquid_10ml",
+                  "quantity": 2.2,
+                  "unit": "10ml_conc"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 0.5,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "约 22g 咖啡浓缩液（75 mg）叠加可可配料（6 mg），合计约 81 mg（区间 66–102 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "yongpu_ufo_freeze_dried",
+      "productName": "永璞·飞碟冻干精品即溶咖啡 (2.5g)",
+      "productNameEn": "Yongpu UFO Freeze-Dried Coffee (2.5g)",
+      "aliases": [
+        "永璞冻干",
+        "飞碟咖啡"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "instant_coffee"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "yongpu_ufo_2_5g_ambient",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗(2.5g纯粉)",
+            "volumeMl": 240,
+            "temperature": "ambient",
+            "beanOption": "100%阿拉比卡飞碟冻干粉",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 105,
+          "caffeineRangeMg": [
+            85,
+            125
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_yongpu_tasogare",
+            "applicableSpec": "单颗 2.5g 冻干纯咖啡粉",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "freeze_dried_arabica_gram",
+                  "quantity": 2.5,
+                  "unit": "g_powder"
+                }
+              ],
+              "formulaText": "2.5g 纯阿拉比卡冻干粉估算 2.5 × 42 mg = 105 mg（区间 85–125 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tasogare_drip_bag_10g",
+      "productName": "隅田川·锁鲜挂耳咖啡 (10g/包)",
+      "productNameEn": "Tasogare Drip Bag Coffee (10g)",
+      "aliases": [
+        "隅田川挂耳",
+        "小红袋挂耳",
+        "挂耳咖啡"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tasogare_drip_10g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单包挂耳(10g粉)",
+            "volumeMl": 180,
+            "temperature": "hot",
+            "beanOption": "100%阿拉比卡研磨挂耳粉",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 100,
+          "caffeineRangeMg": [
+            80,
+            120
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_yongpu_tasogare",
+            "applicableSpec": "单包 10g 研磨咖啡粉热冲约 150–180mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 10,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "标准 10g 挂耳包热冲萃出约 10 × 10 mg = 100 mg（区间 80–120 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "tasogare_capsule_liquid_18g",
+      "productName": "隅田川·百搭锁鲜胶囊咖啡液 (18g)",
+      "productNameEn": "Tasogare Capsule Coffee Liquid (18g)",
+      "aliases": [
+        "隅田川咖啡液",
+        "隅田川胶囊液"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "tasogare_liquid_18g_ambient",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单颗(18g浓缩液)",
+            "volumeMl": 200,
+            "temperature": "ambient",
+            "beanOption": "13倍鲜萃无糖咖啡液",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 61,
+          "caffeineRangeMg": [
+            50,
+            76
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_yongpu_tasogare",
+            "applicableSpec": "单颗 18g 胶囊咖啡液",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "coffee_concentrate_liquid_10ml",
+                  "quantity": 1.8,
+                  "unit": "10ml_conc"
+                }
+              ],
+              "formulaText": "18g 鲜萃浓缩咖啡液估算 1.8 × 34 mg = 61 mg（区间 50–76 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

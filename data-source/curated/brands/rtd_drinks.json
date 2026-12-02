@@ -1,0 +1,345 @@
+{
+  "brandId": "rtd_drinks",
+  "brandGroup": "packaged_homemade",
+  "brandName": "即饮瓶装（炭仌/三得利等）",
+  "brandNameEn": "RTD Coffee & Tea",
+  "aliases": [
+    "炭仌",
+    "农夫山泉咖啡",
+    "三得利",
+    "boss咖啡",
+    "星倍醇",
+    "东鹏大咖",
+    "东方树叶",
+    "tanbing",
+    "suntory"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-01",
+  "verifiedMenuScope": "收录即饮咖啡与瓶装茶常见规格。已知标签下限和配方估算在各规格详情中分别说明。",
+  "unverifiedMenuScope": "部分即饮咖啡尚缺可复核的单份点估计，保留饮用记录但不计入摄入量。",
+  "products": [
+    {
+      "productId": "rtd_tanbing_black_270ml",
+      "productName": "农夫山泉·炭仌无糖黑咖",
+      "productNameEn": "Nongfu Spring Tanbing Black Coffee",
+      "aliases": [
+        "炭仌黑咖",
+        "农夫山泉黑咖啡",
+        "炭仌900ml"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "rtd_extract"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "rtd_tanbing_black_270ml_can",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "铝罐整罐(270mL)",
+            "volumeMl": 270,
+            "temperature": "ambient",
+            "beanOption": "100%阿拉比卡现磨滴滤无菌灌装",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": null,
+          "caffeineRangeMg": null,
+          "evidenceType": "missing",
+          "provenance": {
+            "applicableSpec": "铝罐整罐(270mL)",
+            "missingReason": "现有资料仅涉及包装下限，缺少可核对的本批次标签及单份点估计。"
+          }
+        },
+        {
+          "variantId": "rtd_tanbing_black_900ml_cup",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "900mL大瓶倒一杯(250mL)",
+            "volumeMl": 250,
+            "temperature": "iced",
+            "beanOption": "炭仌 900mL 畅饮瓶单次 250mL",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": null,
+          "caffeineRangeMg": null,
+          "evidenceType": "missing",
+          "provenance": {
+            "applicableSpec": "900mL大瓶倒一杯(250mL)",
+            "missingReason": "尚缺该规格可复核的单份咖啡因点估计。"
+          }
+        }
+      ]
+    },
+    {
+      "productId": "rtd_tanbing_latte_270ml",
+      "productName": "农夫山泉·炭仌低糖/无蔗糖拿铁",
+      "productNameEn": "Tanbing RTD Latte (270mL)",
+      "aliases": [
+        "炭仌拿铁",
+        "炭仌生椰拿铁"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "rtd_extract"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "rtd_tanbing_latte_270ml_can",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "铝罐整罐(270mL)",
+            "volumeMl": 270,
+            "temperature": "ambient",
+            "beanOption": "阿拉比卡咖啡萃取液 + 生牛乳",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": null,
+          "caffeineRangeMg": null,
+          "evidenceType": "missing",
+          "provenance": {
+            "applicableSpec": "铝罐整罐(270mL)",
+            "missingReason": "现有资料仅涉及包装下限，缺少可核对的本批次标签及单份点估计。"
+          }
+        }
+      ]
+    },
+    {
+      "productId": "rtd_suntory_boss_black",
+      "productName": "三得利·CRAFT BOSS 无糖黑咖（日本版 500mL）",
+      "productNameEn": "Suntory BOSS Craft Black Coffee (500mL)",
+      "aliases": [
+        "三得利黑咖啡",
+        "boss咖啡",
+        "伯仕咖啡"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "rtd_extract"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "rtd_suntory_boss_500ml_bottle",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "整瓶(500mL)",
+            "volumeMl": 500,
+            "temperature": "ambient",
+            "beanOption": "日本版 · 条码 4901777382718",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 200,
+          "caffeineRangeMg": null,
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_suntory_craft_black_jp",
+            "packageBarcode": "4901777382718",
+            "rawValue": 40,
+            "rawUnit": "mg/100mL",
+            "applicableSpec": "仅适用于日本版 500mL、条码 4901777382718",
+            "conversionNote": "厂家参考浓度约 40 mg/100mL，500mL 整瓶约 200 mg。其他条码或配方请按实际标签自定义记录。"
+          }
+        }
+      ]
+    },
+    {
+      "productId": "rtd_starbucks_doubleshot",
+      "productName": "星巴克·星倍醇浓咖啡饮料 (228mL罐装)",
+      "productNameEn": "Starbucks Doubleshot Espresso Can (228mL)",
+      "aliases": [
+        "星倍醇",
+        "小绿罐星巴克",
+        "星巴克罐装咖啡"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "rtd_extract"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "rtd_sbux_doubleshot_228ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "整罐(228mL)",
+            "volumeMl": 228,
+            "temperature": "ambient",
+            "beanOption": "星巴克浓咖啡饮料（经典浓郁/黑醇摩卡）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": null,
+          "caffeineRangeMg": null,
+          "evidenceType": "missing",
+          "provenance": {
+            "applicableSpec": "整罐(228mL)",
+            "missingReason": "尚缺该规格可复核的单份咖啡因点估计。"
+          }
+        }
+      ]
+    },
+    {
+      "productId": "rtd_dongpeng_daka",
+      "productName": "东鹏大咖·生椰拿铁 / 经典拿铁",
+      "productNameEn": "Eastroc Daka RTD Latte",
+      "aliases": [
+        "东鹏大咖",
+        "大咖拿铁"
+      ],
+      "category": "rtd_instant",
+      "caffeineSources": [
+        "rtd_extract"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "rtd_dongpeng_daka_330ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "小瓶装(330mL)",
+            "volumeMl": 330,
+            "temperature": "ambient",
+            "beanOption": "阿拉比卡拼配罗布斯塔咖啡液（≥200mg/kg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": null,
+          "caffeineRangeMg": null,
+          "evidenceType": "missing",
+          "provenance": {
+            "applicableSpec": "小瓶装(330mL)",
+            "missingReason": "原收录的标签下限为 ≥200 mg/kg；缺少净质量和单瓶点估计。尚缺该规格可复核的单份咖啡因点估计。",
+            "sourceTitle": "东鹏饮料产品目录（用于核对规格）",
+            "sourceUrl": "https://szeastroc.com/product/?cid=22"
+          }
+        },
+        {
+          "variantId": "rtd_dongpeng_daka_500ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大瓶装(500mL)",
+            "volumeMl": 500,
+            "temperature": "ambient",
+            "beanOption": "阿拉比卡拼配罗布斯塔咖啡液（≥200mg/kg）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": null,
+          "caffeineRangeMg": null,
+          "evidenceType": "missing",
+          "provenance": {
+            "applicableSpec": "大瓶装(500mL)",
+            "missingReason": "尚缺该规格可复核的单份咖啡因点估计。",
+            "sourceTitle": "东鹏饮料产品目录（用于核对规格）",
+            "sourceUrl": "https://szeastroc.com/product/?cid=22"
+          }
+        }
+      ]
+    },
+    {
+      "productId": "rtd_unsweetened_tea_500ml",
+      "productName": "无糖纯茶瓶装（三得利乌龙茶 / 东方树叶）",
+      "productNameEn": "Unsweetened Bottled Tea (Suntory Oolong / Oriental Leaf 500mL)",
+      "aliases": [
+        "东方树叶",
+        "三得利乌龙茶",
+        "无糖乌龙茶",
+        "东方树叶茉莉花茶"
+      ],
+      "category": "pure_fruit_tea",
+      "caffeineSources": [
+        "tea"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-01",
+      "variants": [
+        {
+          "variantId": "rtd_oolong_tea_500ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准瓶装(500mL)",
+            "volumeMl": 500,
+            "temperature": "ambient",
+            "beanOption": "乌龙茶/红茶原叶萃取纯茶汤",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 100,
+          "caffeineRangeMg": [
+            70,
+            140
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_efsa_caffeine_2015",
+            "applicableSpec": "500mL 无糖乌龙茶/红茶整瓶（约 20 mg/100mL）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_pure_brewed_100ml",
+                  "quantity": 5,
+                  "unit": "100ml_tea"
+                }
+              ],
+              "formulaText": "500mL 原叶无糖茶整瓶按每 100mL 约 20 mg 计算，合计 100 mg（区间 70–140 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "rtd_jasmine_green_500ml",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准瓶装(500mL)",
+            "volumeMl": 500,
+            "temperature": "ambient",
+            "beanOption": "茉莉花茶/绿茶原叶轻萃（约14mg/100mL）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 70,
+          "caffeineRangeMg": [
+            49,
+            98
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_efsa_caffeine_2015",
+            "applicableSpec": "500mL 茉莉花茶/青柑普洱/绿茶整瓶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "tea_pure_brewed_100ml",
+                  "quantity": 3.5,
+                  "unit": "100ml_tea"
+                }
+              ],
+              "formulaText": "茉莉花茶瓶装浓度略温和，整瓶 500mL 估算约 70 mg（区间 49–98 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}
