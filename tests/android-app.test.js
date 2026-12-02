@@ -131,7 +131,7 @@ test('Android 原生存储桥接适配器支持按月分块读写、写失败原
   assert.deepEqual(secondRepo.getFavoriteVariantIds(), [found.variant.variantId]);
 });
 
-test('android-sync 脚本可将完整核心模块、31 品牌咖啡库与离线界面同步至 Android assets', () => {
+test('android-sync 脚本可将完整核心模块、32 品牌咖啡库与离线界面同步至 Android assets', () => {
   const res = syncAndroidAssets();
   assert.ok(res.bundleBytes > 100 * 1024, 'bundle.js 应包含完整核心代码与咖啡库');
 
@@ -159,6 +159,6 @@ test('android-sync 脚本可将完整核心模块、31 品牌咖啡库与离线�
   vm.runInContext(bundleCode, sandbox);
 
   assert.ok(sandbox.window.CaffeineMiniCore, 'window.CaffeineMiniCore 应成功挂载');
-  assert.equal(sandbox.window.CaffeineMiniCore.COFFEE_CATALOG.brands.length, 31);
+  assert.equal(sandbox.window.CaffeineMiniCore.COFFEE_CATALOG.brands.length, COFFEE_CATALOG.brands.length);
   assert.equal(sandbox.window.CaffeineMiniCore.COFFEE_CATALOG.products.length, COFFEE_CATALOG.products.length);
 });

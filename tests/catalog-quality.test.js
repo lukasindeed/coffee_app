@@ -22,7 +22,7 @@ function clone(obj) {
   return JSON.parse(JSON.stringify(obj));
 }
 
-test('内置发布咖啡与茶饮库通过全部数据质量校验，完整覆盖 31 个品牌四大场景且数值覆盖率 >= 99%', () => {
+test('内置发布咖啡与茶饮库通过全部数据质量校验，完整覆盖 32 个品牌四大场景且数值覆盖率 >= 99%', () => {
   const dataset = loadDatasetFromDisk();
   const validation = validateDataset(dataset);
   assert.equal(validation.valid, true, `校验错误: ${validation.errors.join('; ')}`);
@@ -215,6 +215,26 @@ test('咖啡与茶饮库检索：支持场景分组、细分品类、中英文�
   const byFuxuanDiavolitto = searchCatalogProducts(COFFEE_CATALOG, { keyword: '馥旋 Diavolitto' });
   assert.equal(byFuxuanDiavolitto.length, 1);
   assert.equal(byFuxuanDiavolitto[0].defaultVariant.caffeineMg, 150);
+
+  // 星巴克臻选 / 星巴克甄选（同音字容错）/ Starbucks Reserve 检索与规格核验
+  const byReserveTypo = searchCatalogProducts(COFFEE_CATALOG, { keyword: '星巴克甄选' });
+  assert.equal(byReserveTypo.length, 13, '搜「星巴克甄选」应命中全部 13 款星巴克臻选饮品');
+  assert.ok(byReserveTypo.every((p) => p.brandId === 'starbucks_reserve'));
+
+  const byReserveBarrel = searchCatalogProducts(COFFEE_CATALOG, { keyword: '甄选 威士忌桶酿冷萃' });
+  assert.equal(byReserveBarrel.length, 1);
+  assert.equal(byReserveBarrel[0].productId, 'sbux_reserve_whiskey_barrel_cold_brew');
+  assert.equal(byReserveBarrel[0].defaultVariant.caffeineMg, 136);
+
+  const byReserveNitro = searchCatalogProducts(COFFEE_CATALOG, { keyword: '星巴克甄选 氮气冷萃' });
+  assert.equal(byReserveNitro.length, 1);
+  assert.equal(byReserveNitro[0].productId, 'sbux_reserve_nitro_cold_brew');
+  assert.equal(byReserveNitro[0].defaultVariant.caffeineMg, 220);
+
+  const byReservePourOver = searchCatalogProducts(COFFEE_CATALOG, { keyword: '甄选手冲' });
+  assert.ok(byReservePourOver.length >= 1);
+  assert.equal(byReservePourOver[0].productId, 'sbux_reserve_pour_over');
+  assert.equal(byReservePourOver[0].defaultVariant.caffeineMg, 150);
 });
 
 test('模糊检索：忽略大小写/空格/标点/全角，容忍多打少打、错别字与无空格连打', () => {

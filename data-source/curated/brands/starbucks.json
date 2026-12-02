@@ -11,7 +11,7 @@
   "region": "CN-MAINLAND",
   "collectedAt": "2026-12-01",
   "verifiedMenuScope": "基于星巴克中国官网（starbucks.com.cn/menu/beverages/）公开饮品目录及中国内地门店标准意式、冷萃、冰震浓缩、星冰乐与茶瓦纳出品体系核实（中杯Tall 355mL / 大杯Grande 473mL / 超大杯Venti 592mL）。",
-  "unverifiedMenuScope": "星巴克臻选烘焙工坊（Roastery）部分吧台特调鸡尾酒咖及不含咖啡因的纯花草茶/星冰乐无咖奶油款未纳入；严格基于大陆配方与权威原料基准计算，绝不套用美国 starbucks.com 数值冒充中国官方数据。",
+  "unverifiedMenuScope": "星巴克臻选（Reserve）常驻意式/冷萃/手冲系列已单独收录于「星巴克臻选」品牌；烘焙工坊吧台含酒精鸡尾酒咖及不含咖啡因的纯花草茶/星冰乐无咖奶油款未纳入；严格基于大陆配方与权威原料基准计算，绝不套用美国 starbucks.com 数值冒充中国官方数据。",
   "products": [
     {
       "productId": "starbucks_americano",

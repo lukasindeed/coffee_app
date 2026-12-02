@@ -68,6 +68,18 @@
       "notes": "星巴克中国官网公开浓缩咖啡、星冰乐、冷萃、茶瓦纳分类菜单及精萃浓缩（Ristretto）/经典浓缩/金烘浓缩出品体系；按中国内地杯型与浓缩份数结合权威原料基准估算，绝不引用星巴克美国官网数值冒充大陆官方公布。"
     },
     {
+      "sourceId": "src_starbucks_reserve_cn_menu",
+      "title": "星巴克中国臻选门店（Starbucks Reserve）与烘焙工坊公开常驻菜单及出品规格",
+      "organization": "星巴克企业管理（中国）有限公司",
+      "sourceType": "official_recipe",
+      "region": "CN-MAINLAND",
+      "url": "https://www.starbucks.com.cn/menu/beverages/",
+      "publishedAt": "2025-06-01",
+      "verifiedAt": "2026-12-02",
+      "isHistoricalSample": false,
+      "notes": "覆盖星巴克中国臻选门店（Reserve Bar）及烘焙工坊常驻黑鹰（Black Eagle）意式浓缩体系、臻选冷萃/氮气冷萃/威士忌桶酿冷萃、手冲/虹吸单品咖啡与臻选创意特调；严格依据中国大陆门店浓缩份数、净液量与干粉克重结合权威原料基准估算，绝不引用美国星巴克官网数据。"
+    },
+    {
       "sourceId": "src_cotti_cn_menu",
       "title": "库迪咖啡（COTTI COFFEE）中国大陆公开产品线与标准出品说明",
       "organization": "库迪咖啡（天津）有限公司",

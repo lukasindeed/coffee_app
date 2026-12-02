@@ -174,7 +174,7 @@
     <view class="explain-block">
       <view class="exp-h">2. 咖啡数据库四级标记原则</view>
       <view class="exp-p">
-        内置咖啡库（版本 {{catalogVersion}}）覆盖 31 个品牌或集合的中国大陆饮品：
+        内置咖啡库（版本 {{catalogVersion}}）覆盖 {{otaStatus.brandCount}} 个品牌或集合的中国大陆饮品：
       </view>
       <view class="exp-p">· <text class="b-strong">官方公布</text>：中国大陆品牌官方营养/咖啡因公示数据（绝不将海外同名官网直接充当大陆官方数值）。</view>
       <view class="exp-p">· <text class="b-strong">抽样实测</text>：具备明确样品规格与可换算单杯质量的检测报告；若报告仅提供 mg/kg 且无单杯净重，仅保留检测参考而不直接当成每杯含量。</view>

@@ -26,6 +26,18 @@
         { "id": "venti", "cupSize": "超大杯(592mL)", "volumeMl": 592, "shots": 2, "americanoShots": 4, "icedShots": 3, "teaScale": 1.45 }
       ]
     },
+    "starbucks_reserve": {
+      "sourceId": "src_starbucks_reserve_cn_menu",
+      "allowOfficial": false,
+      "espressoBaseline": "espresso_standard_shot_arabica",
+      "ristrettoBaseline": "espresso_ristretto_shot",
+      "defaultBean": "臻选单品浓缩（黑鹰萃取）",
+      "soeBean": "当季臻选单一产地 SOE",
+      "cups": [
+        { "id": "tall", "cupSize": "中杯 Tall(355mL)", "volumeMl": 355, "shots": 2, "americanoShots": 2, "teaScale": 1 },
+        { "id": "grande", "cupSize": "大杯 Grande(473mL)", "volumeMl": 473, "shots": 2, "americanoShots": 3, "teaScale": 1.25 }
+      ]
+    },
     "cotti": {
       "sourceId": "src_cotti_cn_menu",
       "allowOfficial": false,

@@ -65,7 +65,7 @@ function sha256File(filePath) {
 function main() {
   const isDebug = process.argv.includes('--debug');
   const syncRes = syncAndroidAssets();
-  console.log(`📦 已同步核心代码与 31 品牌咖啡库 (${(syncRes.bundleBytes / 1024).toFixed(1)} KB)`);
+  console.log(`📦 已同步核心代码与最新品牌咖啡库 (${(syncRes.bundleBytes / 1024).toFixed(1)} KB)`);
 
   const javaHome = resolveJavaHome();
   const androidSdk = resolveAndroidSdk();

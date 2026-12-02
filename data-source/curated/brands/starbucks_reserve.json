@@ -1,0 +1,1612 @@
+{
+  "brandId": "starbucks_reserve",
+  "brandGroup": "boutique_convenience",
+  "brandName": "星巴克臻选",
+  "brandNameEn": "Starbucks Reserve China",
+  "aliases": [
+    "星巴克甄选",
+    "臻选",
+    "甄选",
+    "星巴克臻选烘焙工坊",
+    "星巴克烘焙工坊",
+    "星巴克黑鹰",
+    "starbucks reserve",
+    "reserve",
+    "roastery",
+    "sbux reserve",
+    "xbkzx"
+  ],
+  "region": "CN-MAINLAND",
+  "collectedAt": "2026-12-02",
+  "verifiedMenuScope": "基于星巴克中国臻选门店（Starbucks Reserve）及上海烘焙工坊公开常驻菜单核实，覆盖黑鹰半自动意式浓缩系列（臻选美式/拿铁/澳白/卡布奇诺/黑巧摩卡/烟熏奶油拿铁/绵云美式/臻选浓缩）、臻选冷萃/气致氮气冷萃/威士忌桶酿冷萃、臻选单品手冲（V60/虹吸/Chemex）与臻选阿芙佳朵。",
+  "unverifiedMenuScope": "Bar Mixato 吧台含酒精鸡尾酒咖、单店极少数快闪试验款及无咖啡因纯茶/纯乳甜品未纳入；臻选单一产地豆随产季轮换，均采用 100% 阿拉比卡单品或臻选拼配，按中国大陆门店萃取份数与权威原料基准估算，严禁套用美国 starbucks.com 数值冒充中国官方数据。",
+  "products": [
+    {
+      "productId": "sbux_reserve_americano",
+      "productName": "臻选美式咖啡",
+      "productNameEn": "Reserve Caffè Americano",
+      "aliases": [
+        "臻选美式",
+        "甄选美式",
+        "臻选冰美式",
+        "臻选热美式",
+        "黑鹰美式",
+        "reserve americano"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_americano_tall_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 热 / 黑鹰 2 份臻选单品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯臻选热美式含 2 份 100% 阿拉比卡臻选单品浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_americano_tall_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 冰 / 黑鹰 2 份臻选单品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯臻选冰美式含 2 份 100% 阿拉比卡臻选单品浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_americano_grande_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 冰 / 黑鹰 3 份臻选单品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯臻选冰美式含 3 份 100% 阿拉比卡臻选单品浓缩（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_americano_grande_hot_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 热 / 黑鹰 3 份臻选单品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯臻选热美式含 3 份 100% 阿拉比卡臻选单品浓缩（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_latte",
+      "productName": "臻选拿铁",
+      "productNameEn": "Reserve Caffè Latte",
+      "aliases": [
+        "甄选拿铁",
+        "臻选冰拿铁",
+        "臻选热拿铁",
+        "黑鹰拿铁",
+        "reserve latte"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_latte_tall_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 热 / 黑鹰双份臻选单品浓缩 + 蒸煮鲜奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "臻选吧台黑鹰半自动机标配双份浓缩萃取（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_latte_tall_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 冰 / 黑鹰双份臻选单品浓缩 + 牛奶",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯臻选冰拿铁含 2 份臻选单品浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_latte_grande_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 热 / 2 份臻选单品浓缩（不按牛奶容量放大）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯臻选热拿铁仍采用 2 份臻选单品浓缩（150 mg，区间 124–176 mg），不随杯容量放大"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_latte_grande_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 冰 / 2 份臻选单品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯臻选冰拿铁含 2 份臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_flat_white",
+      "productName": "臻选澳白 / 馥芮白",
+      "productNameEn": "Reserve Flat White",
+      "aliases": [
+        "臻选澳白",
+        "甄选澳白",
+        "臻选馥芮白",
+        "甄选馥芮白",
+        "reserve flat white",
+        "flat white"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "ristretto"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_flat_white_tall_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "臻选精萃单品浓缩 Ristretto",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 热 / 2 份臻选精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯臻选馥芮白含 2 份精萃浓缩 Ristretto（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_flat_white_tall_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "臻选精萃单品浓缩 Ristretto",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 130,
+          "caffeineRangeMg": [
+            108,
+            152
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 冰 / 2 份臻选精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯臻选冰馥芮白含 2 份精萃浓缩 Ristretto（2 × 65 mg = 130 mg，区间 108–152 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_flat_white_grande_hot_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "臻选精萃单品浓缩 Ristretto",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 热 / 3 份臻选精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯臻选馥芮白含 3 份精萃浓缩 Ristretto（3 × 65 mg = 195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_flat_white_grande_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "臻选精萃单品浓缩 Ristretto",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 195,
+          "caffeineRangeMg": [
+            162,
+            228
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 冰 / 3 份臻选精萃浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_ristretto_shot",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯臻选冰馥芮白含 3 份精萃浓缩 Ristretto（3 × 65 mg = 195 mg，区间 162–228 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_cappuccino",
+      "productName": "臻选卡布奇诺",
+      "productNameEn": "Reserve Cappuccino",
+      "aliases": [
+        "臻选卡布",
+        "甄选卡布奇诺",
+        "reserve cappuccino"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_cappuccino_tall_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 热 / 2 份臻选浓缩 + 绵密热奶泡",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯臻选卡布奇诺含 2 份臻选单品浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_cappuccino_grande_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 热 / 2 份臻选浓缩 + 绵密热奶泡",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯臻选卡布奇诺含 2 份臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_dark_mocha",
+      "productName": "臻选黑巧摩卡",
+      "productNameEn": "Reserve Dark Chocolate Mocha",
+      "aliases": [
+        "臻选摩卡",
+        "甄选摩卡",
+        "黑巧摩卡",
+        "reserve mocha"
+      ],
+      "category": "mocha_cocoa",
+      "caffeineSources": [
+        "espresso",
+        "cocoa"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_dark_mocha_tall_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩 + 黑巧克力可可酱",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 热 / 2 份臻选浓缩 + 黑巧克力可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份臻选浓缩（150 mg）+ 黑巧可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_dark_mocha_tall_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩 + 黑巧克力可可酱",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 冰 / 2 份臻选浓缩 + 黑巧克力可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份臻选浓缩（150 mg）+ 黑巧可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_dark_mocha_grande_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩 + 黑巧克力可可酱",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 热 / 2 份臻选浓缩 + 黑巧克力可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份臻选浓缩（150 mg）+ 黑巧可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_dark_mocha_grande_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩 + 黑巧克力可可酱",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 162,
+          "caffeineRangeMg": [
+            132,
+            196
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 冰 / 2 份臻选浓缩 + 黑巧克力可可酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                },
+                {
+                  "baselineId": "mocha_cocoa_sauce_serving",
+                  "quantity": 1,
+                  "unit": "serving"
+                }
+              ],
+              "formulaText": "2 份臻选浓缩（150 mg）+ 黑巧可可酱（12 mg）= 162 mg（区间 132–196 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_smoked_butterscotch_latte",
+      "productName": "烟熏奶油风味拿铁",
+      "productNameEn": "Reserve Smoked Butterscotch Latte",
+      "aliases": [
+        "烟熏奶油拿铁",
+        "臻选烟熏奶油拿铁",
+        "甄选烟熏奶油拿铁",
+        "smoked butterscotch"
+      ],
+      "category": "milk_coffee",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_smoked_latte_tall_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 热 / 2 份臻选浓缩 + 烟熏奶油风味酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "烟熏奶油风味酱不含咖啡因，咖啡因来自 2 份臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_smoked_latte_tall_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 冰 / 2 份臻选浓缩 + 烟熏奶油风味酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "2 份臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_smoked_latte_grande_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 热 / 2 份臻选浓缩 + 烟熏奶油风味酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "2 份臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_smoked_latte_grande_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 冰 / 2 份臻选浓缩 + 烟熏奶油风味酱",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "2 份臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_cloud_americano",
+      "productName": "绵云美式",
+      "productNameEn": "Reserve Cloud Americano",
+      "aliases": [
+        "臻选绵云美式",
+        "甄选绵云美式",
+        "冰绵云美式",
+        "cloud americano"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_cloud_americano_tall_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩 + 冷奶沫绵云",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 冰 / 2 份臻选浓缩 + 绵密冷奶沫",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "中杯绵云美式含 2 份臻选单品浓缩（2 × 75 mg = 150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_cloud_americano_grande_iced_3shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩 + 冷奶沫绵云",
+            "isDecaf": false,
+            "shotCount": 3
+          },
+          "caffeineMg": 225,
+          "caffeineRangeMg": [
+            186,
+            264
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 冰 / 3 份臻选浓缩 + 绵密冷奶沫",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 3,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "大杯绵云美式含 3 份臻选单品浓缩（3 × 75 mg = 225 mg，区间 186–264 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_espresso",
+      "productName": "臻选浓缩咖啡",
+      "productNameEn": "Reserve Espresso (Solo / Doppio)",
+      "aliases": [
+        "臻选浓缩",
+        "甄选浓缩",
+        "黑鹰浓缩",
+        "臻选双份浓缩",
+        "reserve espresso"
+      ],
+      "category": "classic_black",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_espresso_solo_hot_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单份 Solo(约30mL)",
+            "volumeMl": 30,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "单份 Solo(约30mL) / 热 / 1 份臻选单品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "1 份 100% 阿拉比卡臻选单品浓缩（75 mg，区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_espresso_doppio_hot_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "双份 Doppio(约60mL)",
+            "volumeMl": 60,
+            "temperature": "hot",
+            "beanOption": "臻选单品浓缩（黑鹰萃取）",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "双份 Doppio(约60mL) / 热 / 2 份臻选单品浓缩",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "2 份 100% 阿拉比卡臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_cold_brew",
+      "productName": "臻选冷萃咖啡",
+      "productNameEn": "Reserve Cold Brew",
+      "aliases": [
+        "臻选冷萃",
+        "甄选冷萃",
+        "reserve cold brew"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_cold_brew_tall",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "cold_brew",
+            "beanOption": "臻选单一产地冷萃豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 136,
+          "caffeineRangeMg": [
+            106,
+            172
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 含冰 / 去冰冷萃净液约 220mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.2,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "中杯臻选冷萃扣除冰块后净液约 220mL（2.2 × 62 mg = 136 mg，区间 106–172 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_cold_brew_grande",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "臻选单一产地冷萃豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 186,
+          "caffeineRangeMg": [
+            144,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 含冰 / 去冰冷萃净液约 300mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 3,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "大杯臻选冷萃扣除冰块后净液约 300mL（3.0 × 62 mg = 186 mg，区间 144–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_nitro_cold_brew",
+      "productName": "臻选气致冷萃（氮气冷萃）",
+      "productNameEn": "Reserve Nitro Cold Brew",
+      "aliases": [
+        "气致冷萃",
+        "氮气冷萃",
+        "臻选氮气冷萃",
+        "甄选氮气冷萃",
+        "臻选气致冷萃",
+        "nitro cold brew"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_nitro_cold_brew_tall",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "cold_brew",
+            "beanOption": "臻选单一产地冷萃豆（充氮无冰）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 220,
+          "caffeineRangeMg": [
+            170,
+            277
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 无冰充氮直出 / 冷萃净液约 355mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 3.55,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "气致冷萃无冰块充氮直出，中杯净液约 355mL（3.55 × 62 mg = 220 mg，区间 170–277 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_nitro_cold_brew_grande",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "臻选单一产地冷萃豆（充氮无冰）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 279,
+          "caffeineRangeMg": [
+            216,
+            351
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 无冰充氮直出 / 冷萃净液约 450mL",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 4.5,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "气致冷萃无冰块充氮直出，大杯净液约 450mL（4.5 × 62 mg = 279 mg，区间 216–351 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_whiskey_barrel_cold_brew",
+      "productName": "威士忌桶酿冷萃",
+      "productNameEn": "Whiskey Barrel-Aged Cold Brew",
+      "aliases": [
+        "桶酿冷萃",
+        "威士忌桶酿",
+        "臻选桶酿冷萃",
+        "甄选威士忌冷萃",
+        "橡木桶冷萃",
+        "barrel aged cold brew"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "cold_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_barrel_cold_brew_tall",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "中杯 Tall",
+            "volumeMl": 355,
+            "temperature": "cold_brew",
+            "beanOption": "危地马拉威士忌橡木桶酿单品豆（无酒精）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 136,
+          "caffeineRangeMg": [
+            106,
+            172
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "中杯 Tall(355mL) / 含冰 / 约20小时慢萃去冰净液约 220mL（不含酒精）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 2.2,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "波本威士忌白橡木桶酿危地马拉单品豆冷萃，中杯净液约 220mL（2.2 × 62 mg = 136 mg，区间 106–172 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_barrel_cold_brew_grande",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯 Grande",
+            "volumeMl": 473,
+            "temperature": "cold_brew",
+            "beanOption": "危地马拉威士忌橡木桶酿单品豆（无酒精）",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 186,
+          "caffeineRangeMg": [
+            144,
+            234
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯 Grande(473mL) / 含冰 / 约20小时慢萃去冰净液约 300mL（不含酒精）",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "cold_brew_arabica_100ml",
+                  "quantity": 3,
+                  "unit": "100ml_cold_brew"
+                }
+              ],
+              "formulaText": "波本威士忌白橡木桶酿危地马拉单品豆冷萃，大杯净液约 300mL（3.0 × 62 mg = 186 mg，区间 144–234 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_pour_over",
+      "productName": "臻选单品手冲 / 虹吸 / 雅致手冲",
+      "productNameEn": "Reserve Pour-Over / Siphon / Chemex",
+      "aliases": [
+        "臻选手冲",
+        "甄选手冲",
+        "星巴克手冲",
+        "臻选虹吸",
+        "雅致手冲",
+        "臻选单品黑咖",
+        "reserve pour over",
+        "siphon",
+        "chemex"
+      ],
+      "category": "cold_brew",
+      "caffeineSources": [
+        "drip_brew"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_pour_over_15g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单人杯(15g粉 / 约240mL)",
+            "volumeMl": 240,
+            "temperature": "hot",
+            "beanOption": "当季臻选单一产地单品豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            120,
+            180
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "单人份手冲/虹吸 / 热 / 15g 臻选单品豆研磨粉",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 15,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "15g 100% 阿拉比卡臻选单品豆热冲萃取约 150 mg（区间 120–180 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_pour_over_15g_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单人杯(15g粉 / 约240mL)",
+            "volumeMl": 240,
+            "temperature": "iced",
+            "beanOption": "当季臻选单一产地单品豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            120,
+            180
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "单人份冰手冲 / 冰 / 15g 臻选单品豆热萃急冷",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 15,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "15g 臻选单品豆冰手冲萃取约 150 mg（区间 120–180 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_pour_over_18g_hot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯/标准壶(18g粉 / 约300mL)",
+            "volumeMl": 300,
+            "temperature": "hot",
+            "beanOption": "当季臻选单一产地单品豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 180,
+          "caffeineRangeMg": [
+            144,
+            216
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯手冲/Chemex/虹吸 / 热 / 18g 臻选单品豆研磨粉",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 18,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "18g 100% 阿拉比卡臻选单品豆热冲萃取约 180 mg（区间 144–216 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_pour_over_18g_iced",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "大杯/标准壶(18g粉 / 约300mL)",
+            "volumeMl": 300,
+            "temperature": "iced",
+            "beanOption": "当季臻选单一产地单品豆",
+            "isDecaf": false,
+            "shotCount": null
+          },
+          "caffeineMg": 180,
+          "caffeineRangeMg": [
+            144,
+            216
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "大杯冰手冲 / 冰 / 18g 臻选单品豆热萃急冷",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "pour_over_arabica_gram",
+                  "quantity": 18,
+                  "unit": "g_coffee"
+                }
+              ],
+              "formulaText": "18g 臻选单品豆冰手冲萃取约 180 mg（区间 144–216 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    },
+    {
+      "productId": "sbux_reserve_affogato",
+      "productName": "臻选阿芙佳朵",
+      "productNameEn": "Reserve Affogato",
+      "aliases": [
+        "阿芙佳朵",
+        "甄选阿芙佳朵",
+        "臻选冰淇淋浮乐朵",
+        "浮乐朵",
+        "affogato"
+      ],
+      "category": "specialty",
+      "caffeineSources": [
+        "espresso"
+      ],
+      "isSeasonal": false,
+      "saleStatus": "on_sale",
+      "collectedAt": "2026-12-02",
+      "variants": [
+        {
+          "variantId": "sbux_reserve_affogato_double_iced_2shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "标准份(双份浓缩+冰淇淋)",
+            "volumeMl": 240,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩 + 意式香草冰淇淋",
+            "isDecaf": false,
+            "shotCount": 2
+          },
+          "caffeineMg": 150,
+          "caffeineRangeMg": [
+            124,
+            176
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "标准份 / 冰 / 2 份臻选热浓缩浇淋香草冰淇淋",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 2,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "香草冰淇淋不含咖啡因，咖啡因来自 2 份臻选单品浓缩（150 mg，区间 124–176 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        },
+        {
+          "variantId": "sbux_reserve_affogato_single_iced_1shot",
+          "region": "CN-MAINLAND",
+          "spec": {
+            "cupSize": "单份浓缩款(单份浓缩+冰淇淋)",
+            "volumeMl": 200,
+            "temperature": "iced",
+            "beanOption": "臻选单品浓缩 + 意式香草冰淇淋",
+            "isDecaf": false,
+            "shotCount": 1
+          },
+          "caffeineMg": 75,
+          "caffeineRangeMg": [
+            62,
+            88
+          ],
+          "evidenceType": "estimated",
+          "provenance": {
+            "sourceId": "src_starbucks_reserve_cn_menu",
+            "applicableSpec": "单份浓缩款 / 冰 / 1 份臻选热浓缩浇淋香草冰淇淋",
+            "recipeBasis": {
+              "components": [
+                {
+                  "baselineId": "espresso_standard_shot_arabica",
+                  "quantity": 1,
+                  "unit": "shot"
+                }
+              ],
+              "formulaText": "香草冰淇淋不含咖啡因，咖啡因来自 1 份臻选单品浓缩（75 mg，区间 62–88 mg）"
+            },
+            "supplementaryLabRef": null,
+            "missingReason": null
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 
 'use strict';
 
-const DATASET_VERSION = '2026.12.4';
+const DATASET_VERSION = '2026.12.5';
 const REGION_CN_MAINLAND = 'CN-MAINLAND';
 
 const BRAND_GROUPS = {
@@ -31,6 +31,7 @@ const REQUIRED_BRANDS = [
   { brandId: 'mstand', brandGroup: 'chain_coffee', brandName: 'M Stand', brandNameEn: 'M Stand', aliases: ['mstand', 'm stand'] },
 
   // 二、精品连锁与便利店现磨咖啡
+  { brandId: 'starbucks_reserve', brandGroup: 'boutique_convenience', brandName: '星巴克臻选', brandNameEn: 'Starbucks Reserve China', aliases: ['星巴克甄选', '臻选', '甄选', '星巴克臻选烘焙工坊', '星巴克烘焙工坊', '星巴克黑鹰', 'starbucks reserve', 'reserve', 'roastery', 'sbux reserve', 'xbkzx'] },
   { brandId: 'arabica', brandGroup: 'boutique_convenience', brandName: '% Arabica', brandNameEn: '% Arabica China', aliases: ['arabica', '百分号咖啡', '%咖啡', '阿拉比卡'] },
   { brandId: 'lavazza', brandGroup: 'boutique_convenience', brandName: 'Lavazza 拉瓦萨', brandNameEn: 'Lavazza China', aliases: ['lavazza', '拉瓦萨', 'lawasa'] },
   { brandId: 'seesaw', brandGroup: 'boutique_convenience', brandName: 'Seesaw Coffee', brandNameEn: 'Seesaw Coffee', aliases: ['seesaw', 'seesaw咖啡'] },
