@@ -1,11 +1,11 @@
 {
   "schema": "caffeine-catalog-manifest",
   "formatVersion": 1,
-  "catalogVersion": "2026.12.4",
+  "catalogVersion": "2026.12.5",
   "generatedAt": "2026-12-02",
-  "sha256": "3a34f9f1b6a24a58ea3f05952a1d036a685456c5e80aa199703fa91c96f407ba",
+  "sha256": "99f9368854ea49d073365832e2687e5d4431cca88e905e878636338f2e37de8e",
   "bundleFile": "coffee-catalog.ota.json",
-  "brandCount": 31,
-  "productCount": 268,
-  "variantCount": 632
+  "brandCount": 32,
+  "productCount": 281,
+  "variantCount": 670
 }
